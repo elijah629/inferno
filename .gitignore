@@ -1,0 +1,7 @@
+# Private reading edition, PDFs, and build artifacts. Never commit these.
+edition.json
+*.pdf
+*.zip
+__pycache__/
+.vercel/
+.env*
