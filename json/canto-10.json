@@ -41,7 +41,7 @@
         "through these circles where sinners suffer,",
         "please answer the questions on my mind."
       ],
-      "note": "(The tombs are open until the Last Judgment. Heretical souls can foresee future events but are strangely blind to the present.)",
+      "note": "",
       "page": 81
     },
     {
@@ -88,7 +88,8 @@
         "you have been keeping to yourself.”"
       ],
       "note": "",
-      "page": 82
+      "page": 82,
+      "cue": "Virgil notices a wish Dante hasn’t said out loud. The next voice gives you a clue."
     },
     {
       "type": "passage",
@@ -156,7 +157,7 @@
         "and up he rose—his forehead and his chest-",
         "as if he had tremendous mockery for Hell."
       ],
-      "note": "(Farinata speaks as a proud Florentine political rival. His upright posture makes his character visible before he explains himself.)",
+      "note": "(Farinata was a Florentine leader whose faction fought against Dante’s family’s side. In Canto VI, Ciacco had already told Dante he would find Farinata deeper in Hell. That’s likely the person Dante hoped to see without asking.)",
       "page": 83
     },
     {
@@ -225,7 +226,7 @@
         "uncovered to my sight down to his chin;",
         "I think that he had risen on his knees."
       ],
-      "note": "(Cavalcante asks anxiously after his son Guido. Notice how the wrong verb tense changes his hope into despair.)",
+      "note": "",
       "page": 84
     },
     {
@@ -294,7 +295,7 @@
         "before answering him, he fell backward",
         "and disappeared into his tomb."
       ],
-      "note": "",
+      "note": "(Cavalcante catches the past tense: Dante said Guido “held” Virgil in contempt, not “holds.” He takes Dante’s hesitation as a sign that Guido is dead.)",
       "page": 85
     },
     {
@@ -340,7 +341,7 @@
         "But tell me: why are the people of Florence",
         "so cruel toward the members of my family?”"
       ],
-      "note": "",
+      "note": "(Farinata’s warning about fifty moons points toward Dante’s exile from Florence.)",
       "page": 85
     },
     {
@@ -386,7 +387,7 @@
         "I asked, “so may you help me to undo",
         "the knot that here has snarled my course of thought."
       ],
-      "note": "(Farinata’s prophecy points toward Dante’s future exile, one of the poem’s great personal concerns.)",
+      "note": "",
       "page": 86
     },
     {
@@ -432,7 +433,7 @@
         "will die completely at the moment when",
         "the portal of the future has been shut.”"
       ],
-      "note": "",
+      "note": "(Farinata can see distant events such as Dante’s exile, but needs visitors to tell him what’s happening now. This is why Cavalcante could not know whether Guido was still alive.)",
       "page": 86
     },
     {

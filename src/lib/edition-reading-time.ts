@@ -12,7 +12,7 @@ export function cantoReadingWords(number: number): ReadingWords {
     if (item.type !== "passage") continue;
     words.original += countWords(item.original.join(" "));
     words.modern += countWords(item.modern.join(" "));
-    words.notes += countWords(item.note ?? "");
+    words.notes += countWords(item.note ?? "") + (item.cue ? countWords("Keep reading: " + item.cue) : 0);
   }
   wordCounts.set(number, words);
   return words;

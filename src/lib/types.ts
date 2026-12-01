@@ -1,5 +1,5 @@
 export interface Artwork { src:string; width:number; height:number }
-export interface Passage { type:"passage"; start:number; end:number; original:string[]; modern:string[]; note?:string; page:number }
+export interface Passage { type:"passage"; start:number; end:number; original:string[]; modern:string[]; note?:string; cue?:string; page:number }
 export interface Art { type:"art"; images:Artwork[]; caption?:string; page:number }
 export interface Epigraph { type:"epigraph"; text:string; page:number }
 export type Item = Passage | Art | Epigraph;
