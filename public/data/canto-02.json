@@ -1,0 +1,586 @@
+{
+  "number": 2,
+  "title": "The Women of Heaven",
+  "subtitle": "At the edge of the descent",
+  "firstPage": 13,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/79a6ece46cfb8dd32753cbeb.webp",
+          "width": 738,
+          "height": 1024
+        },
+        {
+          "src": "/assets/art/a191ad5272cf54a9cc53b01c.webp",
+          "width": 473,
+          "height": 602
+        }
+      ],
+      "caption": "",
+      "page": 13
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "The day was now departing; the dark air",
+        "released the living beings of the earth",
+        "from work and weariness; and I myself",
+        "alone prepared to undergo the battle",
+        "both of the journeying and of the pity,",
+        "which memory, mistaking not, shall show."
+      ],
+      "modern": [
+        "The day was fading. Darkening air gave rest",
+        "to every living creature on the earth,",
+        "releasing them from all their daily work.",
+        "I alone prepared to face the struggle",
+        "of this hard road and all the grief ahead,",
+        "which faithful memory must now describe."
+      ],
+      "note": "(The evening setting makes Dante stand out: all other creatures rest while he must begin a painful journey.)",
+      "page": 13
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "O Muses, o high genius, help me now;",
+        "o memory that set down what I saw,",
+        "here shall your excellence reveal itself!",
+        "I started: “Poet, you who are my guide,",
+        "see if the force in me is strong enough",
+        "before you let me face that rugged pass."
+      ],
+      "modern": [
+        "O Muses, and O lofty power of song,",
+        "help me remember everything I saw;",
+        "let memory show its strength in what I tell.",
+        "I began: “Poet, you who lead me onward,",
+        "look well at me: have I enough courage",
+        "before you send me down that dangerous way?"
+      ],
+      "note": "",
+      "page": 13
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "You say that he who fathered Sylvius,",
+        "while he was still corruptible, had journeyed",
+        "into the deathless world with his live body.",
+        "For, if the Enemy of every evil",
+        "was courteous to him, considering",
+        "all he would cause and who and what he was,"
+      ],
+      "modern": [
+        "You told me that Aeneas, father of Sylvius,",
+        "while still alive and mortal, once went down",
+        "into the world where deathless spirits dwell.",
+        "If God, the enemy of all that is evil,",
+        "showed favor to him, knowing what would follow",
+        "from all his deeds and all he was to become,"
+      ],
+      "note": "(Dante compares himself to two people believed to have visited the afterlife: Aeneas and Saint Paul. He fears he does not deserve the privilege.)",
+      "page": 14
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "that does not seem incomprehensible,",
+        "since in the empyrean heaven he was chosen",
+        "to father honored Rome and her empire;",
+        "and if the truth be told, Rome and her realm",
+        "were destined to become the sacred place,",
+        "the seat of the successor of great Peter."
+      ],
+      "modern": [
+        "that seems right enough, for Heaven had chosen him",
+        "to found the mighty city of great Rome",
+        "and the vast empire that would rise from it.",
+        "And Rome, if we may speak the truth, was destined",
+        "to be the holy city, the appointed",
+        "home of the one who would succeed Saint Peter."
+      ],
+      "note": "",
+      "page": 14
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 30,
+      "original": [
+        "And through the journey you ascribe to him,",
+        "he came to learn of things that were to bring",
+        "his victory and, too, the papal mantle.",
+        "Later the Chosen Vessel travelled there,",
+        "to bring us back assurance of that faith",
+        "with which the way to our salvation starts."
+      ],
+      "modern": [
+        "On that great journey Aeneas learned",
+        "the truths that helped him win his victories",
+        "and prepared the way for the papal throne.",
+        "After him Saint Paul was carried there,",
+        "and brought back new assurance of the faith",
+        "through which our way toward salvation starts."
+      ],
+      "note": "",
+      "page": 14
+    },
+    {
+      "type": "passage",
+      "start": 31,
+      "end": 36,
+      "original": [
+        "But why should I go there? Who sanctions it?",
+        "For I am not Aeneas, am not Paul;",
+        "nor I nor others think myself so worthy.",
+        "Therefore, if I consent to start this journey,",
+        "I fear my venture may be wild and empty.",
+        "You’re wise; you know far more than what I say.”"
+      ],
+      "modern": [
+        "But why should I go there? Who gives permission?",
+        "I am not Paul, nor am I great Aeneas;",
+        "no one, myself included, thinks me worthy.",
+        "If I agree to take this path, I fear",
+        "it may be foolish, empty, or mistaken.",
+        "You understand much more than I can say.”"
+      ],
+      "note": "",
+      "page": 15
+    },
+    {
+      "type": "passage",
+      "start": 37,
+      "end": 42,
+      "original": [
+        "And just as he who unwills what he wills",
+        "and shifts what he intends to seek new ends",
+        "so that he’s drawn from what he had begun,",
+        "so was I in the midst of that dark land,",
+        "because, with all my thinking, I annulled",
+        "the task I had so quickly undertaken."
+      ],
+      "modern": [
+        "Like someone who first chooses a great task,",
+        "then changes his mind when doubt takes hold,",
+        "and gives up everything he meant to do,",
+        "so I stood doubtful on that dark hillside;",
+        "my endless thinking drained away the courage",
+        "with which I had so quickly begun the journey."
+      ],
+      "note": "",
+      "page": 15
+    },
+    {
+      "type": "passage",
+      "start": 43,
+      "end": 48,
+      "original": [
+        "“If I have understood what you have said,”",
+        "replied the shade of that great-hearted one,",
+        "“your soul has been assailed by cowardice,",
+        "which often weighs so heavily on a man—",
+        "distracting him from honorable trials—",
+        "as phantoms frighten beasts when shadows fall."
+      ],
+      "modern": [
+        "“If I understand your words,” he answered—",
+        "that noble spirit who had come to guide me—",
+        "“your soul has been attacked by cowardice.",
+        "Such fear so often weighs a person down",
+        "that it turns him from a worthy undertaking,",
+        "like a shadow that frightens a nervous animal."
+      ],
+      "note": "(When Virgil calls out cowardice, the poem turns a private feeling into a moral obstacle. Notice that the conversation remains direct speech.)",
+      "page": 15
+    },
+    {
+      "type": "passage",
+      "start": 49,
+      "end": 54,
+      "original": [
+        "That you may be delivered from this fear,",
+        "I’ll tell you why I came and what I heard",
+        "when I first felt compassion for your pain.",
+        "I was among those souls who are suspended;",
+        "a lady called to me, so blessed, so lovely",
+        "that I implored to serve at her command."
+      ],
+      "modern": [
+        "To free your heart from this false fear, I’ll tell you",
+        "why I came to you, and what I heard",
+        "when I first took pity on your suffering.",
+        "I was among the souls who wait in Limbo",
+        "when I was called by a lady so blessed and lovely",
+        "that I asked her what she wished me to do."
+      ],
+      "note": "",
+      "page": 16
+    },
+    {
+      "type": "passage",
+      "start": 55,
+      "end": 63,
+      "original": [
+        "Her eyes surpassed the splendor of the star’s;",
+        "and she began to speak to me—so gently",
+        "and softly—with angelic voice. She said:",
+        "‘O spirit of the courteous Mantuan,",
+        "whose fame is still a presence in the world",
+        "and shall endure as long as the world lasts,",
+        "my friend, who has not been the friend of fortune,",
+        "is hindered in his path along that lonely",
+        "hillside; he has been turned aside by terror."
+      ],
+      "modern": [
+        "Her eyes outshone the brightness of the stars;",
+        "she spoke so gently, with a voice so clear",
+        "that it seemed an angel’s voice. She said:",
+        "‘O generous spirit born in Mantua,",
+        "your fame still lives among the world above",
+        "and will endure for as long as the world endures.",
+        "A friend I love, whom fortune has not favored,",
+        "is trapped upon a lonely mountainside",
+        "and has been driven back in fear from his path."
+      ],
+      "note": "",
+      "page": 16
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "From all that I have heard of him in Heaven,",
+        "he is, I fear, already so astray",
+        "that I have come to help him much too late.",
+        "Go now; with your persuasive word, with all",
+        "that is required to see that he escapes,",
+        "bring help to him, that I may be consoled."
+      ],
+      "modern": [
+        "From what I have been told of him in Heaven,",
+        "I fear he may have wandered so far away",
+        "that I have come to rescue him too late.",
+        "Go now and help him with your beautiful words,",
+        "with every skill that he may need for safety,",
+        "and bring him comfort so that I too may rest."
+      ],
+      "note": "",
+      "page": 16
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 75,
+      "original": [
+        "For I am Beatrice who send you on;",
+        "I come from where I most long to return;",
+        "Love prompted me, that Love which makes me speak.",
+        "When once again I stand before my Lord,",
+        "then I shall often let Him hear your praises.’",
+        "Now Beatrice was silent. I began:"
+      ],
+      "modern": [
+        "I am Beatrice, and I send you to him.",
+        "I come from the place I most long to return to;",
+        "Love moved my heart and sent me here to speak.",
+        "When I stand once again before my Lord,",
+        "I will remember you and speak your praises.’",
+        "Then she fell silent, and I answered her:"
+      ],
+      "note": "(Beatrice sends Virgil out of love. The chain of help is the heavenly lady often identified with Mary, Saint Lucia, Beatrice, and finally Virgil.)",
+      "page": 17
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/b062dc61dc065ade326858a0.webp",
+          "width": 475,
+          "height": 602
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 17
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "‘O Lady of virtue, the sole reason why",
+        "the human race surpasses all that lies",
+        "beneath the heaven with the smallest spheres,",
+        "so welcome is your wish, that even if",
+        "it were already done, it would seem tardy;",
+        "all you need do is let me know your will."
+      ],
+      "modern": [
+        "‘O lady full of virtue, it is through you",
+        "that humankind may rise above all things",
+        "beneath the smallest turning sphere of Heaven.",
+        "Your wish is so welcome to my heart",
+        "that even to obey it at this instant",
+        "would seem too slow; just tell me what you want."
+      ],
+      "note": "",
+      "page": 17
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 84,
+      "original": [
+        "But tell me why you have not been more prudent—",
+        "descending to this center, moving from",
+        "that spacious place where you long to return?’"
+      ],
+      "modern": [
+        "But tell me why you have no fear of coming",
+        "so far beneath the earth into this darkness,",
+        "away from Heaven where you long to be.’"
+      ],
+      "note": "",
+      "page": 18
+    },
+    {
+      "type": "passage",
+      "start": 85,
+      "end": 90,
+      "original": [
+        "‘Because you want to fathom things so deeply,",
+        "I now shall tell you promptly,’ she replied,",
+        "‘why I am not afraid to enter here.",
+        "One ought to be afraid of nothing other",
+        "than things possessed of power to do us harm,",
+        "but things innocuous need not be feared."
+      ],
+      "modern": [
+        "‘Since you desire to know the answer fully,’",
+        "she said, ‘I will explain without delay",
+        "the reason I can enter here unafraid.",
+        "We should fear only what has power to harm us;",
+        "we need not tremble before other things",
+        "that have no strength to hurt us in the least."
+      ],
+      "note": "",
+      "page": 18
+    },
+    {
+      "type": "passage",
+      "start": 91,
+      "end": 96,
+      "original": [
+        "God, in His graciousness, has made me so",
+        "that this, your misery, cannot touch me;",
+        "I can withstand the fires flaming here.",
+        "In Heaven there’s a gentle lady—one",
+        "who weeps for the distress toward which I send you,",
+        "so that stern judgment up above is shattered."
+      ],
+      "modern": [
+        "God in His goodness has so guarded me",
+        "that none of your suffering can reach me,",
+        "and not a single flame here touches me.",
+        "In Heaven a gracious lady weeps for him",
+        "whom I have sent you now to help; her mercy",
+        "can soften even the severity of judgment."
+      ],
+      "note": "",
+      "page": 18
+    },
+    {
+      "type": "passage",
+      "start": 97,
+      "end": 102,
+      "original": [
+        "And it was she who called upon Lucia,",
+        "requesting of her: “Now your faithful one",
+        "has need of you, and I commend him to you.”",
+        "Lucia, enemy of every cruelty,",
+        "arose and made her way to where I was,",
+        "sitting beside the venerable Rachel."
+      ],
+      "modern": [
+        "She called Saint Lucia and said: “Your faithful one",
+        "is in great danger and has need of you;",
+        "I place his care and safety in your hands.”",
+        "Lucia, enemy of all that is cruel,",
+        "came at once to the place where I was sitting",
+        "beside the honored Rachel in Heaven."
+      ],
+      "note": "",
+      "page": 18
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 108,
+      "original": [
+        "She said: “You, Beatrice, true praise of God,",
+        "why have you not helped him who loves you so",
+        "that—for your sake—he’s left the vulgar crowd?",
+        "Do you not hear the anguish in his cry?",
+        "Do you not see the death he wars against",
+        "upon that river ruthless as the sea?”"
+      ],
+      "modern": [
+        "She said: “Beatrice, true praise of the Lord,",
+        "why do you not run to rescue him",
+        "who loved you enough to rise above the crowd?",
+        "Can you not hear his desperate cry for help?",
+        "Can you not see how death fights against him",
+        "beside a flood more fierce than any sea?”"
+      ],
+      "note": "",
+      "page": 19
+    },
+    {
+      "type": "passage",
+      "start": 109,
+      "end": 114,
+      "original": [
+        "No one within this world has ever been",
+        "so quick to seek his good or flee his harm",
+        "as I—when she had finished speaking thus—",
+        "to come below, down from my blessed station;",
+        "I trusted in your honest utterance,",
+        "which honors you and those who’ve listened to you.’"
+      ],
+      "modern": [
+        "No one upon the earth was ever quicker",
+        "to seek what is good or escape what harms him",
+        "than I was, when Lucia finished speaking,",
+        "to leave my blessed seat and hurry down,",
+        "placing my trust in the power of your words,",
+        "which bring you honor and honor those who hear.’"
+      ],
+      "note": "",
+      "page": 19
+    },
+    {
+      "type": "passage",
+      "start": 115,
+      "end": 120,
+      "original": [
+        "When she had finished with her words to me,",
+        "she turned aside her gleaming, tearful eyes,",
+        "which only made me hurry all the more.",
+        "And, just as she had wished, I came to you:",
+        "I snatched you from the path of the fierce beast",
+        "that barred the shortest way up the fair mountain."
+      ],
+      "modern": [
+        "When she had finished telling me these things,",
+        "she turned away her bright eyes filled with tears,",
+        "and I came rushing to you all the faster.",
+        "I came as she desired and rescued you",
+        "from that fierce beast which stood before your path",
+        "and kept you from the lovely mountain’s ascent."
+      ],
+      "note": "",
+      "page": 19
+    },
+    {
+      "type": "passage",
+      "start": 121,
+      "end": 126,
+      "original": [
+        "What is it then? Why, why do you resist?",
+        "Why does your heart host so much cowardice?",
+        "Where are your daring and your openness",
+        "as long as there are three such blessed women",
+        "concerned for you within the court of Heaven",
+        "and my words promise you so great a good?”"
+      ],
+      "modern": [
+        "So what is stopping you? Why do you hesitate?",
+        "Why let such cowardice live inside your heart?",
+        "Where is the bold spirit that should carry you on,",
+        "when three blessed women in the courts of Heaven",
+        "are caring for you with such tenderness,",
+        "and all my words promise such great good?”"
+      ],
+      "note": "",
+      "page": 20
+    },
+    {
+      "type": "passage",
+      "start": 127,
+      "end": 132,
+      "original": [
+        "As little flowers, which the chill of night",
+        "has bent and huddled, when the white sun strikes",
+        "grow straight and open fully on their stems,",
+        "so did I, too, with my exhausted force;",
+        "and such warm daring rushed into my heart",
+        "that I—as one who has been freed—began:"
+      ],
+      "modern": [
+        "As flowers that have curled beneath the night’s cold",
+        "lift up their heads and spread their petals wide",
+        "when morning sunshine warms their slender stems,",
+        "so my exhausted strength began to rise,",
+        "and such fresh courage filled me from within",
+        "that I spoke like a person freed from fear:"
+      ],
+      "note": "(The flowers opening in sunlight form an extended comparison: Dante’s lost courage returns as he accepts help.)",
+      "page": 20
+    },
+    {
+      "type": "passage",
+      "start": 133,
+      "end": 138,
+      "original": [
+        "“O she, compassionate, who has helped me!",
+        "And you who, courteous, obeyed so quickly",
+        "the true words that she had addressed to you!",
+        "You, with your words, have so disposed my heart",
+        "to longing for this journey—I return",
+        "to what I was at first prepared to do."
+      ],
+      "modern": [
+        "“O gracious lady who has come to help me,",
+        "and you, kind guide, who hurried to obey",
+        "the truthful words that she had spoken to you,",
+        "your words have filled my heart again with longing",
+        "for this great journey. I am ready now",
+        "to do what I first came here meaning to do."
+      ],
+      "note": "",
+      "page": 20
+    },
+    {
+      "type": "passage",
+      "start": 139,
+      "end": 142,
+      "original": [
+        "Now go; a single will fills both of us:",
+        "you are my guide, my governor, my master.”",
+        "These were my words to him; when he advanced",
+        "I entered on the steep and savage path."
+      ],
+      "modern": [
+        "Then lead the way: we share a single purpose.",
+        "You are my guide, my leader, and my teacher.”",
+        "So I spoke. And when he began to move,",
+        "I followed him into the wild, steep path."
+      ],
+      "note": "",
+      "page": 21
+    }
+  ],
+  "lineCount": 142
+}

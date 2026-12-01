@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "title": "Inferno",
+  "author": "Dante Alighieri",
+  "subtitle": "An illustrated parallel reading",
+  "guide": [
+    "How to read this edition",
+    "The left column gives the complete Allen Mandelbaum translation from the supplied Digital",
+    "Dante pages, in its original verse order. The right column follows the same passages at the same",
+    "line numbers. Read across the page to compare each scene, turn of speech, and image.",
+    "The modern-English column keeps the narrator’s first-person voice and the characters’ direct",
+    "speech. Its words and sentence structure have been simplified for comfortable reading, while each",
+    "passage remains aligned with the text on the left. This rendering adapts the supplied Mandelbaum",
+    "text rather than claiming to be a scholarly translation directly from Italian.",
+    "Explanations are never placed inside a character’s dialogue. Instead they appear (in gray italics and",
+    "parentheses) below the relevant passage. They help identify the geography of Hell, the allegory,",
+    "classical and biblical references, and important interpretive questions.",
+    "The colored archival plates are taken from the uploaded Digital Dante ZIP. Monochrome",
+    "engravings are by Gustave Doré and come from the supplied Longfellow/Doré reference PDF.",
+    "Line numbers, not page numbers, provide the stable reference for studying and later editions."
+  ],
+  "sources": [
+    "Sources and editorial notes",
+    "Primary text. Dante Alighieri, Inferno; Allen Mandelbaum English translation, as embedded in",
+    "the thirty-four supplied Digital Dante HTML pages. Every one of its 4,720 lines is presented in",
+    "original sequence and preserved in tercets.",
+    "Clear-language verse. Cantos I–VI were rewritten closely in modern English. Cantos",
+    "VII–XXXIV were edited for clarity, with many difficult tercets fully recast and others kept closer",
+    "to the supplied Mandelbaum English. All cantos preserve the first-person voice, direct speech,",
+    "scene order, and verse-by-verse alignment. This is a study adaptation of the provided English",
+    "translation, not an independent translation from the Italian.",
+    "Illustrations. Color facsimiles come from the supplied Digital Dante web archive. The engravings",
+    "are by Paul Gustave Doré, extracted from the uploaded Divine Comedy – Inferno prepared by",
+    "Josef Nygrin, with Henry Wadsworth Longfellow’s notes. The source PDF describes a Creative",
+    "Commons Attribution–NonCommercial release for its compilation. Images are placed as reading",
+    "companions rather than exact depictions of every line in their displayed section.",
+    "Study annotations. Notes interpret Dante’s literature, Catholic theology, classical sources, the",
+    "Florentine political background, allegory, and contrapasso. Notes tied to the first six cantos also",
+    "emphasize allegory and literary interpretation. Interpretations are identified as such when",
+    "they are debated; none are part of the translated poetic voice.",
+    "Edition structure. Each canto begins on a fresh page and can be bookmarked independently. The",
+    "work is complete through Canto XXXIV. Later material can be added as new pages without",
+    "changing these pages, though page-numbering in a new table of contents would require",
+    "retypesetting."
+  ],
+  "stats": {
+    "cantos": 34,
+    "verseLines": 4720,
+    "illustrations": 87,
+    "annotations": 128,
+    "passages": 798
+  },
+  "cover": "/assets/art/da1bb9a50ef27eba387809a6.webp",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The Dark Wood",
+      "subtitle": "The world above / spiritual disorientation",
+      "firstPage": 5,
+      "lineCount": 136,
+      "file": "canto-01.json"
+    },
+    {
+      "number": 2,
+      "title": "The Women of Heaven",
+      "subtitle": "At the edge of the descent",
+      "firstPage": 13,
+      "lineCount": 142,
+      "file": "canto-02.json"
+    },
+    {
+      "number": 3,
+      "title": "The Gate and the Uncommitted",
+      "subtitle": "The vestibule / the Acheron",
+      "firstPage": 22,
+      "lineCount": 136,
+      "file": "canto-03.json"
+    },
+    {
+      "number": 4,
+      "title": "Limbo: The Noble Spirits",
+      "subtitle": "Circle I / Limbo",
+      "firstPage": 31,
+      "lineCount": 151,
+      "file": "canto-04.json"
+    },
+    {
+      "number": 5,
+      "title": "The Tempest of Love",
+      "subtitle": "Circle II / Lust",
+      "firstPage": 40,
+      "lineCount": 142,
+      "file": "canto-05.json"
+    },
+    {
+      "number": 6,
+      "title": "The Rain of Gluttony",
+      "subtitle": "Circle III / Gluttony",
+      "firstPage": 49,
+      "lineCount": 115,
+      "file": "canto-06.json"
+    },
+    {
+      "number": 7,
+      "title": "Wealth and the River Styx",
+      "subtitle": "Circle IV / Greed; Circle V / Wrath",
+      "firstPage": 57,
+      "lineCount": 130,
+      "file": "canto-07.json"
+    },
+    {
+      "number": 8,
+      "title": "Crossing the Styx",
+      "subtitle": "Circle V / Styx; walls of Dis",
+      "firstPage": 65,
+      "lineCount": 130,
+      "file": "canto-08.json"
+    },
+    {
+      "number": 9,
+      "title": "The City of Dis",
+      "subtitle": "Dis / the approach to Circle VI",
+      "firstPage": 73,
+      "lineCount": 133,
+      "file": "canto-09.json"
+    },
+    {
+      "number": 10,
+      "title": "The Burning Tombs",
+      "subtitle": "Circle VI / Heresy",
+      "firstPage": 81,
+      "lineCount": 136,
+      "file": "canto-10.json"
+    },
+    {
+      "number": 11,
+      "title": "The Order of Hell",
+      "subtitle": "At the brink of Circle VII",
+      "firstPage": 89,
+      "lineCount": 115,
+      "file": "canto-11.json"
+    },
+    {
+      "number": 12,
+      "title": "The River of Blood",
+      "subtitle": "Circle VII, ring 1 / Violence against neighbors",
+      "firstPage": 96,
+      "lineCount": 139,
+      "file": "canto-12.json"
+    },
+    {
+      "number": 13,
+      "title": "The Wood of the Suicides",
+      "subtitle": "Circle VII, ring 2 / Violence against self",
+      "firstPage": 104,
+      "lineCount": 151,
+      "file": "canto-13.json"
+    },
+    {
+      "number": 14,
+      "title": "Fire upon the Sand",
+      "subtitle": "Circle VII, ring 3 / Violence against God",
+      "firstPage": 113,
+      "lineCount": 142,
+      "file": "canto-14.json"
+    },
+    {
+      "number": 15,
+      "title": "Brunetto Latini",
+      "subtitle": "Circle VII, ring 3 / Violence against nature",
+      "firstPage": 121,
+      "lineCount": 124,
+      "file": "canto-15.json"
+    },
+    {
+      "number": 16,
+      "title": "The Three Florentines",
+      "subtitle": "Circle VII, ring 3 / Violence against nature",
+      "firstPage": 128,
+      "lineCount": 136,
+      "file": "canto-16.json"
+    },
+    {
+      "number": 17,
+      "title": "Geryon: The Face of Fraud",
+      "subtitle": "Descent into Circle VIII / Fraud",
+      "firstPage": 136,
+      "lineCount": 136,
+      "file": "canto-17.json"
+    },
+    {
+      "number": 18,
+      "title": "The Ditches of Malebolge",
+      "subtitle": "Circle VIII, bolge 1–2",
+      "firstPage": 144,
+      "lineCount": 136,
+      "file": "canto-18.json"
+    },
+    {
+      "number": 19,
+      "title": "The Sellers of Sacred Things",
+      "subtitle": "Circle VIII, bolgia 3",
+      "firstPage": 152,
+      "lineCount": 133,
+      "file": "canto-19.json"
+    },
+    {
+      "number": 20,
+      "title": "The Distorted Seers",
+      "subtitle": "Circle VIII, bolgia 4",
+      "firstPage": 160,
+      "lineCount": 130,
+      "file": "canto-20.json"
+    },
+    {
+      "number": 21,
+      "title": "Pitch and the Malebranche",
+      "subtitle": "Circle VIII, bolgia 5",
+      "firstPage": 167,
+      "lineCount": 139,
+      "file": "canto-21.json"
+    },
+    {
+      "number": 22,
+      "title": "The Devils Deceived",
+      "subtitle": "Circle VIII, bolgia 5",
+      "firstPage": 176,
+      "lineCount": 151,
+      "file": "canto-22.json"
+    },
+    {
+      "number": 23,
+      "title": "The Gilded Cloaks",
+      "subtitle": "Circle VIII, bolgia 6",
+      "firstPage": 185,
+      "lineCount": 148,
+      "file": "canto-23.json"
+    },
+    {
+      "number": 24,
+      "title": "The Serpents of the Thieves",
+      "subtitle": "Circle VIII, bolgia 7",
+      "firstPage": 194,
+      "lineCount": 151,
+      "file": "canto-24.json"
+    },
+    {
+      "number": 25,
+      "title": "The Thieves Transformed",
+      "subtitle": "Circle VIII, bolgia 7",
+      "firstPage": 202,
+      "lineCount": 151,
+      "file": "canto-25.json"
+    },
+    {
+      "number": 26,
+      "title": "Ulysses and the Last Voyage",
+      "subtitle": "Circle VIII, bolgia 8",
+      "firstPage": 210,
+      "lineCount": 142,
+      "file": "canto-26.json"
+    },
+    {
+      "number": 27,
+      "title": "Guido and the False Promise",
+      "subtitle": "Circle VIII, bolgia 8",
+      "firstPage": 218,
+      "lineCount": 136,
+      "file": "canto-27.json"
+    },
+    {
+      "number": 28,
+      "title": "The Sowers of Division",
+      "subtitle": "Circle VIII, bolgia 9",
+      "firstPage": 226,
+      "lineCount": 142,
+      "file": "canto-28.json"
+    },
+    {
+      "number": 29,
+      "title": "The Falsifiers of Metals",
+      "subtitle": "Circle VIII, bolgia 10",
+      "firstPage": 235,
+      "lineCount": 139,
+      "file": "canto-29.json"
+    },
+    {
+      "number": 30,
+      "title": "The Falsifiers of Persons and Words",
+      "subtitle": "Circle VIII, bolgia 10",
+      "firstPage": 243,
+      "lineCount": 148,
+      "file": "canto-30.json"
+    },
+    {
+      "number": 31,
+      "title": "The Giants at the Well",
+      "subtitle": "The pit of Circle IX / Giants",
+      "firstPage": 252,
+      "lineCount": 145,
+      "file": "canto-31.json"
+    },
+    {
+      "number": 32,
+      "title": "The Frozen Lake",
+      "subtitle": "Circle IX / Frozen traitors",
+      "firstPage": 260,
+      "lineCount": 139,
+      "file": "canto-32.json"
+    },
+    {
+      "number": 33,
+      "title": "Ugolino and the Hunger of Betrayal",
+      "subtitle": "Circle IX / Antenora and Ptolomea",
+      "firstPage": 268,
+      "lineCount": 157,
+      "file": "canto-33.json"
+    },
+    {
+      "number": 34,
+      "title": "Lucifer and the Way Out",
+      "subtitle": "Circle IX / Judecca and the exit",
+      "firstPage": 278,
+      "lineCount": 139,
+      "file": "canto-34.json"
+    }
+  ]
+}

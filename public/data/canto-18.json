@@ -1,0 +1,552 @@
+{
+  "number": 18,
+  "title": "The Ditches of Malebolge",
+  "subtitle": "Circle VIII, bolge 1–2",
+  "firstPage": 144,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/b93fa9d4ce2fd8ccc7b5a69c.webp",
+          "width": 973,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/a260e794586b8ec9ea6e8268.webp",
+          "width": 602,
+          "height": 472
+        }
+      ],
+      "caption": "",
+      "page": 144
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "There is a place in Hell called Malebolge,",
+        "made all of stone the color of crude iron,",
+        "as is the wall that makes its way around it.",
+        "Right in the middle of this evil field",
+        "is an abyss, a broad and yawning pit,",
+        "whose structure I shall tell in its due place."
+      ],
+      "modern": [
+        "There is a place in Hell called Malebolge.",
+        "Its ground and walls are made of dark stone,",
+        "almost the color of iron.",
+        "At the center of this terrible place",
+        "lies a deep, wide pit.",
+        "I will describe its shape when we reach it."
+      ],
+      "note": "(Malebolge means “evil ditches”: ten concentric trenches divide the realm of fraud.)",
+      "page": 144
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "The belt, then, that extends between the pit",
+        "and that hard, steep wall’s base is circular;",
+        "its bottom has been split into ten valleys.",
+        "Just as, where moat on moat surrounds a castle",
+        "in order to keep guard upon the walls,",
+        "the ground they occupy will form a pattern,"
+      ],
+      "modern": [
+        "Between the pit and the outer wall",
+        "runs a great circle of land",
+        "cut into ten separate ditches.",
+        "Just as, where moat on moat surrounds a castle",
+        "in order to keep guard on the walls,",
+        "the ground they occupy will form a pattern,"
+      ],
+      "note": "",
+      "page": 144
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "so did the valleys here form a design;",
+        "and as such fortresses have bridges running",
+        "right from their thresholds toward the outer bank,",
+        "so here, across the banks and ditches, ridges",
+        "ran from the base of that rock wall until",
+        "the pit that cuts them short and joins them all."
+      ],
+      "modern": [
+        "so did the valleys here form a design;",
+        "and as such fortresses have bridges running",
+        "right from their thresholds toward the outer bank,",
+        "so here, across the banks and ditches, ridges",
+        "ran from the base of that rock wall until",
+        "the pit that cuts them short and joins them all."
+      ],
+      "note": "",
+      "page": 145
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "This was the place in which we found ourselves",
+        "when Geryon had put us down; the poet",
+        "held to the left, and I walked at his back.",
+        "Upon the right I saw new misery,",
+        "I saw new tortures and new torturers,",
+        "filling the first of Malebolge’s moats."
+      ],
+      "modern": [
+        "This was the place in which we found ourselves",
+        "when Geryon had put us down; the poet",
+        "held to the left, and I walked at his back.",
+        "On my right I saw new suffering,",
+        "new punishments, and demons at work",
+        "in the first of the ten ditches."
+      ],
+      "note": "(Panderers and seducers are driven by demons: the way they used others becomes a punishment involving endless coercion.)",
+      "page": 145
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 33,
+      "original": [
+        "Along its bottom, naked sinners moved,",
+        "to our side of the middle, facing us;",
+        "beyond that, they moved with us, but more quickly—",
+        "as, in the year of Jubilee, the Romans,",
+        "confronted by great crowds, contrived a plan",
+        "that let the people pass across the bridge,",
+        "for to one side went all who had their eyes",
+        "upon the Castle, heading toward St. Peter’s,",
+        "and to the other, those who faced the Mount."
+      ],
+      "modern": [
+        "Along its bottom, naked sinners moved,",
+        "to our side of the middle, facing us;",
+        "beyond that, they moved with us, but more quickly—",
+        "as, in the year of Jubilee, the Romans,",
+        "confronted by great crowds, planned a plan",
+        "that let the people pass across the bridge,",
+        "for to one side went all who had their eyes",
+        "on the Castle, heading toward St. Peter’s,",
+        "and to the other, those who faced the Mount."
+      ],
+      "note": "",
+      "page": 145
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "Both left and right, along the somber rock,",
+        "I saw horned demons with enormous whips,",
+        "who lashed those spirits cruelly from behind.",
+        "Ah, how their first strokes made those sinners lift",
+        "their heels! Indeed no sinner waited for",
+        "a second stroke to fall—or for a third."
+      ],
+      "modern": [
+        "Along the dark stone path on both sides,",
+        "I saw demons with horns and huge whips,",
+        "beating the sinners from behind.",
+        "Ah, how their first strokes made those sinners lift",
+        "their heels! Indeed no sinner waited for",
+        "a second stroke to fall—or for a third."
+      ],
+      "note": "",
+      "page": 146
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "And as I moved ahead, my eyes met those",
+        "of someone else, and suddenly I said:",
+        "“I was not spared the sight of him before.”",
+        "And so I stayed my steps, to study him;",
+        "my gentle guide had stopped together with me",
+        "and gave me leave to take a few steps back."
+      ],
+      "modern": [
+        "And as I moved ahead, my eyes met those",
+        "of someone else, and suddenly I said:",
+        "“I was not spared the sight of him before.”",
+        "And so I stayed my steps, to study him;",
+        "my gentle guide had stopped together with me",
+        "and gave me leave to take a few steps back."
+      ],
+      "note": "",
+      "page": 146
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "That scourged soul thought that he could hide himself",
+        "by lowering his face; it helped him little,",
+        "for I said: “You, who cast your eyes upon",
+        "the ground, if these your features are not false,",
+        "must be Venedico Caccianemico;",
+        "but what brings you to sauces so piquant?”"
+      ],
+      "modern": [
+        "One man tried to hide his face from me",
+        "as the whips struck him, but I recognized him.",
+        "“You there,” I said, “why look away?",
+        "the ground, if these your features are not false,",
+        "must be Venedico Caccianemico;",
+        "but what brings you to sauces so piquant?”"
+      ],
+      "note": "",
+      "page": 146
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "And he to me: “I speak unwillingly;",
+        "but your plain speech, that brings the memory",
+        "of the old world to me, is what compels me;",
+        "For it was I who led Ghisolabella",
+        "to do as the Marquis would have her do—",
+        "however they retell that filthy tale."
+      ],
+      "modern": [
+        "He answered: “I speak unwillingly;",
+        "but your plain speech, that brings the memory",
+        "of the old world to me, is what forces me;",
+        "For it was I who led Ghisolabella",
+        "to do as the Marquis would have her do—",
+        "however they retell that filthy tale."
+      ],
+      "note": "",
+      "page": 146
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 63,
+      "original": [
+        "I’m not the only Bolognese who weeps here;",
+        "indeed, this place is so crammed full of us",
+        "that not so many tongues have learned to say",
+        "sipa between the Savena and Reno;",
+        "if you want faith and testament of that,",
+        "just call to mind our avaricious hearts.”"
+      ],
+      "modern": [
+        "I’m not the only Bolognese who weeps here;",
+        "indeed, this place is so crammed full of us",
+        "that not so many tongues have learned to say",
+        "sipa between the Savena and Reno;",
+        "if you want faith and testament of that,",
+        "just call to mind our greedy hearts.”"
+      ],
+      "note": "",
+      "page": 147
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "And as he spoke, a demon cudgeled him",
+        "with his horsewhip and cried: “Be off, you pimp,",
+        "there are no women here for you to trick.”",
+        "I joined my escort once again; and then",
+        "with but few steps, we came upon a place",
+        "where, from the bank, a rocky ridge ran out."
+      ],
+      "modern": [
+        "And as he spoke, a demon cudgeled him",
+        "with his horsewhip and cried: “Be off, you pimp,",
+        "there are no women here for you to trick.”",
+        "I joined my escort once again; and then",
+        "with but few steps, we came on a place",
+        "where, from the bank, a rocky ridge ran out."
+      ],
+      "note": "",
+      "page": 147
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/bc61b9d6735d2930916cc28d.webp",
+          "width": 472,
+          "height": 602
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 147
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 75,
+      "original": [
+        "We climbed quite easily along that height;",
+        "and turning right upon its jagged back,",
+        "we took our leave of those eternal circlings.",
+        "When we had reached the point where that ridge opens",
+        "below to leave a passage for the lashed,",
+        "my guide said: “Stay, and make sure that the sight"
+      ],
+      "modern": [
+        "We climbed quite easily along that height;",
+        "and turning right on its jagged back,",
+        "we took our leave of those eternal circlings.",
+        "When we had reached the point where that ridge opens",
+        "below to leave a passage for the lashed,",
+        "my guide said: “Stay, and make sure that the sight"
+      ],
+      "note": "",
+      "page": 148
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "of still more ill—born spirits strikes your eyes,",
+        "for you have not yet seen their faces, since",
+        "they have been moving in our own direction.”",
+        "From the old bridge we looked down at the ranks",
+        "of those approaching from the other side;",
+        "they too were driven onward by the lash."
+      ],
+      "modern": [
+        "of still more ill—born spirits strikes your eyes,",
+        "for you have not yet seen their faces, since",
+        "they have been moving in our own direction.”",
+        "From the old bridge we looked down at the ranks",
+        "of those approaching from the other side;",
+        "they too were driven onward by the lash."
+      ],
+      "note": "",
+      "page": 148
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 87,
+      "original": [
+        "And my good master, though I had not asked,",
+        "urged me: “Look at that mighty one who comes",
+        "and does not seem to shed a tear of pain:",
+        "how he still keeps the image of a king!",
+        "That shade is Jason, who with heart and head",
+        "deprived the men of Colchis of their ram."
+      ],
+      "modern": [
+        "And my good master, though I had not asked,",
+        "urged me: “Look at that great one who comes",
+        "and does not seem to shed a tear of pain:",
+        "how he still keeps the image of a king!",
+        "That shade is Jason, who with heart and head",
+        "deprived the men of Colchis of their ram."
+      ],
+      "note": "",
+      "page": 148
+    },
+    {
+      "type": "passage",
+      "start": 88,
+      "end": 93,
+      "original": [
+        "He made a landfall on the isle of Lemnos",
+        "after its women, bold and pitiless,",
+        "had given all their island males to death.",
+        "With polished words and love signs he took in",
+        "Hypsipyle, the girl whose own deception",
+        "had earlier deceived the other women."
+      ],
+      "modern": [
+        "He made a landfall on the isle of Lemnos",
+        "after its women, bold and pitiless,",
+        "had given all their island males to death.",
+        "Jason won the girl Hypsipyle over",
+        "with charming words and promises of love,",
+        "although she herself had once tricked others."
+      ],
+      "note": "",
+      "page": 149
+    },
+    {
+      "type": "passage",
+      "start": 94,
+      "end": 99,
+      "original": [
+        "And he abandoned her, alone and pregnant;",
+        "such guilt condemns him to such punishment;",
+        "and for Medea, too, revenge is taken.",
+        "With him go those who cheated so: this is",
+        "enough for you to know of that first valley",
+        "and of the souls it clamps within its jaws.”"
+      ],
+      "modern": [
+        "And he abandoned her, alone and pregnant;",
+        "such guilt condemns him to such punishment;",
+        "and for Medea, too, revenge is taken.",
+        "With him go those who cheated so: this is",
+        "enough for you to know of that first valley",
+        "and of the souls it clamps inside its jaws.”"
+      ],
+      "note": "",
+      "page": 149
+    },
+    {
+      "type": "passage",
+      "start": 100,
+      "end": 105,
+      "original": [
+        "We were already where the narrow path",
+        "reaches and intersects the second bank",
+        "and serves as shoulder for another bridge.",
+        "We heard the people whine in the next pouch",
+        "and heard them as they snorted with their snouts;",
+        "we heard them use their palms to beat themselves."
+      ],
+      "modern": [
+        "We were already where the narrow path",
+        "reaches and intersects the second bank",
+        "and serves as shoulder for another bridge.",
+        "We heard the people whine in the next pouch",
+        "and heard them as they snorted with their snouts;",
+        "we heard them use their palms to beat themselves."
+      ],
+      "note": "(Flatterers lie in filth. The degrading substance turns dishonest speech into a visible, physical environment.)",
+      "page": 149
+    },
+    {
+      "type": "passage",
+      "start": 106,
+      "end": 111,
+      "original": [
+        "And exhalations, rising from below,",
+        "stuck to the banks, encrusting them with mold,",
+        "and so waged war against both eyes and nose.",
+        "The bottom is so deep, we found no spot",
+        "to see it from, except by climbing up",
+        "the arch until the bridge’s highest point."
+      ],
+      "modern": [
+        "Foul fumes rose from the ditch below,",
+        "clinging to its sides and leaving mold.",
+        "The sight and smell were both unbearable.",
+        "The bottom is so deep, we found no spot",
+        "to see it from, except by climbing up",
+        "the arch until the bridge’s highest point."
+      ],
+      "note": "",
+      "page": 150
+    },
+    {
+      "type": "passage",
+      "start": 112,
+      "end": 117,
+      "original": [
+        "This was the place we reached; the ditch beneath",
+        "held people plunged in excrement that seemed",
+        "as if it had been poured from human privies.",
+        "And while my eyes searched that abysmal sight,",
+        "I saw one with a head so smeared with shit,",
+        "one could not see if he were lay or cleric."
+      ],
+      "modern": [
+        "This was the place we reached; the ditch under",
+        "held people plunged in excrement that seemed",
+        "as if it had been poured from human privies.",
+        "And while my eyes searched that abysmal sight,",
+        "I saw one with a head so smeared with shit,",
+        "one could not see if he were lay or cleric."
+      ],
+      "note": "",
+      "page": 150
+    },
+    {
+      "type": "passage",
+      "start": 118,
+      "end": 126,
+      "original": [
+        "He howled: “Why do you stare more greedily",
+        "at me than at the others who are filthy?”",
+        "And I: “Because, if I remember right,",
+        "I have seen you before, with your hair dry;",
+        "and so I eye you more than all: you are",
+        "Alessio Interminei of Lucca.”‘",
+        "Then he continued, pounding on his pate:",
+        "“I am plunged here because of flatteries—",
+        "of which my tongue had such sufficiency.”"
+      ],
+      "modern": [
+        "He howled: “Why do you stare more greedily",
+        "at me than at the others who are filthy?”",
+        "And I: “Because, if I remember right,",
+        "“I knew you when your hair was clean and dry.",
+        "That is why I recognize you:",
+        "Alessio Interminei of Lucca.”",
+        "Then he continued, pounding on his pate:",
+        "“I am plunged here because of flatteries—",
+        "of which my tongue had such sufficiency.”"
+      ],
+      "note": "",
+      "page": 150
+    },
+    {
+      "type": "passage",
+      "start": 127,
+      "end": 132,
+      "original": [
+        "At which my guide advised me: “See you thrust",
+        "your head a little farther to the front,",
+        "so that your eyes can clearly glimpse the face",
+        "of that besmirched, bedraggled harridan",
+        "who scratches at herself with shit—filled nails,",
+        "and now she crouches, now she stands upright."
+      ],
+      "modern": [
+        "At which my guide advised me: “See you thrust",
+        "your head a little farther to the front,",
+        "so that your eyes can clearly glimpse the face",
+        "of that besmirched, bedraggled harridan",
+        "who scratches at herself with shit—filled nails,",
+        "and now she crouches, now she stands upright."
+      ],
+      "note": "",
+      "page": 151
+    },
+    {
+      "type": "passage",
+      "start": 133,
+      "end": 136,
+      "original": [
+        "That is Thais, the harlot who returned",
+        "her lover’s question, ‘Are you very grateful",
+        "to me?’ by saying, ‘Yes, enormously.'”",
+        "And now our sight has had its fill of this.”"
+      ],
+      "modern": [
+        "That is Thais, the harlot who returned",
+        "her lover’s question, ‘Are you very grateful",
+        "to me?’ by saying, ‘Yes, enormously.'”",
+        "And now our sight has had its fill of this.”"
+      ],
+      "note": "",
+      "page": 151
+    }
+  ],
+  "lineCount": 136
+}

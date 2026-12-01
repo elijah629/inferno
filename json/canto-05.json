@@ -1,0 +1,597 @@
+{
+  "number": 5,
+  "title": "The Tempest of Love",
+  "subtitle": "Circle II / Lust",
+  "firstPage": 40,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/a38886d92eaf12906353e779.webp",
+          "width": 984,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/4917da568aeefd68a033452f.webp",
+          "width": 602,
+          "height": 474
+        }
+      ],
+      "caption": "",
+      "page": 40
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "So I descended from the first enclosure",
+        "down to the second circle, that which girdles",
+        "less space but grief more great, that goads to weeping.",
+        "There dreadful Minos stands, gnashing his teeth:",
+        "examining the sins of those who enter,",
+        "he judges and assigns as his tail twines."
+      ],
+      "modern": [
+        "So from the first circle I went down farther",
+        "into the second, smaller in its space",
+        "but filled with deeper grief and sharper cries.",
+        "There stood the terrible Minos, baring his teeth;",
+        "he listened to the sins of those who entered,",
+        "judging each one as he curled his long tail."
+      ],
+      "note": "(Minos circles his tail to indicate a soul’s destination. The smaller circles are not less serious: Dante’s Hell narrows as guilt deepens.)",
+      "page": 40
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "I mean that when the spirit born to evil",
+        "appears before him, it confesses all;",
+        "and he, the connoisseur of sin, can tell",
+        "the depth in Hell appropriate to it;",
+        "as many times as Minos wraps his tail",
+        "around himself, that marks the sinner’s level."
+      ],
+      "modern": [
+        "Whenever a soul that had chosen evil",
+        "came before his seat, it told him everything;",
+        "he knew each form of sin, and with that knowledge",
+        "chose the place in Hell that suited it.",
+        "Each turn of his tail around his body",
+        "showed how many circles the soul must fall."
+      ],
+      "note": "",
+      "page": 41
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 15,
+      "original": [
+        "Always there is a crowd that stands before him:",
+        "each soul in turn advances toward that judgment;",
+        "they speak and hear, then they are cast below."
+      ],
+      "modern": [
+        "An endless line of spirits stood before him.",
+        "One after another confessed and heard the judgment,",
+        "and then was hurled below into the dark."
+      ],
+      "note": "",
+      "page": 41
+    },
+    {
+      "type": "passage",
+      "start": 16,
+      "end": 21,
+      "original": [
+        "Arresting his extraordinary task,",
+        "Minos, as soon as he had seen me, said:",
+        "“O you who reach this house of suffering,",
+        "be careful how you enter, whom you trust;",
+        "the gate is wide, but do not be deceived!”",
+        "To which my guide replied: “But why protest?"
+      ],
+      "modern": [
+        "When Minos saw me coming, he paused his work",
+        "and warned me: “You who enter this house of sorrow,",
+        "look carefully at the road you choose to take.",
+        "Be careful who you trust; the gate is wide,",
+        "yet a wide entrance may conceal great danger!”",
+        "My guide answered him: “Why do you object?"
+      ],
+      "note": "",
+      "page": 41
+    },
+    {
+      "type": "passage",
+      "start": 22,
+      "end": 27,
+      "original": [
+        "Do not attempt to block his fated path:",
+        "our passage has been willed above, where One",
+        "can do what He has willed; and ask no more.”",
+        "Now notes of desperation have begun",
+        "to overtake my hearing; now I come",
+        "where mighty lamentation beats against me."
+      ],
+      "modern": [
+        "Do not stand in the way of this appointed journey.",
+        "It has been willed above, in Heaven,",
+        "where every wish has power to become real. No more.”",
+        "Now I could hear the sounds of hopeless grief,",
+        "growing louder as we made our way",
+        "to where the cries beat hard against my ears."
+      ],
+      "note": "",
+      "page": 41
+    },
+    {
+      "type": "passage",
+      "start": 28,
+      "end": 33,
+      "original": [
+        "I reached a place where every light is muted,",
+        "which bellows like the sea beneath a tempest,",
+        "when it is battered by opposing winds.",
+        "The hellish hurricane, which never rests,",
+        "drives on the spirits with its violence:",
+        "wheeling and pounding, it harasses them."
+      ],
+      "modern": [
+        "I entered a dark place where light was swallowed,",
+        "roaring like the sea in a violent storm",
+        "when strong winds drive against each other’s waves.",
+        "A fierce and ceaseless whirlwind filled the air,",
+        "dragging the spirits onward in its fury,",
+        "hurling them around, above, and down again."
+      ],
+      "note": "(The storm is the contrapasso for lust: those who let desire sweep away reason are now swept endlessly by a violent wind.)",
+      "page": 42
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "When they come up against the ruined slope,",
+        "then there are cries and wailing and lament,",
+        "and there they curse the force of the divine.",
+        "I learned that those who undergo this torment",
+        "are damned because they sinned within the flesh,",
+        "subjecting reason to the rule of lust."
+      ],
+      "modern": [
+        "Whenever they struck the broken rocky slope,",
+        "their screams and cries rose over the wind;",
+        "there they cursed the power that had judged them.",
+        "I learned that these tormented souls had given",
+        "their judgment and their reason over to lust,",
+        "allowing the hunger of the flesh to rule."
+      ],
+      "note": "",
+      "page": 42
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "And as, in the cold season, starlings’ wings",
+        "bear them along in broad and crowded ranks",
+        "so does that blast bear on the guilty spirits:",
+        "now here, now there, now down, now up, it drives them.",
+        "There is no hope that ever comforts them—",
+        "no hope for rest and none for lesser pain."
+      ],
+      "modern": [
+        "As winter starlings gather in great flocks",
+        "and cross the cold sky in crowded, moving ranks,",
+        "so did the storm carry those ruined souls.",
+        "Now up, now down, now here and there they flew;",
+        "no comforting hope ever came to them,",
+        "no hope of peace or lessening of their pain."
+      ],
+      "note": "",
+      "page": 42
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "And just as cranes in flight will chant their lays,",
+        "arraying their long file across the air,",
+        "so did the shades I saw approaching, borne",
+        "by that assailing wind, lament and moan;",
+        "so that I asked him: “Master, who are those",
+        "who suffer punishment in this dark air?”"
+      ],
+      "modern": [
+        "And as cranes in flight call to one another,",
+        "drawing out a long line of lament across the sky,",
+        "so did the shadows drift toward us together,",
+        "crying and moaning under the cruel wind.",
+        "I turned to my guide and asked: “Who are those",
+        "suffering so terribly in this dark air?”"
+      ],
+      "note": "",
+      "page": 43
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "“The first of those about whose history",
+        "you want to know,” my master then told me",
+        "“once ruled as empress over many nations.",
+        "Her vice of lust became so customary",
+        "that she made license licit in her laws",
+        "to free her from the scandal she had caused."
+      ],
+      "modern": [
+        "“The first of those whose stories you wish to hear,”",
+        "my teacher answered, “was an empress once,",
+        "who ruled across a great expanse of nations.",
+        "She gave herself so freely to desire",
+        "that she changed the laws to make lust permitted,",
+        "and tried to hide the shame of what she had done."
+      ],
+      "note": "(Virgil names literary and historical lovers, including Dido and Helen. Such references invite comparison with Homer and with the Aeneid.)",
+      "page": 43
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 63,
+      "original": [
+        "She is Semiramis, of whom we read",
+        "that she was Ninus’ wife and his successor:",
+        "she held the land the Sultan now commands.",
+        "That other spirit killed herself for love,",
+        "and she betrayed the ashes of Sychaeus;",
+        "the wanton Cleopatra follows next."
+      ],
+      "modern": [
+        "Her name was Semiramis. The ancient stories",
+        "call her the wife and successor of Ninus;",
+        "her land is ruled today by the Sultan.",
+        "That woman took her life because of love;",
+        "she broke her promise to Sychaeus’ ashes.",
+        "Beside her moves Cleopatra, bold and lustful."
+      ],
+      "note": "",
+      "page": 43
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "See Helen, for whose sake so many years",
+        "of evil had to pass; see great Achilles,",
+        "who finally met love-in his last battle.",
+        "See Paris, Tristan . . .”—and he pointed out",
+        "and named to me more than a thousand shades",
+        "departed from our life because of love."
+      ],
+      "modern": [
+        "Look there at Helen, whose beauty brought long years",
+        "of grief and war; and noble Achilles,",
+        "who finally met his ruin because of love.",
+        "And there are Paris and Tristan ...” My guide",
+        "named more than a thousand others to me,",
+        "souls who had lost their lives through loving wrongly."
+      ],
+      "note": "",
+      "page": 44
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 75,
+      "original": [
+        "No sooner had I heard my teacher name",
+        "the ancient ladies and the knights, than pity",
+        "seized me, and I was like a man astray.",
+        "My first words: “Poet, I should willingly",
+        "speak with those two who go together there",
+        "and seem so lightly carried by the wind.”"
+      ],
+      "modern": [
+        "The names of ancient women and brave knights",
+        "filled me with such a deep and troubled pity",
+        "that for a moment I could scarcely think.",
+        "At last I said: “Poet, I would gladly speak",
+        "to those two spirits flying side by side,",
+        "who seem to float so lightly in the wind.”"
+      ],
+      "note": "",
+      "page": 44
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/f231fc3a10169964a2a3c615.webp",
+          "width": 602,
+          "height": 468
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 44
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "And he to me: “You’ll see when they draw closer",
+        "to us, and then you may appeal to them",
+        "by that love which impels them. They will come.”",
+        "No sooner had the wind bent them toward us",
+        "than I urged on my voice: “O battered souls",
+        "if One does not forbid it, speak with us.”"
+      ],
+      "modern": [
+        "He answered: “Watch until they draw more closely;",
+        "then call to them by the power of the love",
+        "that moves them. They will come when they hear you.”",
+        "When the wind brought them near, I raised my voice:",
+        "“O battered, weary souls, come speak with us,",
+        "if Heaven has not forbidden you to answer.”"
+      ],
+      "note": "",
+      "page": 45
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 87,
+      "original": [
+        "Even as doves when summoned by desire,",
+        "borne forward by their will, move through the air",
+        "with wings uplifted, still, to their sweet nest,",
+        "those spirits left the ranks where Dido suffers",
+        "approaching us through the malignant air;",
+        "so powerful had been my loving cry."
+      ],
+      "modern": [
+        "Like doves whose strong desire for their sweet nest",
+        "carries them through the air with steady wings,",
+        "drawn onward by a longing in their hearts,",
+        "those spirits left the company around Dido",
+        "and came to us through the dark, cruel wind;",
+        "so great had been the feeling in my call."
+      ],
+      "note": "",
+      "page": 45
+    },
+    {
+      "type": "passage",
+      "start": 88,
+      "end": 93,
+      "original": [
+        "“O living being, gracious and benign,",
+        "who through the darkened air have come to visit",
+        "our souls that stained the world with blood, if He",
+        "who rules the universe were friend to us",
+        "then we should pray to Him to give you peace",
+        "for you have pitied our atrocious state."
+      ],
+      "modern": [
+        "“O living soul, so generous and gentle,",
+        "who traveled through the darkness to visit us",
+        "whose lives have stained the earth with blood,",
+        "if the Lord who rules the world were kind to us,",
+        "we would pray to Him to give you peace,",
+        "because you feel compassion for our grief."
+      ],
+      "note": "(Francesca speaks beautifully, even persuasively; her language repeatedly makes Love the agent. Ask whether she is accepting responsibility for her choices.)",
+      "page": 45
+    },
+    {
+      "type": "passage",
+      "start": 94,
+      "end": 99,
+      "original": [
+        "Whatever pleases you to hear and speak",
+        "will please us, too, to hear and speak with you,",
+        "now while the wind is silent, in this place.",
+        "The land where I was born lies on that shore",
+        "to which the Po together with the waters",
+        "that follow it descends to final rest."
+      ],
+      "modern": [
+        "Whatever you would like to hear or say,",
+        "we shall be glad to speak and listen too,",
+        "while for this moment the bitter wind is still.",
+        "The land where I was born lies by the sea",
+        "where the river Po and all its smaller streams",
+        "run down together to their place of rest."
+      ],
+      "note": "",
+      "page": 46
+    },
+    {
+      "type": "passage",
+      "start": 100,
+      "end": 102,
+      "original": [
+        "Love, that can quickly seize the gentle heart,",
+        "took hold of him because of the fair body",
+        "taken from me—how that was done still wounds me."
+      ],
+      "modern": [
+        "Love, which can seize a gentle heart so quickly,",
+        "seized him with passion for the beauty of the body",
+        "that was taken from me; how it happened still wounds me."
+      ],
+      "note": "",
+      "page": 46
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 108,
+      "original": [
+        "Love, that releases no beloved from loving,",
+        "took hold of me so strongly through his beauty",
+        "that, as you see, it has not left me yet.",
+        "Love led the two of us unto one death.",
+        "Caina waits for him who took our life.”",
+        "These words were borne across from them to us."
+      ],
+      "modern": [
+        "Love, which demands that those who are loved love back,",
+        "gripped me so tightly through the beauty of this man",
+        "that, as you see, its hold has never left me.",
+        "Love led the two of us to meet one death.",
+        "Caina waits for the man who took our lives.”",
+        "So she spoke, and her words came to us on the wind."
+      ],
+      "note": "",
+      "page": 46
+    },
+    {
+      "type": "passage",
+      "start": 109,
+      "end": 114,
+      "original": [
+        "When I had listened to those injured souls,",
+        "I bent my head and held it low until",
+        "the poet asked of me: “What are you thinking?”",
+        "When I replied, my words began: “Alas,",
+        "how many gentle thoughts, how deep a longing,",
+        "had led them to the agonizing pass!”"
+      ],
+      "modern": [
+        "Hearing those wounded spirits tell their story,",
+        "I bent my head and held it bowed in silence",
+        "until my teacher asked: “What are you thinking?”",
+        "I answered: “Alas, what tender dreams they cherished,",
+        "what strong desires and beautiful hopes",
+        "have led these two to such a bitter end!”"
+      ],
+      "note": "",
+      "page": 46
+    },
+    {
+      "type": "passage",
+      "start": 115,
+      "end": 120,
+      "original": [
+        "Then I addressed my speech again to them,",
+        "and I began: “Francesca, your afflictions",
+        "move me to tears of sorrow and of pity.",
+        "But tell me, in the time of gentle sighs,",
+        "with what and in what way did Love allow you",
+        "to recognize your still uncertain longings?”"
+      ],
+      "modern": [
+        "Then I turned again to speak directly to them:",
+        "“Francesca, all your suffering moves me so deeply",
+        "that sorrow and compassion fill my eyes with tears.",
+        "But tell me: when your love was still uncertain,",
+        "when you only knew it through gentle sighs,",
+        "how did you discover what each of you desired?”"
+      ],
+      "note": "",
+      "page": 47
+    },
+    {
+      "type": "passage",
+      "start": 121,
+      "end": 126,
+      "original": [
+        "And she to me: “There is no greater sorrow",
+        "than thinking back upon a happy time",
+        "in misery—and this your teacher knows.",
+        "Yet if you long so much to understand",
+        "the first root of our love, then I shall tell",
+        "my tale to you as one who weeps and speaks."
+      ],
+      "modern": [
+        "She answered me: “There is no deeper grief",
+        "than to remember happy days",
+        "while living in a time of sorrow. Your teacher knows.",
+        "Yet since you long to hear how love began,",
+        "I will tell the story, though my words",
+        "will rise through tears that I can scarcely hold."
+      ],
+      "note": "(Francesca and Paolo were reading about Lancelot. A book becomes the turning point of their relationship: literature can shape action, not merely describe it.)",
+      "page": 47
+    },
+    {
+      "type": "passage",
+      "start": 127,
+      "end": 132,
+      "original": [
+        "One day, to pass the time away, we read",
+        "of Lancelot—how love had overcome him.",
+        "We were alone, and we suspected nothing.",
+        "And time and time again that reading led",
+        "our eyes to meet, and made our faces pale,",
+        "and yet one point alone defeated us."
+      ],
+      "modern": [
+        "One day, for pleasure, we were reading together",
+        "the story of Lancelot and the love that seized him.",
+        "We were alone and never dreamed of danger.",
+        "Again and again we looked up from the book,",
+        "our eyes meeting, the color draining from our faces;",
+        "but only one moment overcame our strength."
+      ],
+      "note": "",
+      "page": 47
+    },
+    {
+      "type": "passage",
+      "start": 133,
+      "end": 138,
+      "original": [
+        "When we had read how the desired smile",
+        "was kissed by one who was so true a lover,",
+        "this one, who never shall be parted from me,",
+        "while all his body trembled, kissed my mouth.",
+        "A Gallehault indeed, that book and he",
+        "who wrote it, too; that day we read no more.”"
+      ],
+      "modern": [
+        "We read the passage where the loving knight",
+        "placed a kiss upon the smile he longed for;",
+        "and this one, who will never leave my side,",
+        "all trembling, bent toward me and kissed my mouth.",
+        "That book, and the hand that wrote it, brought us together;",
+        "we turned no more pages for the rest of that day.”"
+      ],
+      "note": "",
+      "page": 48
+    },
+    {
+      "type": "passage",
+      "start": 139,
+      "end": 142,
+      "original": [
+        "And while one spirit said these words to me,",
+        "the other wept, so that—because of pity—",
+        "I fainted, as if I had met my death.",
+        "And then I fell as a dead body falls."
+      ],
+      "modern": [
+        "While she told her story, the other spirit",
+        "stood beside her weeping. So much pity",
+        "overcame me that my senses failed entirely;",
+        "and I fell to the ground as though I were dead."
+      ],
+      "note": "(Dante’s fainting ends the canto. Sympathy for a sinner does not automatically mean the poem declares the sin harmless. That tension is a strong commentary point.)",
+      "page": 48
+    }
+  ],
+  "lineCount": 142
+}

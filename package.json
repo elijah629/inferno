@@ -1,0 +1,6 @@
+{
+  "name":"inferno-reader",
+  "version":"2.0.0",
+  "private":true,
+  "scripts":{"build":"python3 scripts/build.py","dev":"python3 -m http.server 8000 --directory public","test":"python3 tests/check.py && node --check src/app.js && node --check public/sw.js"}
+}

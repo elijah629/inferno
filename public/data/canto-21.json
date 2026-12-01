@@ -1,0 +1,569 @@
+{
+  "number": 21,
+  "title": "Pitch and the Malebranche",
+  "subtitle": "Circle VIII, bolgia 5",
+  "firstPage": 167,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/40d5b7b9ad5724d443a0c17d.webp",
+          "width": 1003,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/61d377e35be8c1c275680756.webp",
+          "width": 602,
+          "height": 472
+        }
+      ],
+      "caption": "",
+      "page": 167
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "We came along from one bridge to another,",
+        "talking of things my Comedy is not",
+        "concerned to sing. We held fast to the summit,",
+        "then stayed our steps to spy the other cleft",
+        "of Malebolge and other vain laments.",
+        "I saw that it was wonderfully dark."
+      ],
+      "modern": [
+        "We walked from one stone bridge to the next,",
+        "talking of things my poem does not need to tell.",
+        "We kept moving along the narrow ridge.",
+        "At last we stopped to look down",
+        "into the next deep trench of Malebolge.",
+        "It was almost completely dark."
+      ],
+      "note": "(The boiling pitch hides corrupt public officials. The image turns secret dealing into a filthy substance that conceals bodies.)",
+      "page": 167
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "As in the arsenal of the Venetians,",
+        "all winter long a stew of sticky pitch",
+        "boils up to patch their sick and tattered ships",
+        "that cannot sail (instead of voyaging,",
+        "some build new keels, some tow and tar the ribs",
+        "of hulls worn out by too much journeying;"
+      ],
+      "modern": [
+        "In the shipyards of Venice, during winter,",
+        "workers boil great pots of sticky tar",
+        "to seal the cracks of damaged ships.",
+        "The ships cannot sail, so workers repair them.",
+        "Some build new bottoms or patch the sides;",
+        "others strengthen the old wooden frames."
+      ],
+      "note": "",
+      "page": 168
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "some hammer at the prow, some at the stern,",
+        "and some make oars, and some braid ropes and cords;",
+        "one mends the jib, another, the mainsail);",
+        "so, not by fire but by the art of God,",
+        "below there boiled a thick and tarry mass",
+        "that covered all the banks with clamminess."
+      ],
+      "modern": [
+        "Some hammer at the front and back,",
+        "some make oars or twist new ropes,",
+        "and others mend the sails.",
+        "In the same way, a thick black tar",
+        "boiled in the ditch below us,",
+        "heated by God’s judgment, not by fire."
+      ],
+      "note": "",
+      "page": 168
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "I saw it, but I could not see within it;",
+        "no thing was visible but boiling bubbles,",
+        "the swelling of the pitch; and then it settled.",
+        "And while I watched below attentively,",
+        "my guide called out to me: “Take care! Take care!”",
+        "And then, from where I stood, he drew me near."
+      ],
+      "modern": [
+        "I could see nothing inside the tar,",
+        "only bubbles rising and bursting,",
+        "and the surface swelling before it fell.",
+        "As I stared down into the ditch,",
+        "my guide shouted, “Careful! Watch out!”",
+        "He pulled me back beside him."
+      ],
+      "note": "",
+      "page": 168
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 30,
+      "original": [
+        "I turned around as one who is impatient",
+        "to see what he should shun but is dashed down",
+        "beneath the terror he has undergone,",
+        "who does not stop his flight and yet would look.",
+        "And then in back of us I saw a black",
+        "demon as he came racing up the crags."
+      ],
+      "modern": [
+        "I turned like someone who wants to see",
+        "what has frightened him, but is too afraid",
+        "to stop and look at it properly.",
+        "While running, I glanced behind us.",
+        "A dark demon was racing up the rocky path,",
+        "his wings spread wide."
+      ],
+      "note": "",
+      "page": 169
+    },
+    {
+      "type": "passage",
+      "start": 31,
+      "end": 36,
+      "original": [
+        "Ah, he was surely barbarous to see!",
+        "And how relentless seemed to me his acts!",
+        "His wings were open and his feet were lithe;",
+        "across his shoulder, which was sharp and high,",
+        "he had slung a sinner, upward from the thighs;",
+        "in front, the demon gripped him by the ankles."
+      ],
+      "modern": [
+        "He was terrible to look at:",
+        "violent in every movement,",
+        "with powerful feet and great black wings.",
+        "He carried a sinner across one shoulder,",
+        "holding the man by his ankles",
+        "so that his body hung upside down."
+      ],
+      "note": "(The Malebranche are devils with comic, grotesque names. Their threatening jokes also make this a darkly satirical canto.)",
+      "page": 169
+    },
+    {
+      "type": "passage",
+      "start": 37,
+      "end": 42,
+      "original": [
+        "Then from our bridge, he called: “O Malebranche,",
+        "I’ve got an elder of Saint Zita for you!",
+        "Shove this one under—I’ll go back for more—",
+        "his city is well furnished with such stores;",
+        "there, everyone’s a grafter but Bonturo;",
+        "and there—for cash—they’ll change a no to yes.”"
+      ],
+      "modern": [
+        "From the bridge the demon shouted,",
+        "“Malebranche, here is a new man from Lucca!",
+        "Throw him into the tar. I will bring more.",
+        "“His city is full of officials who take bribes.",
+        "Nearly everyone there can be bought,",
+        "turning a no into a yes for money.”"
+      ],
+      "note": "",
+      "page": 169
+    },
+    {
+      "type": "passage",
+      "start": 43,
+      "end": 48,
+      "original": [
+        "He threw the sinner down, then wheeled along",
+        "The stony cliff: no mastiff’s ever been",
+        "unleashed with so much haste to chase a thief.",
+        "The sinner plunged, then surfaced, black with pitch;",
+        "but now the demons, from beneath the bridge,",
+        "shouted: “The Sacred Face has no place here;"
+      ],
+      "modern": [
+        "He threw the man down and rushed away,",
+        "faster than any hunting dog",
+        "running after a thief.",
+        "The sinner sank and rose, covered in tar.",
+        "The demons shouted from beneath the bridge,",
+        "“You cannot pray for help in this place!"
+      ],
+      "note": "",
+      "page": 170
+    },
+    {
+      "type": "passage",
+      "start": 49,
+      "end": 54,
+      "original": [
+        "here we swim differently than in the Serchio;",
+        "if you don’t want to feel our grappling hooks,",
+        "don’t try to lift yourself above that ditch.”",
+        "They pricked him with a hundred prongs and more,",
+        "then taunted: “Here one dances under cover,",
+        "so try to grab your secret graft below.”"
+      ],
+      "modern": [
+        "“This is not the river Serchio.",
+        "Stay under the surface, or our hooks",
+        "will drag you back into the boiling tar!”",
+        "They jabbed him with their iron hooks and laughed.",
+        "“Keep your stolen money hidden down there!",
+        "Here you must dance below the surface.”"
+      ],
+      "note": "",
+      "page": 170
+    },
+    {
+      "type": "passage",
+      "start": 55,
+      "end": 60,
+      "original": [
+        "The demons did the same as any cook",
+        "who has his urchins force the meat with hooks",
+        "deep down into the pot, that it not float.",
+        "Then my good master said to me: “Don’t let",
+        "those demons see that you are here; take care",
+        "to crouch behind the cover of a crag."
+      ],
+      "modern": [
+        "They were like cooks who push meat",
+        "down into boiling water with long forks",
+        "to keep it from floating to the top.",
+        "My guide said, “Hide behind that rock.",
+        "Do not let the demons notice you,",
+        "or they will try to frighten you."
+      ],
+      "note": "",
+      "page": 170
+    },
+    {
+      "type": "passage",
+      "start": 61,
+      "end": 66,
+      "original": [
+        "No matter what offense they offer me,",
+        "don’t be afraid; I know how these things go—",
+        "I’ve had to face such fracases before.”",
+        "When this was said, he moved beyond the bridgehead.",
+        "And on the sixth embankment, he had need",
+        "to show his imperturbability."
+      ],
+      "modern": [
+        "“Whatever they say or do to me,",
+        "do not be afraid. I have faced",
+        "creatures like these before.”",
+        "Then he walked out from behind the bridge,",
+        "and on the next bank he had to show",
+        "that he was not afraid."
+      ],
+      "note": "",
+      "page": 171
+    },
+    {
+      "type": "passage",
+      "start": 67,
+      "end": 72,
+      "original": [
+        "With the same frenzy, with the brouhaha",
+        "of dogs, when they beset a poor wretch who",
+        "then stops dead in his tracks as if to beg,",
+        "so, from beneath the bridge, the demons rushed",
+        "against my guide with all their prongs, but he",
+        "called out: “Can’t you forget your savagery!"
+      ],
+      "modern": [
+        "The demons rushed at him like angry dogs",
+        "surrounding a frightened traveler,",
+        "all shouting and raising their iron hooks.",
+        "They crowded around my guide,",
+        "but he called, “Stop this!",
+        "Do not attack before you listen."
+      ],
+      "note": "",
+      "page": 171
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/cf437c6b10367ae2ec3ebf7a.webp",
+          "width": 602,
+          "height": 472
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 171
+    },
+    {
+      "type": "passage",
+      "start": 73,
+      "end": 78,
+      "original": [
+        "Before you try to maul me, just let one",
+        "of all your troop step forward. Hear me out,",
+        "and then decide if I am to be hooked.”",
+        "At this they howled, “Let Malacoda go!”",
+        "And one of them moved up—the others stayed—",
+        "and as he came, he asked: “How can he win?”"
+      ],
+      "modern": [
+        "“Send one of your leaders to speak to me.",
+        "Hear what I have to say first,",
+        "then decide whether to use those hooks.”",
+        "They shouted, “Send Malacoda!”",
+        "One demon stepped forward while the rest stayed back.",
+        "He demanded to know why we had come."
+      ],
+      "note": "",
+      "page": 172
+    },
+    {
+      "type": "passage",
+      "start": 79,
+      "end": 84,
+      "original": [
+        "“O Malacoda, do you think I’ve come,”",
+        "my master answered him, “already armed—",
+        "as you can see—against your obstacles,",
+        "without the will of God and helpful fate?",
+        "Let us move on; it is the will of Heaven",
+        "for me to show this wild way to another.”"
+      ],
+      "modern": [
+        "My guide replied, “Do you think I could",
+        "pass all these dangers alone,",
+        "without help from a power greater than yours?",
+        "“God himself has allowed me to travel here.",
+        "I must show another person",
+        "the terrible things that happen below.”"
+      ],
+      "note": "",
+      "page": 172
+    },
+    {
+      "type": "passage",
+      "start": 85,
+      "end": 90,
+      "original": [
+        "At this the pride of Malacoda fell;",
+        "his prong dropped to his feet. He told his fellows:",
+        "“Since that’s the way things stand, let us not wound him.”",
+        "My guide then spoke to me: “O you, who crouch,",
+        "bent low among the bridge’s splintered rocks,",
+        "you can feel safe—and now return to me.”"
+      ],
+      "modern": [
+        "Malacoda lowered his hook.",
+        "“If Heaven commands it,” he told the others,",
+        "“we must not harm these travelers.”",
+        "Then my guide called to me, “Come out.",
+        "You can leave your hiding place now.",
+        "The demons have agreed not to hurt us.”"
+      ],
+      "note": "(The demons promise a safe route. Consider whether a guide should trust people who are defined by deceit.)",
+      "page": 172
+    },
+    {
+      "type": "passage",
+      "start": 91,
+      "end": 96,
+      "original": [
+        "At this I moved and quickly came to him.",
+        "The devils had edged forward, all of them;",
+        "I feared that they might fail to keep their word:",
+        "just so, I saw the infantry when they",
+        "marched out, under safe conduct, from Caprona;",
+        "they trembled when they passed their enemies."
+      ],
+      "modern": [
+        "I hurried to his side.",
+        "All the demons crowded toward us,",
+        "and I feared they would break their promise.",
+        "I remembered soldiers marching from Caprona,",
+        "protected by an agreement with their enemies,",
+        "yet afraid as they passed through them."
+      ],
+      "note": "",
+      "page": 173
+    },
+    {
+      "type": "passage",
+      "start": 97,
+      "end": 102,
+      "original": [
+        "My body huddled closer to my guide;",
+        "I did not let the demons out of sight;",
+        "the looks they cast at us were less than kind.",
+        "They bent their hooks and shouted to each other:",
+        "“And shall I give it to him on the rump?”",
+        "And all of them replied, “Yes, let him have it!”"
+      ],
+      "modern": [
+        "I stayed close to my guide",
+        "and watched every demon carefully.",
+        "Their angry faces promised trouble.",
+        "They raised their hooks and whispered,",
+        "“Shall we stab him from behind?”",
+        "The others shouted, “Yes, do it!”"
+      ],
+      "note": "",
+      "page": 173
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 108,
+      "original": [
+        "But Malacoda, still in conversation",
+        "with my good guide, turned quickly to his squadron",
+        "and said: “Be still, Scarmiglione, still!”",
+        "To us he said: “There is no use in going",
+        "much farther on this ridge, because the sixth",
+        "bridge—at the bottom there—is smashed to bits."
+      ],
+      "modern": [
+        "Malacoda turned to his companions",
+        "and cried, “Stop, Scarmiglione!",
+        "Put that hook away!”",
+        "Then he told us, “You cannot keep going",
+        "along this bridge. The next stone arch",
+        "has fallen into pieces.”"
+      ],
+      "note": "",
+      "page": 173
+    },
+    {
+      "type": "passage",
+      "start": 109,
+      "end": 114,
+      "original": [
+        "Yet if you two still want to go ahead,",
+        "move up and walk along this rocky edge;",
+        "nearby, another ridge will form a path.",
+        "Five hours from this hour yesterday,",
+        "one thousand and two hundred sixty—six",
+        "years passed since that roadway was shattered here."
+      ],
+      "modern": [
+        "“If you want to continue,",
+        "follow this bank for a little while.",
+        "There is another crossing not far away.”",
+        "Five hours from this hour yesterday,",
+        "one thousand and two hundred sixty—six",
+        "years passed since that roadway was shattered here."
+      ],
+      "note": "",
+      "page": 174
+    },
+    {
+      "type": "passage",
+      "start": 115,
+      "end": 120,
+      "original": [
+        "I’m sending ten of mine out there to see",
+        "if any sinner lifts his head for air;",
+        "go with my men—there is no malice in them.”",
+        "“Step forward, Alichino and Calcabrina,”",
+        "he then began to say, “and you, Cagnazzo;",
+        "and Barbariccia, who can lead the ten."
+      ],
+      "modern": [
+        "“I will send ten of my demons ahead",
+        "to check the tar for escaping sinners.",
+        "You may walk with them; they will not hurt you.”",
+        "“Step forward, Alichino and Calcabrina,”",
+        "he then began to say, “and you, Cagnazzo;",
+        "and Barbariccia, who can lead the ten."
+      ],
+      "note": "",
+      "page": 174
+    },
+    {
+      "type": "passage",
+      "start": 121,
+      "end": 126,
+      "original": [
+        "Let Libicocco go, and Draghignazzo",
+        "and tusky Ciriatto and Graffiacane",
+        "and Farfarello and mad Rubicante.",
+        "Search all around the clammy stew of pitch;",
+        "keep these two safe and sound till the next ridge",
+        "that rises without break across the dens.”"
+      ],
+      "modern": [
+        "Let Libicocco go, and Draghignazzo",
+        "and tusky Ciriatto and Graffiacane",
+        "and Farfarello and mad Rubicante.",
+        "“Watch the boiling tar, all of you.",
+        "Keep these travelers safe until they reach",
+        "the next stone bridge.”"
+      ],
+      "note": "",
+      "page": 174
+    },
+    {
+      "type": "passage",
+      "start": 127,
+      "end": 132,
+      "original": [
+        "“Ah me! What is this, master, that I see?”",
+        "I said. “Can’t we do without company?",
+        "If you know how to go, I want no escort.",
+        "If you are just as keen as usual,",
+        "can’t you see how those demons grind their teeth?",
+        "Their brows are menacing, they promise trouble.”"
+      ],
+      "modern": [
+        "“What are we doing?” I asked my guide.",
+        "“Can we not go without these demons?",
+        "You know the way. We need no escort.",
+        "“Look at their faces and grinding teeth.",
+        "Surely you can see they mean us harm.",
+        "I do not trust them.”"
+      ],
+      "note": "",
+      "page": 174
+    },
+    {
+      "type": "passage",
+      "start": 133,
+      "end": 139,
+      "original": [
+        "And he to me: “I do not want you frightened:",
+        "just let them gnash away as they may wish;",
+        "they do it for the wretches boiled in pitch.”",
+        "They turned around along the left hand bank:",
+        "but first each pressed his tongue between his teeth",
+        "as signal for their leader, Barbariccia.",
+        "And he had made a trumpet of his ass."
+      ],
+      "modern": [
+        "He answered, “Do not be afraid.",
+        "Their anger is for the guilty souls",
+        "who must stay under the boiling tar.”",
+        "The demons turned to the left.",
+        "Each bit his tongue as a secret signal",
+        "to their leader, Barbariccia.",
+        "And their leader answered with a rude blast of wind."
+      ],
+      "note": "",
+      "page": 175
+    }
+  ],
+  "lineCount": 139
+}

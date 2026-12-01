@@ -1,0 +1,557 @@
+{
+  "number": 9,
+  "title": "The City of Dis",
+  "subtitle": "Dis / the approach to Circle VI",
+  "firstPage": 73,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/4f7fcd90187328888cbdcae2.webp",
+          "width": 973,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/bf6e4adbe4fc1122b89e3716.webp",
+          "width": 602,
+          "height": 473
+        }
+      ],
+      "caption": "",
+      "page": 73
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "The color cowardice displayed in me",
+        "when I saw that my guide was driven back,",
+        "made him more quickly mask his own new pallor.",
+        "He stood alert, like an attentive listener,",
+        "because his eye could hardly journey far",
+        "across the black air and the heavy fog."
+      ],
+      "modern": [
+        "When my guide saw fear spread across my face,",
+        "he quickly tried to hide",
+        "the worry I had noticed on his own.",
+        "He stood still and listened closely.",
+        "The air was too dark and thick with fog",
+        "for him to see what lay ahead."
+      ],
+      "note": "(The Furies try to terrify Dante; Medusa threatens to turn him to stone. Virgil shields his eyes.)",
+      "page": 73
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "“We have to win this battle,” he began,",
+        "“if not. . . But one so great had offered help.",
+        "How slow that someone’s coming to see me!”",
+        "But I saw well enough how he had covered",
+        "his first words with the words that followed after—",
+        "so different from what he had said before;"
+      ],
+      "modern": [
+        "“We must get through,” he began. “If not ...",
+        "But someone powerful promised help.",
+        "Why is that help taking so long?”",
+        "I could tell he was trying to cover",
+        "his first uncertain words with new ones,",
+        "but what he said did not quite fit."
+      ],
+      "note": "",
+      "page": 74
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "nevertheless, his speech made me afraid,",
+        "because I drew out from his broken phrase",
+        "a meaning worse—perhaps—than he’d intended.",
+        "“Does anyone from the first circle, one",
+        "whose only punishment is crippled hope,",
+        "ever descend so deep in this sad hollow?”"
+      ],
+      "modern": [
+        "His broken speech made me even more afraid.",
+        "I imagined something worse in his words",
+        "than he may actually have meant.",
+        "“Does anyone from the first circle",
+        "ever come this far down into Hell?” I asked.",
+        "“Anyone who lives without hope?”"
+      ],
+      "note": "",
+      "page": 74
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "That was my question. And he answered so:",
+        "“It is quite rare for one of us to go",
+        "along the way that I have taken now.",
+        "But I, in truth, have been here once before:",
+        "that savage witch Erichtho, she who called",
+        "the shades back to their bodies, summoned me."
+      ],
+      "modern": [
+        "That was my question. And he answered so:",
+        "“It is quite rare for one of us to go",
+        "along the way that I have taken now.",
+        "“I have been this deep before,” he answered.",
+        "“A terrible witch named Erichtho once called me",
+        "to bring a spirit up from the lowest pit."
+      ],
+      "note": "",
+      "page": 74
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 30,
+      "original": [
+        "My flesh had not been long stripped off when she",
+        "had me descend through all the rings of Hell,",
+        "to draw a spirit back from Judas’ circle.",
+        "That is the deepest and the darkest place,",
+        "the farthest from the heaven that girds all:",
+        "so rest assured, I know the pathway well."
+      ],
+      "modern": [
+        "My flesh had not been long stripped off when she",
+        "had me descend through all the rings of Hell,",
+        "to draw a spirit back from Judas’ circle.",
+        "That is the deepest and darkest place,",
+        "farthest from the sky above us.",
+        "So trust me: I know the way.”"
+      ],
+      "note": "",
+      "page": 74
+    },
+    {
+      "type": "passage",
+      "start": 31,
+      "end": 36,
+      "original": [
+        "This swamp that breeds and breathes the giant stench",
+        "surrounds the city of the sorrowing,",
+        "which now we cannot enter without anger.”",
+        "And he said more, but I cannot remember",
+        "because my eyes had wholly taken me",
+        "to that high tower with the glowing summit"
+      ],
+      "modern": [
+        "This swamp that breeds and breathes the giant stench",
+        "surrounds the city of the sorrowing,",
+        "which now we cannot enter without anger.”",
+        "And he said more, but I cannot remember",
+        "because my eyes had wholly taken me",
+        "to that high tower with the glowing summit"
+      ],
+      "note": "",
+      "page": 75
+    },
+    {
+      "type": "passage",
+      "start": 37,
+      "end": 42,
+      "original": [
+        "where, at one single point, there suddenly",
+        "stood three infernal Furies flecked with blood,",
+        "who had the limbs of women and their ways",
+        "but wore, as girdles, snakes of deepest green;",
+        "small serpents and horned vipers formed their hairs,",
+        "and these were used to bind their bestial temples."
+      ],
+      "modern": [
+        "All at once, I saw three Furies",
+        "standing on the tower, stained with blood,",
+        "with the bodies of women and terrible faces.",
+        "but wore, as girdles, snakes of deepest green;",
+        "small serpents and horned vipers formed their hairs,",
+        "and these were used to bind their bestial temples."
+      ],
+      "note": "",
+      "page": 75
+    },
+    {
+      "type": "passage",
+      "start": 43,
+      "end": 48,
+      "original": [
+        "And he, who knew these handmaids well—they served",
+        "the Queen of never-ending lamentation—",
+        "said: “Look at the ferocious Erinyes!",
+        "That is Megaera on the left, and she",
+        "who weeps upon the right, that is Allecto;",
+        "Tisiphone’s between them.” He was done."
+      ],
+      "modern": [
+        "And he, who knew these handmaids well—they served",
+        "the Queen of never-ending lamentation—",
+        "said: “Look at the fierce Erinyes!",
+        "That is Megaera on the left, and she",
+        "who weeps on the right, that is Allecto;",
+        "Tisiphone’s between them.” He was done."
+      ],
+      "note": "",
+      "page": 75
+    },
+    {
+      "type": "passage",
+      "start": 49,
+      "end": 54,
+      "original": [
+        "Each Fury tore her breast with taloned nails;",
+        "each, with her palms, beat on herself and wailed",
+        "so loud that I, in fear, drew near the poet.",
+        "“Just let Medusa come; then we shall turn",
+        "him into stone,” they all cried, looking down;",
+        "“we should have punished Theseus’ assault.”"
+      ],
+      "modern": [
+        "Each Fury scratched her chest with sharp nails,",
+        "beat herself, and cried so loudly",
+        "that I drew closer to my guide in fear.",
+        "“Just let Medusa come; then we will turn",
+        "him into stone,” they all cried, looking down;",
+        "“we should have punished Theseus’ assault.”"
+      ],
+      "note": "",
+      "page": 76
+    },
+    {
+      "type": "passage",
+      "start": 55,
+      "end": 60,
+      "original": [
+        "“Turn round and keep your eyes shut fast, for should",
+        "the Gorgon show herself and you behold her,",
+        "never again would you return above,”",
+        "my master said; and he himself turned me",
+        "around and, not content with just my hands,",
+        "used his as well to cover up my eyes."
+      ],
+      "modern": [
+        "“Turn round and keep your eyes shut fast, for should",
+        "the Gorgon show herself and you see her,",
+        "never again would you return above,”",
+        "my master said; and he himself turned me",
+        "around and, not content with just my hands,",
+        "used his as well to cover up my eyes."
+      ],
+      "note": "",
+      "page": 76
+    },
+    {
+      "type": "passage",
+      "start": 61,
+      "end": 66,
+      "original": [
+        "O you possessed of sturdy intellects,",
+        "observe the teaching that is hidden here",
+        "beneath the veil of verses so obscure.",
+        "And now, across the turbid waves, there passed",
+        "a reboantic fracas—horrid sound,",
+        "enough to make both of the shorelines quake:"
+      ],
+      "modern": [
+        "You who can look beneath these words,",
+        "notice the deeper meaning hidden",
+        "under the strange language of this poem.",
+        "And now, across the turbid waves, there passed",
+        "a reboantic fracas—terrible sound,",
+        "enough to make both of the shorelines quake:"
+      ],
+      "note": "(The heavenly messenger opens Dis without effort. Compare divine help here with Virgil’s limits at the gate.)",
+      "page": 76
+    },
+    {
+      "type": "passage",
+      "start": 67,
+      "end": 72,
+      "original": [
+        "a sound not other than a wind’s when, wild",
+        "because it must contend with warmer currents,",
+        "it strikes against the forest without let,",
+        "shattering, beating down, bearing off branches,",
+        "as it moves proudly, clouds of dust before it,",
+        "and puts to flight both animals and shepherds."
+      ],
+      "modern": [
+        "a sound not other than a wind’s when, wild",
+        "because it must contend with warmer currents,",
+        "it strikes against the forest without let,",
+        "The storm ripped branches from the trees,",
+        "sent thick clouds of dust ahead of it,",
+        "and drove animals and shepherds away."
+      ],
+      "note": "",
+      "page": 77
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/d04cea9453b5354da515e6b4.webp",
+          "width": 471,
+          "height": 602
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 77
+    },
+    {
+      "type": "passage",
+      "start": 73,
+      "end": 75,
+      "original": [
+        "He freed my eyes and said: “Now let your optic",
+        "nerve turn directly toward that ancient foam,",
+        "there where the mist is thickest and most acrid.”"
+      ],
+      "modern": [
+        "He freed my eyes and said: “Now let your optic",
+        "nerve turn directly toward that ancient foam,",
+        "there where the mist is thickest and most acrid.”"
+      ],
+      "note": "",
+      "page": 77
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "As frogs confronted by their enemy,",
+        "the snake, will scatter underwater till",
+        "each hunches in a heap along the bottom,",
+        "so did the thousand ruined souls I saw",
+        "take flight before a figure crossing Styx",
+        "who walked as if on land and with dry soles."
+      ],
+      "modern": [
+        "As frogs confronted by their enemy,",
+        "the snake, will scatter underwater till",
+        "each hunches in a heap along the bottom,",
+        "so did the thousand ruined souls I saw",
+        "take flight before a figure crossing Styx",
+        "who walked as if on land and with dry soles."
+      ],
+      "note": "",
+      "page": 78
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 87,
+      "original": [
+        "He thrust away the thick air from his face,",
+        "waving his left hand frequently before him;",
+        "that seemed the only task that wearied him.",
+        "I knew well he was Heaven’s messenger,",
+        "and I turned toward my master; and he made",
+        "a sign that I be still and bow before him."
+      ],
+      "modern": [
+        "He waved his left hand before his face",
+        "to clear the heavy, filthy air.",
+        "That seemed to be his only difficulty.",
+        "I knew well he was Heaven’s messenger,",
+        "and I turned toward my master; and he made",
+        "a sign that I be still and bow before him."
+      ],
+      "note": "",
+      "page": 78
+    },
+    {
+      "type": "passage",
+      "start": 88,
+      "end": 93,
+      "original": [
+        "How full of high disdain he seemed to me!",
+        "He came up to the gate, and with a wand,",
+        "he opened it, for there was no resistance.",
+        "“O you cast out of Heaven, hated crowd,”",
+        "were his first words upon that horrid threshold,",
+        "“why do you harbor this presumptuousness?"
+      ],
+      "modern": [
+        "How full of high look down on he seemed to me!",
+        "He came up to the gate, and with a wand,",
+        "he opened it, for there was no resistance.",
+        "“You who were thrown out of Heaven,”",
+        "he said at that dreadful gate,",
+        "“why do you still resist the will of God?"
+      ],
+      "note": "",
+      "page": 78
+    },
+    {
+      "type": "passage",
+      "start": 94,
+      "end": 99,
+      "original": [
+        "Why are you so reluctant to endure",
+        "that Will whose aim can never be cut short,",
+        "and which so often added to your hurts?",
+        "What good is it to thrust against the fates?",
+        "Your Cerberus, if you remember well,",
+        "for that, had both his throat and chin stripped clean.”"
+      ],
+      "modern": [
+        "Why are you so unwilling to endure",
+        "that Will whose aim can never be cut short,",
+        "and which so often added to your hurts?",
+        "What good is it to thrust against the fates?",
+        "Your Cerberus, if you remember well,",
+        "for that, had both his throat and chin stripped clean.”"
+      ],
+      "note": "",
+      "page": 78
+    },
+    {
+      "type": "passage",
+      "start": 100,
+      "end": 105,
+      "original": [
+        "At that he turned and took the filthy road,",
+        "and did not speak to us, but had the look",
+        "of one who is obsessed by other cares",
+        "than those that press and gnaw at those before him;",
+        "and we moved forward, on into the city,",
+        "in safety, having heard his holy words."
+      ],
+      "modern": [
+        "Then he turned down the dirty road.",
+        "He said nothing to us, and looked",
+        "as if his thoughts were fixed on something else.",
+        "than those that press and gnaw at those before him;",
+        "and we moved forward, on into the city,",
+        "in safety, having heard his holy words."
+      ],
+      "note": "",
+      "page": 79
+    },
+    {
+      "type": "passage",
+      "start": 106,
+      "end": 111,
+      "original": [
+        "We made our way inside without a struggle;",
+        "and I, who wanted so much to observe",
+        "the state of things that such a fortress guarded,",
+        "as soon as I had entered, looked about.",
+        "I saw, on every side, a spreading plain",
+        "of lamentation and atrocious pain."
+      ],
+      "modern": [
+        "We made our way inside without a struggle;",
+        "and I, who wanted so much to observe",
+        "the state of things that such a fortress guarded,",
+        "as soon as I had entered, looked about.",
+        "I saw, on every side, a spreading plain",
+        "of lamentation and atrocious pain."
+      ],
+      "note": "(The fiery tombs are the punishment of heretics, especially those who denied the soul’s immortality.)",
+      "page": 79
+    },
+    {
+      "type": "passage",
+      "start": 112,
+      "end": 117,
+      "original": [
+        "Just as at Arles, where Rhone becomes a marsh,",
+        "just as at Pola, near Quarnero’s gulf,",
+        "that closes Italy and bathes its borders,",
+        "the sepulchers make all the plain uneven,",
+        "so they did here on every side, except",
+        "that here the sepulchers were much more harsh;"
+      ],
+      "modern": [
+        "Just as at Arles, where Rhone becomes a marsh,",
+        "just as at Pola, near Quarnero’s gulf,",
+        "that closes Italy and bathes its borders,",
+        "the tombs make all the plain uneven,",
+        "so they did here on every side, except",
+        "that here the tombs were much more harsh;"
+      ],
+      "note": "",
+      "page": 79
+    },
+    {
+      "type": "passage",
+      "start": 118,
+      "end": 123,
+      "original": [
+        "for flames were scattered through the tombs, and these",
+        "had kindled all of them to glowing heat;",
+        "no artisan could ask for hotter iron.",
+        "The lid of every tomb was lifted up,",
+        "and from each tomb such sorry cries arose",
+        "as could come only from the sad and hurt."
+      ],
+      "modern": [
+        "for flames were scattered through the tombs, and these",
+        "had lit all of them to glowing heat;",
+        "no artisan could ask for hotter iron.",
+        "The lids of all the tombs stood open.",
+        "From inside came cries so full of pain",
+        "that none but suffering souls could make them."
+      ],
+      "note": "",
+      "page": 80
+    },
+    {
+      "type": "passage",
+      "start": 124,
+      "end": 129,
+      "original": [
+        "And I: “Master, who can these people be",
+        "who, buried in great chests of stone like these,",
+        "must speak by way of sighs in agony?”",
+        "And he to me: “Here are arch-heretics",
+        "and those who followed them, from every sect;",
+        "those tombs are much more crowded than you think."
+      ],
+      "modern": [
+        "And I: “Master, who can these people be",
+        "who, buried in great chests of stone like these,",
+        "must speak by way of sighs in agony?”",
+        "He answered: “Here are arch-heretics",
+        "and those who followed them, from every sect;",
+        "those tombs are much more crowded than you think."
+      ],
+      "note": "",
+      "page": 80
+    },
+    {
+      "type": "passage",
+      "start": 130,
+      "end": 133,
+      "original": [
+        "Here, like has been ensepulchered with like;",
+        "some monuments are heated more, some less.”",
+        "And then he turned around and to his right;",
+        "we passed between the torments and high walls."
+      ],
+      "modern": [
+        "Here, like has been ensepulchered with like;",
+        "some monuments are heated more, some less.”",
+        "And then he turned around and to his right;",
+        "we passed between the sufferings and high walls."
+      ],
+      "note": "",
+      "page": 80
+    }
+  ],
+  "lineCount": 133
+}

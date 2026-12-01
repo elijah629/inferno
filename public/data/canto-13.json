@@ -1,0 +1,626 @@
+{
+  "number": 13,
+  "title": "The Wood of the Suicides",
+  "subtitle": "Circle VII, ring 2 / Violence against self",
+  "firstPage": 104,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/a8d38ce127765a608a341954.webp",
+          "width": 1015,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/87f7727696ad84d2328a2dc2.webp",
+          "width": 602,
+          "height": 469
+        }
+      ],
+      "caption": "",
+      "page": 104
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 3,
+      "original": [
+        "Nessus had not yet reached the other bank",
+        "when we began to make our way across",
+        "a wood on which no path had left its mark."
+      ],
+      "modern": [
+        "Nessus had not yet crossed back over the river",
+        "when we entered a dark and tangled wood",
+        "where not a single path could be seen."
+      ],
+      "note": "(No path leads through this wood. The bodies of suicides have become twisted trees, a stark example of contrapasso.)",
+      "page": 104
+    },
+    {
+      "type": "passage",
+      "start": 4,
+      "end": 9,
+      "original": [
+        "No green leaves in that forest, only black;",
+        "no branches straight and smooth, but knotted, gnarled;",
+        "no fruits were there, but briers bearing poison.",
+        "Even those savage beasts that roam between",
+        "Cecina and Corneto, beasts that hate",
+        "tilled lands, do not have holts so harsh and dense."
+      ],
+      "modern": [
+        "The leaves were black instead of green;",
+        "the branches twisted instead of growing straight;",
+        "and thorns grew there instead of fruit.",
+        "Even the fiercest wild animals",
+        "in the forests between Cecina and Corneto",
+        "never lived among trees so cruel and tangled."
+      ],
+      "note": "",
+      "page": 104
+    },
+    {
+      "type": "passage",
+      "start": 10,
+      "end": 15,
+      "original": [
+        "This is the nesting place of the foul Harpies,",
+        "who chased the Trojans from the Strophades",
+        "with sad foretelling of their future trials.",
+        "Their wings are wide, their necks and faces human;",
+        "their feet are taloned, their great bellies feathered;",
+        "they utter their laments on the strange trees."
+      ],
+      "modern": [
+        "This is the nesting place of the foul Harpies,",
+        "who chased the Trojans from the Strophades",
+        "with sad foretelling of their future trials.",
+        "The creatures had wide wings and human faces,",
+        "clawed feet, and bellies covered in feathers.",
+        "Their cries echoed through the strange trees."
+      ],
+      "note": "",
+      "page": 105
+    },
+    {
+      "type": "passage",
+      "start": 16,
+      "end": 21,
+      "original": [
+        "And my kind master then instructed me:",
+        "“Before you enter farther know that now",
+        "you are within the second ring and shall",
+        "be here until you reach the horrid sand;",
+        "therefore look carefully; you’ll see such things",
+        "as would deprive my speech of all belief.”"
+      ],
+      "modern": [
+        "And my kind master then instructed me:",
+        "“Before you enter farther know that now",
+        "you are inside the second ring and will",
+        "“Look carefully until we reach the desert,”",
+        "my guide told me. “You will see things so strange",
+        "that you would not believe my words alone.”"
+      ],
+      "note": "",
+      "page": 105
+    },
+    {
+      "type": "passage",
+      "start": 22,
+      "end": 27,
+      "original": [
+        "From every side I heard the sound of cries,",
+        "but I could not see any source for them,",
+        "so that, in my bewilderment, I stopped.",
+        "I think that he was thinking that I thought",
+        "so many voices moaned among those trunks",
+        "from people who had been concealed from us."
+      ],
+      "modern": [
+        "From every side I heard the sound of cries,",
+        "but I could not see any source for them,",
+        "so that, in my bewilderment, I stopped.",
+        "I thought that he had guessed my confusion:",
+        "voices came from all those dark trees,",
+        "yet I could not see anyone speaking."
+      ],
+      "note": "",
+      "page": 105
+    },
+    {
+      "type": "passage",
+      "start": 28,
+      "end": 33,
+      "original": [
+        "Therefore my master said: “If you would tear",
+        "a little twig from any of these plants,",
+        "the thoughts you have will also be cut off.”",
+        "Then I stretched out my hand a little way",
+        "and from a great thornbush snapped off a branch,",
+        "at which its trunk cried out: “Why do you tear me?”"
+      ],
+      "modern": [
+        "Therefore my master said: “If you would tear",
+        "a little twig from any of these plants,",
+        "the thoughts you have will also be cut off.”",
+        "I reached toward a great thornbush",
+        "and snapped one of its branches.",
+        "“Why are you tearing me?” the trunk cried."
+      ],
+      "note": "(A broken branch cries and bleeds; Dante learns that even a tree may be a suffering person here.)",
+      "page": 106
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "And then, when it had grown more dark with blood,",
+        "it asked again: “Why do you break me off?",
+        "Are you without all sentiment of pity?",
+        "We once were men and now are arid stumps:",
+        "your hand might well have shown us greater mercy",
+        "had we been nothing more than souls of serpents.”"
+      ],
+      "modern": [
+        "And then, when it had grown more dark with blood,",
+        "it asked again: “Why do you break me off?",
+        "Are you without all sentiment of pity?",
+        "“We used to be human beings,” it said.",
+        "“Now we are dry and broken trees.",
+        "Even snakes deserve more mercy than this.”"
+      ],
+      "note": "",
+      "page": 106
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "As from a sapling log that catches fire",
+        "along one of its ends, while at the other",
+        "it drips and hisses with escaping vapor,",
+        "so from that broken stump issued together",
+        "both words and blood; at which I let the branch",
+        "fall, and I stood like one who is afraid."
+      ],
+      "modern": [
+        "As from a sapling log that catches fire",
+        "along one of its ends, while at the other",
+        "it drips and hisses with escaping vapor,",
+        "Blood and words poured from the broken branch.",
+        "I dropped it immediately",
+        "and stood there trembling with fear."
+      ],
+      "note": "",
+      "page": 106
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "My sage said: “Wounded soul, if, earlier,",
+        "he had been able to believe what he",
+        "had only glimpsed within my poetry,",
+        "then he would not have set his hand against you;",
+        "but its incredibility made me",
+        "urge him to do a deed that grieves me deeply."
+      ],
+      "modern": [
+        "My sage said: “Wounded soul, if, earlier,",
+        "he had been able to believe what he",
+        "had only glimpsed inside my poetry,",
+        "“If I had been able to warn him,”",
+        "my guide said, “he would not have hurt you.",
+        "But this seemed too strange to believe.”"
+      ],
+      "note": "",
+      "page": 107
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "But tell him who you were, so that he may,",
+        "to make amends, refresh your fame within",
+        "the world above, where he can still return.”",
+        "To which the trunk: “Your sweet speech draws me so",
+        "that I cannot be still; and may it not",
+        "oppress you, if I linger now in talk."
+      ],
+      "modern": [
+        "But tell him who you were, so that he may,",
+        "to make amends, refresh your fame inside",
+        "the world above, where he can still return.”",
+        "The wounded tree replied, “Your kind words",
+        "make me want to speak.",
+        "Please forgive me if my story is long."
+      ],
+      "note": "",
+      "page": 107
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 63,
+      "original": [
+        "I am the one who guarded both the keys",
+        "of Frederick’s heart and turned them, locking and",
+        "unlocking them with such dexterity",
+        "that none but I could share his confidence;",
+        "and I was faithful to my splendid office,",
+        "so faithful that I lost both sleep and strength."
+      ],
+      "modern": [
+        "I am the one who guarded both the keys",
+        "of Frederick’s heart and turned them, locking and",
+        "unlocking them with such dexterity",
+        "“I was my ruler’s most trusted servant.",
+        "I guarded his secrets faithfully,",
+        "until the work took all my rest and strength."
+      ],
+      "note": "(Pier della Vigna was an imperial official. His speech attempts to defend his reputation, raising the question of how much a narrator can trust the condemned.)",
+      "page": 107
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "The whore who never turned her harlot’s eyes",
+        "away from Caesar’s dwelling, she who is",
+        "the death of all and vice of every court,",
+        "inflamed the minds of everyone against me;",
+        "and those inflamed, then so inflamed Augustus",
+        "that my delighted honors turned to sadness."
+      ],
+      "modern": [
+        "The whore who never turned her harlot’s eyes",
+        "away from Caesar’s home, she who is",
+        "the death of all and vice of every court,",
+        "“Envy poisoned people’s minds against me.",
+        "Soon even the emperor believed them,",
+        "and the honor I had known turned to sorrow."
+      ],
+      "note": "",
+      "page": 108
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 72,
+      "original": [
+        "My mind, because of its disdainful temper,",
+        "believing it could flee disdain through death,",
+        "made me unjust against my own just self."
+      ],
+      "modern": [
+        "My mind, because of its disdainful temper,",
+        "believing it could flee look down on through death,",
+        "made me unjust against my own just self."
+      ],
+      "note": "",
+      "page": 108
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/64a4af0808c44124a7c7d51e.webp",
+          "width": 602,
+          "height": 472
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 108
+    },
+    {
+      "type": "passage",
+      "start": 73,
+      "end": 78,
+      "original": [
+        "I swear to you by the peculiar roots",
+        "of this thornbush, I never broke my faith",
+        "with him who was so worthy—with my lord.",
+        "If one of you returns into the world,",
+        "then let him help my memory, which still",
+        "lies prone beneath the battering of envy.”"
+      ],
+      "modern": [
+        "“I swear by the roots of this very tree",
+        "that I never betrayed my lord.",
+        "My loyalty never failed.”",
+        "If one of you returns into the world,",
+        "then let him help my memory, which still",
+        "lies prone under the battering of envy.”"
+      ],
+      "note": "",
+      "page": 109
+    },
+    {
+      "type": "passage",
+      "start": 79,
+      "end": 84,
+      "original": [
+        "The poet waited briefly, then he said",
+        "to me: “Since he is silent, do not lose",
+        "this chance, but speak and ask what you would know.”",
+        "And I: “Do you continue; ask of him",
+        "whatever you believe I should request;",
+        "I cannot, so much pity takes my heart.”"
+      ],
+      "modern": [
+        "My guide waited, then whispered to me,",
+        "“He has stopped speaking. If you still have questions,",
+        "ask them while you can.”",
+        "And I: “Do you continue; ask of him",
+        "whatever you believe I should request;",
+        "I cannot, so much pity takes my heart.”"
+      ],
+      "note": "",
+      "page": 109
+    },
+    {
+      "type": "passage",
+      "start": 85,
+      "end": 90,
+      "original": [
+        "Then he began again: “Imprisoned spirit,",
+        "so may this man do freely what you ask,",
+        "may it please you to tell us something more",
+        "of how the soul is bound into these knots;",
+        "and tell us, if you can, if any one",
+        "can ever find his freedom from these limbs.”"
+      ],
+      "modern": [
+        "“Trapped soul,” my guide asked gently,",
+        "“please tell us something else,",
+        "and this man will remember your request.”",
+        "of how the soul is bound into these knots;",
+        "and tell us, if you can, if any one",
+        "can ever find his freedom from these limbs.”"
+      ],
+      "note": "",
+      "page": 109
+    },
+    {
+      "type": "passage",
+      "start": 91,
+      "end": 96,
+      "original": [
+        "At this the trunk breathed violently, then",
+        "that wind became this voice: “You shall be answered",
+        "promptly. When the savage spirit quits",
+        "the body from which it has torn itself,",
+        "then Minos sends it to the seventh maw.",
+        "It falls into the wood, and there’s no place"
+      ],
+      "modern": [
+        "The tree sighed like wind through dry wood,",
+        "and its breath became a voice.",
+        "“I will answer you,” it said.",
+        "the body from which it has torn itself,",
+        "then Minos sends it to the seventh maw.",
+        "It falls into the wood, and there’s no place"
+      ],
+      "note": "",
+      "page": 109
+    },
+    {
+      "type": "passage",
+      "start": 97,
+      "end": 102,
+      "original": [
+        "to which it is allotted, but wherever",
+        "fortune has flung that soul, that is the space",
+        "where, even as a grain of spelt, it sprouts.",
+        "It rises as a sapling, a wild plant;",
+        "and then the Harpies, feeding on its leaves,",
+        "cause pain and for that pain provide a vent."
+      ],
+      "modern": [
+        "“Our souls fall into this terrible wood,",
+        "wherever chance throws them.",
+        "There they take root like seeds in the soil.",
+        "It rises as a sapling, a wild plant;",
+        "and then the Harpies, feeding on its leaves,",
+        "cause pain and for that pain provide a vent."
+      ],
+      "note": "",
+      "page": 110
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 108,
+      "original": [
+        "Like other souls, we shall seek out the flesh",
+        "that we have left, but none of us shall wear it;",
+        "it is not right for any man to have",
+        "what he himself has cast aside. We’ll drag",
+        "our bodies here; they’ll hang in this sad wood,",
+        "each on the stump of its vindictive shade.”"
+      ],
+      "modern": [
+        "“On Judgment Day we will find our bodies,",
+        "but we will never wear them again.",
+        "We rejected them when we were alive.”",
+        "what he himself has cast aside. We’ll drag",
+        "our bodies here; they’ll hang in this sad wood,",
+        "each on the stump of its vindictive shade.”"
+      ],
+      "note": "(The violent wasters race naked through the thorns. They are distinct from the suicides and suffer another version of violence against self.)",
+      "page": 110
+    },
+    {
+      "type": "passage",
+      "start": 109,
+      "end": 114,
+      "original": [
+        "And we were still intent upon the trunk—",
+        "believing it had wanted to say more—",
+        "when we were overtaken by a roar,",
+        "just as the hunter is aware of chase",
+        "and boar as they draw near his post—he hears",
+        "the beasts and then the branches as they crack."
+      ],
+      "modern": [
+        "We were still watching the wounded tree,",
+        "thinking it might speak again,",
+        "when a sudden roar made us turn.",
+        "just as the hunter is aware of chase",
+        "and boar as they draw near his post—he hears",
+        "the beasts and then the branches as they crack."
+      ],
+      "note": "",
+      "page": 110
+    },
+    {
+      "type": "passage",
+      "start": 115,
+      "end": 120,
+      "original": [
+        "And there upon the left were two who, scratched",
+        "and naked, fled so violently that",
+        "they tore away each forest bough they passed.",
+        "The one in front: “Now come, death, quickly come!”",
+        "The other shade, who thought himself too slow,",
+        "was shouting after him: “Lano, your legs"
+      ],
+      "modern": [
+        "Two naked souls raced through the woods,",
+        "scratched by thorns as they ran.",
+        "They tore branches from every tree they passed.",
+        "The one in front: “Now come, death, quickly come!”",
+        "The other shade, who thought himself too slow,",
+        "was shouting after him: “Lano, your legs"
+      ],
+      "note": "",
+      "page": 111
+    },
+    {
+      "type": "passage",
+      "start": 121,
+      "end": 126,
+      "original": [
+        "were not so nimble at the jousts of Toppo!”",
+        "And then, perhaps because he’d lost his breath,",
+        "he fell into one tangle with a bush.",
+        "Behind these two, black bitches filled the wood,",
+        "and they were just as eager and as swift",
+        "as greyhounds that have been let off their leash."
+      ],
+      "modern": [
+        "were not so nimble at the jousts of Toppo!”",
+        "And then, perhaps because he’d lost his breath,",
+        "he fell into one tangle with a bush.",
+        "Behind these two, black bitches filled the wood,",
+        "and they were just as eager and as swift",
+        "as greyhounds that have been let off their leash."
+      ],
+      "note": "",
+      "page": 111
+    },
+    {
+      "type": "passage",
+      "start": 127,
+      "end": 132,
+      "original": [
+        "They set their teeth in him where he had crouched;",
+        "and, piece by piece, those dogs dismembered him",
+        "and carried off his miserable limbs.",
+        "Then he who was my escort took my hand;",
+        "he led me to the lacerated thorn",
+        "that wept in vain where it was bleeding, broken."
+      ],
+      "modern": [
+        "The wild dogs caught one and tore him apart,",
+        "biting through him piece by piece",
+        "and carrying away his suffering body.",
+        "Then he who was my escort took my hand;",
+        "he led me to the lacerated thorn",
+        "that wept in vain where it was bleeding, broken."
+      ],
+      "note": "",
+      "page": 111
+    },
+    {
+      "type": "passage",
+      "start": 133,
+      "end": 138,
+      "original": [
+        "“O Jacopo,” it said, “da Santo Andrea,",
+        "what have you gained by using me as screen?",
+        "Am I to blame for your indecent life?”",
+        "When my good master stood beside that bush,",
+        "he said: “Who were you, who through many wounds",
+        "must breathe with blood your melancholy words?”"
+      ],
+      "modern": [
+        "“Jacopo da Sant’Andrea!” the bush cried.",
+        "“Why did you hide behind me?",
+        "Am I responsible for your wicked life?”",
+        "When my good master stood beside that bush,",
+        "he said: “Who were you, who through many wounds",
+        "must breathe with blood your melancholy words?”"
+      ],
+      "note": "",
+      "page": 112
+    },
+    {
+      "type": "passage",
+      "start": 139,
+      "end": 144,
+      "original": [
+        "And he to us: “O spirits who have come",
+        "to witness the outrageous laceration",
+        "that leaves so many of my branches torn,",
+        "collect them at the foot of this sad thorn.",
+        "My home was in the city whose first patron",
+        "gave way to John the Baptist; for this reason,"
+      ],
+      "modern": [
+        "And he to us: “O spirits who have come",
+        "to witness the outrageous laceration",
+        "that leaves so many of my branches torn,",
+        "collect them at the foot of this sad thorn.",
+        "My home was in the city whose first patron",
+        "gave way to John the Baptist; for this reason,"
+      ],
+      "note": "",
+      "page": 112
+    },
+    {
+      "type": "passage",
+      "start": 145,
+      "end": 151,
+      "original": [
+        "he’ll always use his art to make it sorrow;",
+        "and if, along the crossing of the Arno,",
+        "some effigy of Mars had not remained,",
+        "those citizens who afterward rebuilt",
+        "their city on the ashes that Attila",
+        "had left to them, would have travailed in vain.",
+        "I made—of my own house—my gallows place.”"
+      ],
+      "modern": [
+        "he’ll always use his art to make it sorrow;",
+        "and if, along the crossing of the Arno,",
+        "some image of Mars had not remained,",
+        "those citizens who afterward rebuilt",
+        "their city on the ashes that Attila",
+        "had left to them, would have suffered in vain.",
+        "And I made my own home the place of my death."
+      ],
+      "note": "",
+      "page": 112
+    }
+  ],
+  "lineCount": 151
+}

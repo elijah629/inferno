@@ -1,0 +1,529 @@
+{
+  "number": 20,
+  "title": "The Distorted Seers",
+  "subtitle": "Circle VIII, bolgia 4",
+  "firstPage": 160,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/2a767f86dcaaabf194b122a8.webp",
+          "width": 1034,
+          "height": 1350
+        }
+      ],
+      "caption": "",
+      "page": 160
+    },
+    {
+      "type": "epigraph",
+      "text": "“The straight road was lost. The journey begins with seeing.”",
+      "page": 160,
+      "editorial": true
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "I must make verses of new punishment",
+        "and offer matter now for Canto Twenty",
+        "of this first canticle—of the submerged.",
+        "I was already well prepared to stare",
+        "below, into the depth that was disclosed,",
+        "where tears of anguished sorrow bathed the ground;"
+      ],
+      "modern": [
+        "Now I must write another canto",
+        "and tell of a punishment unlike the others",
+        "in this part of the deep, dark Hell.",
+        "I stood ready to look far down",
+        "into the newly opened valley,",
+        "where the ground was wet with tears of grief."
+      ],
+      "note": "(The seers and diviners have their heads turned backward. They wanted to see too far ahead, so now they cannot look forward.)",
+      "page": 160
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "and in the valley’s circle I saw souls",
+        "advancing, mute and weeping, at the pace",
+        "that, in our world, holy processions take.",
+        "As I inclined my head still more, I saw",
+        "that each, amazingly, appeared contorted",
+        "between the chin and where the chest begins;"
+      ],
+      "modern": [
+        "In that circle of the valley I saw spirits",
+        "walking slowly and quietly, weeping,",
+        "like people moving in a solemn procession.",
+        "When I looked more closely at the spirits,",
+        "I saw that their necks had been twisted",
+        "in a way no living body could endure."
+      ],
+      "note": "",
+      "page": 160
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "they had their faces twisted toward their haunches",
+        "and found it necessary to walk backward,",
+        "because they could not see ahead of them.",
+        "Perhaps the force of palsy has so fully",
+        "distorted some, but that I’ve yet to see,",
+        "and I do not believe that that can be."
+      ],
+      "modern": [
+        "Their heads had been twisted backward,",
+        "so that they could only walk in reverse",
+        "and could never see the path ahead.",
+        "Perhaps an illness has twisted someone",
+        "like this before. But I have never seen it,",
+        "and can hardly believe it is possible."
+      ],
+      "note": "",
+      "page": 161
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "May God so let you, reader, gather fruit",
+        "from what you read; and now think for yourself",
+        "how I could ever keep my own face dry",
+        "when I beheld our image so nearby",
+        "and so awry that tears, down from the eyes,",
+        "bathed the buttocks, running down the cleft."
+      ],
+      "modern": [
+        "Reader, imagine what I felt",
+        "when I saw their suffering.",
+        "How could I possibly keep from weeping?",
+        "Tears ran from each backward-facing eye,",
+        "down the body in a cruel direction,",
+        "until the weeping reached the ground."
+      ],
+      "note": "(Dante weeps; Virgil criticizes his pity. This is a difficult moment: the poem asks readers to examine emotion as well as judgment.)",
+      "page": 161
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 30,
+      "original": [
+        "Of course I wept, leaning against a rock",
+        "along that rugged ridge, so that my guide",
+        "told me: “Are you as foolish as the rest?",
+        "Here pity only lives when it is dead:",
+        "for who can be more impious than he",
+        "who links God’s judgment to passivity?"
+      ],
+      "modern": [
+        "I leaned against a rock and began to cry.",
+        "My guide turned to me and said,",
+        "“Do not let pity blind you to justice.”",
+        "“Here pity cannot change what is right,”",
+        "my guide said. “How can you question",
+        "the justice of what God has done?"
+      ],
+      "note": "",
+      "page": 161
+    },
+    {
+      "type": "passage",
+      "start": 31,
+      "end": 36,
+      "original": [
+        "Lift, lift your head and see the one for whom",
+        "the earth was opened while the Thebans watched,",
+        "so that they all cried: ‘Amphiaraus,",
+        "where are you rushing? Have you quit the fight?’",
+        "Nor did he interrupt his downward plunge",
+        "to Minos, who lays hands on every sinner."
+      ],
+      "modern": [
+        "“Lift your head and look at Amphiaraus.",
+        "The earth opened beneath him,",
+        "and everyone in Thebes cried out his name.”",
+        "“Where are you running?” the Thebans cried.",
+        "But he fell through the earth without stopping,",
+        "down to Minos, who judges every sinner."
+      ],
+      "note": "",
+      "page": 161
+    },
+    {
+      "type": "passage",
+      "start": 37,
+      "end": 39,
+      "original": [
+        "See how he’s made a chest out of his shoulders;",
+        "and since he wanted so to see ahead,",
+        "he looks behind and walks a backward path."
+      ],
+      "modern": [
+        "“See how his shoulders now face forward.",
+        "He wanted to look too far into the future,",
+        "so now he must always look behind."
+      ],
+      "note": "",
+      "page": 162
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "And see Tiresias, who changed his mien",
+        "when from a man he turned into a woman,",
+        "so totally transforming all his limbs",
+        "that then he had to strike once more upon",
+        "the two entwining serpents with his wand",
+        "before he had his manly plumes again."
+      ],
+      "modern": [
+        "“There is Tiresias, who once changed",
+        "from a man into a woman,",
+        "and whose whole body took a different form.",
+        "“Only when he struck the two twisting snakes",
+        "a second time with his staff",
+        "did his human body become male again."
+      ],
+      "note": "",
+      "page": 162
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "And Aruns is the one who backs against",
+        "the belly of Tiresias—Aruns who,",
+        "in Luni’s hills, tilled by the Carrarese,",
+        "who live below, had as his home, a cave",
+        "among white marbles, from which he could gaze",
+        "at stars and sea with unimpeded view."
+      ],
+      "modern": [
+        "“Behind Tiresias walks Aruns.",
+        "In the hills above Carrara,",
+        "he lived among the white marble cliffs,",
+        "“inside a cave where he could watch",
+        "the stars above and the open sea,",
+        "with nothing to block his view."
+      ],
+      "note": "",
+      "page": 162
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "And she who covers up her breasts—which you",
+        "can’t see—with her disheveled locks, who keeps",
+        "all of her hairy parts to the far side,",
+        "was Manto, who had searched through many lands,",
+        "then settled in the place where I was born;",
+        "on this, I’d have you hear me now a while."
+      ],
+      "modern": [
+        "“And that woman who hides her chest",
+        "beneath her loose and tangled hair",
+        "is Manto, who wandered across many lands.",
+        "“At last she settled near the city of my birth.",
+        "Let me tell you her story,",
+        "so you understand how my home began."
+      ],
+      "note": "(Manto’s story links the underworld to Mantua, Virgil’s hometown, through a classical foundation legend.)",
+      "page": 162
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 63,
+      "original": [
+        "When Manto’s father took his leave of life,",
+        "and Bacchus’ city found itself enslaved,",
+        "she wandered through the world for many years.",
+        "High up, in lovely Italy, beneath",
+        "the Alps that shut in Germany above",
+        "Tirolo, lies a lake known as Benaco."
+      ],
+      "modern": [
+        "“After her father died and Thebes fell,",
+        "Manto wandered for many years,",
+        "searching the world for somewhere to live.",
+        "“In northern Italy, beneath the Alps",
+        "that separate it from Germany,",
+        "there lies a beautiful lake called Benaco."
+      ],
+      "note": "",
+      "page": 163
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "A thousand springs and more, I think, must flow",
+        "out of the waters of that lake to bathe",
+        "Pennino, Garda, Val Camonica.",
+        "And at its middle is a place where three—",
+        "the bishops of Verona, Brescia, Trento—",
+        "may bless if they should chance to come that way."
+      ],
+      "modern": [
+        "A thousand springs and more, I think, must flow",
+        "out of the waters of that lake to bathe",
+        "Pennino, Garda, Val Camonica.",
+        "And at its middle is a place where three—",
+        "the bishops of Verona, Brescia, Trento—",
+        "may bless if they should chance to come that way."
+      ],
+      "note": "",
+      "page": 163
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 75,
+      "original": [
+        "Peschiera, strong and handsome fortress, built",
+        "to face the Brescians and the Bergamasques",
+        "stands where the circling shore is at its lowest.",
+        "There, all the waters that cannot be held",
+        "within the bosom of Benaco fall,",
+        "to form a river running through green meadows."
+      ],
+      "modern": [
+        "“At its southern end stands Peschiera,",
+        "a strong fortress built to defend the land",
+        "against enemies from nearby cities.",
+        "“The lake’s extra water runs south",
+        "and becomes a river",
+        "winding through the green fields."
+      ],
+      "note": "",
+      "page": 163
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "No sooner has that stream begun to flow",
+        "than it is called the Mincio, not Benaco—",
+        "until Governolo, where it joins the Po.",
+        "It’s not flowed far before it finds flat land;",
+        "and there it stretches out to form a fen",
+        "that in the summer can at times be fetid."
+      ],
+      "modern": [
+        "“That river is called the Mincio.",
+        "It flows all the way to Governolo,",
+        "where it finally joins the Po.",
+        "“Before it reaches the Po, the water",
+        "spreads into a broad marsh",
+        "that can smell foul in the heat of summer."
+      ],
+      "note": "",
+      "page": 163
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 87,
+      "original": [
+        "And when she passed that way, the savage virgin",
+        "saw land along the middle of the swamp,",
+        "untilled and stripped of its inhabitants.",
+        "And there, to flee all human intercourse,",
+        "she halted with her slaves to ply her arts;",
+        "and there she lived, there left her empty body."
+      ],
+      "modern": [
+        "“Manto found a lonely patch of ground",
+        "surrounded by the swamp,",
+        "a place where no one had lived or farmed.",
+        "“She stayed there with her servants,",
+        "far away from all other people,",
+        "and practiced her secret arts until she died."
+      ],
+      "note": "",
+      "page": 164
+    },
+    {
+      "type": "passage",
+      "start": 88,
+      "end": 93,
+      "original": [
+        "And afterward, the people of those parts",
+        "collected at that place, because the marsh—",
+        "surrounding it on all sides—made it strong.",
+        "They built a city over her dead bones;",
+        "and after her who first had picked that spot,",
+        "they called it Mantua—they cast no lots."
+      ],
+      "modern": [
+        "“Other people later settled there.",
+        "The marsh around them helped protect",
+        "their new town from attack.",
+        "“They built a city above her grave",
+        "and named it Mantua after her,",
+        "the woman who had chosen that place."
+      ],
+      "note": "",
+      "page": 164
+    },
+    {
+      "type": "passage",
+      "start": 94,
+      "end": 99,
+      "original": [
+        "There once were far more people in its walls,",
+        "before the foolishness of Casalodi",
+        "was tricked by the deceit of Pinamonte.",
+        "Therefore, I charge you, if you ever hear",
+        "a different tale of my town’s origin,",
+        "do not let any falsehood gull the truth.”"
+      ],
+      "modern": [
+        "There once were far more people in its walls,",
+        "before the foolishness of Casalodi",
+        "was tricked by the deceit of Pinamonte.",
+        "“So if anyone tells you a different story",
+        "about how my city began,",
+        "do not let that false story deceive you.”"
+      ],
+      "note": "",
+      "page": 164
+    },
+    {
+      "type": "passage",
+      "start": 100,
+      "end": 105,
+      "original": [
+        "And I: “O master, that which you have spoken",
+        "convinces me and so compels my trust",
+        "that others’ words would only be spent coals.",
+        "But tell me if among the passing souls",
+        "you see some spirits worthy of our notice,",
+        "because my mind is bent on that alone.”"
+      ],
+      "modern": [
+        "I answered, “Teacher, I trust your words",
+        "so completely that no one else",
+        "could make me doubt what you have said.",
+        "But are there any other souls here",
+        "whose stories are worth hearing?",
+        "I want to learn as much as I can.”"
+      ],
+      "note": "",
+      "page": 164
+    },
+    {
+      "type": "passage",
+      "start": 106,
+      "end": 111,
+      "original": [
+        "Then he to me: “That shade who spreads his beard",
+        "down from his cheeks across his swarthy shoulders—",
+        "when Greece had been so emptied of its males",
+        "that hardly any cradle held a son,",
+        "he was an augur; and at Aulis, he",
+        "and Calchas set the time to cut the cables."
+      ],
+      "modern": [
+        "Then he to me: “That shade who spreads his beard",
+        "down from his cheeks across his swarthy shoulders—",
+        "when Greece had been so emptied of its males",
+        "“He was a prophet who read the future.",
+        "When the Greeks prepared to sail for Troy,",
+        "he helped choose the time for the ships to leave."
+      ],
+      "note": "",
+      "page": 165
+    },
+    {
+      "type": "passage",
+      "start": 112,
+      "end": 117,
+      "original": [
+        "His name’s Eurypylus; a certain passage",
+        "of my high tragedy has sung it so;",
+        "you know that well enough, who know the whole.",
+        "That other there, his flanks extremely spare,",
+        "was Michael Scot, a man who certainly",
+        "knew how the game of magic fraud was played."
+      ],
+      "modern": [
+        "“His name was Eurypylus.",
+        "I wrote about him in my own great poem.",
+        "You have read it, so you know the passage.",
+        "“That thin man is Michael Scot,",
+        "who was famous for using magic",
+        "and pretending he could see the future."
+      ],
+      "note": "",
+      "page": 165
+    },
+    {
+      "type": "passage",
+      "start": 118,
+      "end": 123,
+      "original": [
+        "See there Guido Bonatti; see Asdente,",
+        "who now would wish he had attended to",
+        "his cord and leather, but repents too late.",
+        "See those sad women who had left their needle,",
+        "shuttle, and spindle to become diviners;",
+        "they cast their spells with herbs and effigies"
+      ],
+      "modern": [
+        "“There stand Guido Bonatti and Asdente,",
+        "who now wishes he had stayed at his trade",
+        "instead of trying to predict what would come.",
+        "“And see the women who put aside",
+        "their weaving and sewing to become fortune-tellers.",
+        "They cast spells with herbs and small figures."
+      ],
+      "note": "",
+      "page": 165
+    },
+    {
+      "type": "passage",
+      "start": 124,
+      "end": 130,
+      "original": [
+        "But let us go; Cain with his thorns already",
+        "is at the border of both hemispheres",
+        "and there, below Seville, touches the sea.",
+        "Last night the moon was at its full; you should",
+        "be well aware of this, for there were times",
+        "when it did you no harm in the deep wood.”",
+        "These were his words to me; meanwhile we journeyed."
+      ],
+      "modern": [
+        "“But we must go. The moon is nearing",
+        "the edge of the sky, and it is growing late.",
+        "Our journey cannot stop here.”",
+        "“The moon was full last night.",
+        "You remember its light from the forest,",
+        "where it sometimes helped you find your way.”",
+        "These were his words to me; meanwhile we traveled."
+      ],
+      "note": "",
+      "page": 166
+    }
+  ],
+  "lineCount": 130
+}

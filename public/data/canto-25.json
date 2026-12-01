@@ -1,0 +1,625 @@
+{
+  "number": 25,
+  "title": "The Thieves Transformed",
+  "subtitle": "Circle VIII, bolgia 7",
+  "firstPage": 202,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/35462898bc59f27848ca9d59.webp",
+          "width": 1017,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/2df4b59bca2d1dde55052684.webp",
+          "width": 470,
+          "height": 602
+        }
+      ],
+      "caption": "",
+      "page": 202
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 3,
+      "original": [
+        "When he had finished with his words, the thief",
+        "raised high his fists with both figs cocked and cried:",
+        "“Take that, o God; I square them off for you!”"
+      ],
+      "modern": [
+        "When the thief finished speaking,",
+        "he raised both hands in a mocking gesture",
+        "and shouted insults up at God."
+      ],
+      "note": "(Vanni Fucci makes an obscene gesture toward God, turning bodily action into blasphemy.)",
+      "page": 202
+    },
+    {
+      "type": "passage",
+      "start": 4,
+      "end": 9,
+      "original": [
+        "From that time on, those serpents were my friends,",
+        "for one of them coiled then around his neck,",
+        "as if to say, “I’ll have you speak no more”;",
+        "another wound about his arms and bound him",
+        "again and wrapped itself in front so firmly,",
+        "he could not even make them budge an inch."
+      ],
+      "modern": [
+        "From that time on, those serpents were my friends,",
+        "for one of them coiled then around his neck,",
+        "as if to say, “I’ll have you speak no more”;",
+        "another wound about his arms and bound him",
+        "again and wrapped itself in front so firmly,",
+        "he could not even make them budge an inch."
+      ],
+      "note": "",
+      "page": 202
+    },
+    {
+      "type": "passage",
+      "start": 10,
+      "end": 15,
+      "original": [
+        "Pistoia, ah, Pistoia, must you last:",
+        "why not decree your self-incineration,",
+        "since you surpass your seed in wickedness?",
+        "Throughout the shadowed circles of deep Hell,",
+        "I saw no soul against God so rebel,",
+        "not even he who fell from Theban walls."
+      ],
+      "modern": [
+        "Pistoia, ah, Pistoia, must you last:",
+        "why not order your self-incineration,",
+        "since you surpass your seed in wickedness?",
+        "Through all the dark regions of Hell,",
+        "I saw no one rebel against God",
+        "as fiercely as this thief."
+      ],
+      "note": "",
+      "page": 203
+    },
+    {
+      "type": "passage",
+      "start": 16,
+      "end": 21,
+      "original": [
+        "He fled and could not say another word;",
+        "and then I saw a Centaur full of anger,",
+        "shouting: “Where is he, where’s that bitter one?”",
+        "I do not think Maremma has the number",
+        "of snakes that Centaur carried on his haunch",
+        "until the part that takes our human form."
+      ],
+      "modern": [
+        "He fled and could not say another word;",
+        "and then I saw a Centaur full of anger,",
+        "shouting: “Where is he, where’s that bitter one?”",
+        "I doubt any marsh has as many snakes",
+        "as the ones that covered this centaur",
+        "from his waist down to his horse’s legs."
+      ],
+      "note": "",
+      "page": 203
+    },
+    {
+      "type": "passage",
+      "start": 22,
+      "end": 27,
+      "original": [
+        "Upon his shoulders and behind his nape",
+        "there lay a dragon with its wings outstretched;",
+        "it sets ablaze all those it intercepts.",
+        "My master said: “That Centaur there is Cacus,",
+        "who often made a lake of blood within",
+        "a grotto underneath Mount Aventine."
+      ],
+      "modern": [
+        "On his shoulders and behind his nape",
+        "there lay a dragon with its wings outstretched;",
+        "it sets ablaze all those it intercepts.",
+        "My guide told me, “That centaur is Cacus.",
+        "He spilled so much blood in his cave",
+        "near the foot of Mount Aventine."
+      ],
+      "note": "",
+      "page": 203
+    },
+    {
+      "type": "passage",
+      "start": 28,
+      "end": 33,
+      "original": [
+        "He does not ride the same road as his brothers",
+        "because he stole—and most deceitfully—",
+        "from the great herd nearby; his crooked deeds",
+        "ended beneath the club of Hercules,",
+        "who may have given him a hundred blows—",
+        "but he was not alive to feel the tenth.”"
+      ],
+      "modern": [
+        "He does not ride the same road as his brothers",
+        "because he stole—and most deceitfully—",
+        "from the great herd nearby; his crooked deeds",
+        "“At last Hercules killed him with his club.",
+        "He struck him again and again,",
+        "though Cacus died before the tenth blow.”"
+      ],
+      "note": "",
+      "page": 203
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "While he was talking so, Cacus ran by",
+        "and, just beneath our ledge, three souls arrived;",
+        "but neither I nor my guide noticed them",
+        "until they had cried out: “And who are you?”",
+        "At this the words we shared were interrupted,",
+        "and we attended only to those spirits."
+      ],
+      "modern": [
+        "While he was talking so, Cacus ran by",
+        "and, just under our ledge, three souls arrived;",
+        "but neither I nor my guide noticed them",
+        "until they had cried out: “And who are you?”",
+        "At this the words we shared were interrupted,",
+        "and we attended only to those spirits."
+      ],
+      "note": "",
+      "page": 204
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "I did not recognize them, but it happened,",
+        "as chance will usually bring about,",
+        "that one of them called out the other’s name,",
+        "exclaiming: “Where was Cianfa left behind?”",
+        "At this, so that my guide might be alert,",
+        "I raised my finger up from chin to nose."
+      ],
+      "modern": [
+        "I did not recognize them, but it happened,",
+        "as chance will usually bring about,",
+        "that one of them called out the other’s name,",
+        "exclaiming: “Where was Cianfa left behind?”",
+        "At this, so that my guide might be alert,",
+        "I raised my finger up from chin to nose."
+      ],
+      "note": "",
+      "page": 204
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "If, reader, you are slow now to believe",
+        "what I shall tell, that is no cause for wonder,",
+        "for I who saw it hardly can accept it.",
+        "As I kept my eyes fixed upon those sinners,",
+        "a serpent with six feet springs out against",
+        "one of the three, and clutches him completely."
+      ],
+      "modern": [
+        "If, reader, you are slow now to believe",
+        "what I will tell, that is no cause for wonder,",
+        "for I who saw it hardly can accept it.",
+        "As I watched, a snake with six feet",
+        "leaped upon one of the sinners",
+        "and wrapped itself around his whole body."
+      ],
+      "note": "(Human and snake bodies exchange features. The confusion of identity dramatizes theft more intensely than simple loss of possessions.)",
+      "page": 204
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "It gripped his belly with its middle feet,",
+        "and with its forefeet grappled his two arms;",
+        "and then it sank its teeth in both his cheeks;",
+        "it stretched its rear feet out along his thighs",
+        "and ran its tail along between the two,",
+        "then straightened it again behind his loins."
+      ],
+      "modern": [
+        "It gripped his belly with its middle feet,",
+        "and with its forefeet grappled his two arms;",
+        "and then it sank its teeth in both his cheeks;",
+        "Its hind feet locked around the man’s thighs,",
+        "its tail slipped between his legs,",
+        "and it curled around his back."
+      ],
+      "note": "",
+      "page": 205
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 60,
+      "original": [
+        "No ivy ever gripped a tree so fast",
+        "as when that horrifying monster clasped",
+        "and intertwined the other’s limbs with its."
+      ],
+      "modern": [
+        "No ivy ever gripped a tree so fast",
+        "as when that horrifying monster clasped",
+        "and intertwined the other’s limbs with its."
+      ],
+      "note": "",
+      "page": 205
+    },
+    {
+      "type": "passage",
+      "start": 61,
+      "end": 66,
+      "original": [
+        "Then just as if their substance were warm wax,",
+        "they stuck together and they mixed their colors,",
+        "so neither seemed what he had been before;",
+        "just as, when paper’s kindled, where it still",
+        "has not caught flame in full, its color’s dark",
+        "though not yet black, while white is dying off."
+      ],
+      "modern": [
+        "Their bodies softened and fused like warm wax.",
+        "Even their colors mixed together",
+        "until neither looked like its former self.",
+        "just as, when paper’s lit, where it still",
+        "has not caught flame in full, its color’s dark",
+        "though not yet black, while white is dying off."
+      ],
+      "note": "",
+      "page": 205
+    },
+    {
+      "type": "passage",
+      "start": 67,
+      "end": 72,
+      "original": [
+        "The other two souls stared, and each one cried:",
+        "“Ah me, Agnello, how you change! Just see,",
+        "you are already neither two nor one!”",
+        "Then two heads were already joined in one,",
+        "when in one face where two had been dissolved,",
+        "two intermingled shapes appeared to us."
+      ],
+      "modern": [
+        "The other two cried out in fear:",
+        "“Agnello, look what is happening to you!",
+        "You are no longer one person or two!”",
+        "Then two heads were already joined in one,",
+        "when in one face where two had been dissolved,",
+        "two mixed together shapes appeared to us."
+      ],
+      "note": "",
+      "page": 205
+    },
+    {
+      "type": "passage",
+      "start": 73,
+      "end": 78,
+      "original": [
+        "Two arms came into being from four lengths;",
+        "the thighs and legs, the belly and the chest",
+        "became such limbs as never had been seen.",
+        "And every former shape was canceled there:",
+        "that perverse image seemed to share in both—",
+        "and none; and so, and slowly, it moved on."
+      ],
+      "modern": [
+        "Four arms slowly merged into two.",
+        "Their legs, chests, and stomachs changed shape,",
+        "becoming a creature no one had ever seen.",
+        "And every former shape was canceled there:",
+        "that wrong image seemed to share in both—",
+        "and none; and so, and slowly, it moved on."
+      ],
+      "note": "",
+      "page": 206
+    },
+    {
+      "type": "passage",
+      "start": 79,
+      "end": 84,
+      "original": [
+        "Just as the lizard, when it darts from hedge",
+        "to hedge, beneath the dog days’ giant lash,",
+        "seems, if it cross one’s path, a lightning flash,",
+        "so seemed a blazing little serpent moving",
+        "against the bellies of the other two,",
+        "as black and livid as a peppercorn."
+      ],
+      "modern": [
+        "Just as the lizard, when it darts from hedge",
+        "to hedge, under the dog days’ giant lash,",
+        "seems, if it cross one’s path, a lightning flash,",
+        "so seemed a blazing little serpent moving",
+        "against the bellies of the other two,",
+        "as black and pale as a peppercorn."
+      ],
+      "note": "",
+      "page": 206
+    },
+    {
+      "type": "passage",
+      "start": 85,
+      "end": 90,
+      "original": [
+        "Attacking one of therm, it pierced right through",
+        "the part where we first take our nourishment;",
+        "and then it fell before him at full length.",
+        "The one it had transfixed stared but said nothing;",
+        "in fact he only stood his ground and yawned",
+        "as one whom sleep or fever has undone."
+      ],
+      "modern": [
+        "One snake bit a sinner near his stomach,",
+        "where the navel marks the place of our birth.",
+        "Then it dropped before him to the ground.",
+        "The one it had held still stared but said nothing;",
+        "in fact he only stood his ground and yawned",
+        "as one whom sleep or fever has undone."
+      ],
+      "note": "",
+      "page": 206
+    },
+    {
+      "type": "passage",
+      "start": 91,
+      "end": 96,
+      "original": [
+        "The serpent stared at him, he at the serpent;",
+        "one through his wound, the other through his mouth",
+        "were smoking violently; their smoke met.",
+        "Let Lucan now be silent, where he sings",
+        "of sad Sabellus and Nasidius,",
+        "and wait to hear what flies off from my bow."
+      ],
+      "modern": [
+        "The snake and the man stared at each other.",
+        "Smoke rose from the wound and from the snake’s mouth,",
+        "meeting in a cloud between them.",
+        "Let Lucan now be silent, where he sings",
+        "of sad Sabellus and Nasidius,",
+        "and wait to hear what flies off from my bow."
+      ],
+      "note": "",
+      "page": 206
+    },
+    {
+      "type": "passage",
+      "start": 97,
+      "end": 102,
+      "original": [
+        "Let Ovid now be silent, where he tells",
+        "of Cadmus, Arethusa; if his verse",
+        "has made of one a serpent, one a fountain,",
+        "I do not envy him; he never did",
+        "transmute two natures, face to face, so that",
+        "both forms were ready to exchange their matter."
+      ],
+      "modern": [
+        "Let Ovid now be silent, where he tells",
+        "of Cadmus, Arethusa; if his verse",
+        "has made of one a serpent, one a fountain,",
+        "I do not envy him; he never did",
+        "transmute two natures, face to face, so that",
+        "both forms were ready to exchange their matter."
+      ],
+      "note": "",
+      "page": 207
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 105,
+      "original": [
+        "These were the ways they answered to each other:",
+        "the serpent split its tail into a fork;",
+        "the wounded sinner drew his steps together."
+      ],
+      "modern": [
+        "The snake’s tail split into two parts,",
+        "while the wounded man’s legs grew together.",
+        "Their bodies exchanged their shapes."
+      ],
+      "note": "",
+      "page": 207
+    },
+    {
+      "type": "passage",
+      "start": 106,
+      "end": 111,
+      "original": [
+        "The legs and then the thighs along with them",
+        "so fastened to each other that the juncture",
+        "soon left no sign that was discernible.",
+        "Meanwhile the cleft tail took upon itself",
+        "the form the other gradually lost;",
+        "its skin grew soft, the other’s skin grew hard."
+      ],
+      "modern": [
+        "The legs and then the thighs along with them",
+        "so fastened to each other that the juncture",
+        "soon left no sign that was discernible.",
+        "The snake grew the skin of a person.",
+        "The man’s skin hardened into scales.",
+        "Each became what the other had been."
+      ],
+      "note": "",
+      "page": 207
+    },
+    {
+      "type": "passage",
+      "start": 112,
+      "end": 117,
+      "original": [
+        "I saw the arms that drew in at his armpits",
+        "and also saw the monster’s two short feet",
+        "grow long for just as much as those were shortened.",
+        "The serpent’s hind feet, twisted up together,",
+        "became the member that man hides; just as",
+        "the wretch put out two hind paws from his member."
+      ],
+      "modern": [
+        "I saw the arms that drew in at his armpits",
+        "and also saw the monster’s two short feet",
+        "grow long for just as much as those were shortened.",
+        "The serpent’s hind feet, twisted up together,",
+        "became the member that man hides; just as",
+        "the wretch put out two hind paws from his member."
+      ],
+      "note": "(Dante challenges Ovid and Lucan as writers of metamorphosis; remember both poets appeared earlier in Limbo.)",
+      "page": 207
+    },
+    {
+      "type": "passage",
+      "start": 118,
+      "end": 123,
+      "original": [
+        "And while the smoke veils each with a new color,",
+        "and now breeds hair upon the skin of one,",
+        "just as it strips the hair from off the other,",
+        "the one rose up, the other fell; and yet",
+        "they never turned aside their impious eyelamps,",
+        "beneath which each of them transformed his snout:"
+      ],
+      "modern": [
+        "And while the smoke veils each with a new color,",
+        "and now breeds hair on the skin of one,",
+        "just as it strips the hair from off the other,",
+        "One creature rose as the other fell,",
+        "never taking their eyes from one another",
+        "as their faces changed shape."
+      ],
+      "note": "",
+      "page": 208
+    },
+    {
+      "type": "passage",
+      "start": 124,
+      "end": 129,
+      "original": [
+        "he who stood up drew his back toward the temples,",
+        "and from the excess matter growing there",
+        "came ears upon the cheeks that had been bare;",
+        "whatever had not been pulled back but kept,",
+        "superfluous, then made his face a nose",
+        "and thickened out his lips appropriately."
+      ],
+      "modern": [
+        "he who stood up drew his back toward the temples,",
+        "and from the excess matter growing there",
+        "came ears on the cheeks that had been bare;",
+        "whatever had not been pulled back but kept,",
+        "superfluous, then made his face a nose",
+        "and thickened out his lips appropriately."
+      ],
+      "note": "",
+      "page": 208
+    },
+    {
+      "type": "passage",
+      "start": 130,
+      "end": 135,
+      "original": [
+        "He who was lying down thrust out his snout;",
+        "and even as the snail hauls in its horns,",
+        "he drew his ears straight back into his head;",
+        "his tongue, which had before been whole and fit",
+        "for speech, now cleaves; the other’s tongue, which had",
+        "been forked, now closes up; and the smoke stops."
+      ],
+      "modern": [
+        "He who was lying down thrust out his snout;",
+        "and even as the snail hauls in its horns,",
+        "he drew his ears straight back into his head;",
+        "his tongue, which had before been whole and fit",
+        "for speech, now cleaves; the other’s tongue, which had",
+        "been forked, now closes up; and the smoke stops."
+      ],
+      "note": "",
+      "page": 208
+    },
+    {
+      "type": "passage",
+      "start": 136,
+      "end": 141,
+      "original": [
+        "The soul that had become an animal,",
+        "now hissing, hurried off along the valley;",
+        "the other one, behind him, speaks and spits.",
+        "And then he turned aside his new-made shoulders",
+        "and told the third soul: “I’d have Buoso run",
+        "on all fours down this road, as I have done.”"
+      ],
+      "modern": [
+        "The soul that had become an animal,",
+        "now hissing, hurried off along the valley;",
+        "the other one, behind him, speaks and spits.",
+        "Then the newly changed man turned",
+        "toward the last sinner and cried,",
+        "“Now let Buoso crawl as I once did!”"
+      ],
+      "note": "",
+      "page": 209
+    },
+    {
+      "type": "passage",
+      "start": 142,
+      "end": 147,
+      "original": [
+        "And so I saw the seventh ballast change",
+        "and rechange; may the strangeness plead for me",
+        "if there’s been some confusion in my pen.",
+        "And though my eyes were somewhat blurred, my mind",
+        "bewildered, those three sinners did not flee",
+        "so secretly that I could not perceive"
+      ],
+      "modern": [
+        "And so I saw the seventh ballast change",
+        "and rechange; may the strangeness plead for me",
+        "if there’s been some confusion in my pen.",
+        "And though my eyes were somewhat blurred, my mind",
+        "bewildered, those three sinners did not flee",
+        "so secretly that I could not notice"
+      ],
+      "note": "",
+      "page": 209
+    },
+    {
+      "type": "passage",
+      "start": 148,
+      "end": 151,
+      "original": [
+        "Puccio Sciancato clearly, he who was",
+        "the only soul who’d not been changed among",
+        "the three companions we had met at first;",
+        "the other one made you, Gaville, grieve."
+      ],
+      "modern": [
+        "Puccio Sciancato clearly, he who was",
+        "the only soul who’d not been changed among",
+        "the three companions we had met at first;",
+        "the other one made you, Gaville, grieve."
+      ],
+      "note": "",
+      "page": 209
+    }
+  ],
+  "lineCount": 151
+}

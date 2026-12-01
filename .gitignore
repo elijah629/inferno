@@ -1,6 +1,11 @@
-# Local files and build artifacts
-*.pdf
-*.zip
+.DS_Store
 __pycache__/
+*.pyc
 .vercel/
 .env*
+node_modules/
+*.pdf
+*.zip
+edition.json
+playwright-report/
+test-results/

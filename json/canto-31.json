@@ -1,0 +1,592 @@
+{
+  "number": 31,
+  "title": "The Giants at the Well",
+  "subtitle": "The pit of Circle IX / Giants",
+  "firstPage": 252,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/fb47f8e363ff87824e7d2044.webp",
+          "width": 1017,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/049c7987f240a5e514597e3c.webp",
+          "width": 602,
+          "height": 473
+        }
+      ],
+      "caption": "",
+      "page": 252
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "The very tongue that first had wounded me,",
+        "sending the color up in both my cheeks,",
+        "was then to cure me with its medicine—",
+        "as did Achilles’ and his father’s lance,",
+        "even as I have heard, when it dispensed",
+        "a sad stroke first and then a healing one."
+      ],
+      "modern": [
+        "The same tongue that had hurt my feelings",
+        "and made my face burn with shame",
+        "now spoke gently and made me feel better.",
+        "It was like the spear of Achilles,",
+        "which wounded a person with one stroke",
+        "and healed the wound with the next."
+      ],
+      "note": "(What appear to be towers are in fact immense giants. Their bodies stretch from the well toward the surface.)",
+      "page": 252
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 9,
+      "original": [
+        "We turned our backs upon that dismal valley",
+        "by climbing up the bank that girdles it;",
+        "we made our way across without a word."
+      ],
+      "modern": [
+        "We turned our backs on the dark valley",
+        "and climbed the bank that surrounded it,",
+        "walking together without a word."
+      ],
+      "note": "",
+      "page": 252
+    },
+    {
+      "type": "passage",
+      "start": 10,
+      "end": 15,
+      "original": [
+        "Here it was less than night and less than day,",
+        "so that my sight could only move ahead",
+        "slightly, but then I heard a bugle blast",
+        "so strong, it would have made a thunder clap",
+        "seem faint; at this, my eyes—which doubled back",
+        "upon their path—turned fully toward one place."
+      ],
+      "modern": [
+        "Here it was less than night and less than day,",
+        "so that my sight could only move ahead",
+        "slightly, but then I heard a bugle blast",
+        "The blast was louder than thunder.",
+        "I looked back over my shoulder",
+        "and turned toward the place it came from."
+      ],
+      "note": "",
+      "page": 253
+    },
+    {
+      "type": "passage",
+      "start": 16,
+      "end": 21,
+      "original": [
+        "Not even Roland’s horn, which followed on",
+        "the sad defeat when Charlemagne had lost",
+        "his holy army, was as dread as this.",
+        "I’d only turned my head there briefly when",
+        "I seemed to make out many high towers; then",
+        "I asked him: “Master, tell me, what’s this city?”"
+      ],
+      "modern": [
+        "Not even Roland’s horn, which followed on",
+        "the sad defeat when Charlemagne had lost",
+        "his holy army, was as dread as this.",
+        "I’d only turned my head there briefly when",
+        "I seemed to make out many high towers; then",
+        "I asked him: “Master, tell me, what’s this city?”"
+      ],
+      "note": "",
+      "page": 253
+    },
+    {
+      "type": "passage",
+      "start": 22,
+      "end": 27,
+      "original": [
+        "And he to me: “It is because you try",
+        "to penetrate from far into these shadows",
+        "that you have formed such faulty images.",
+        "When you have reached that place, you shall see clearly",
+        "how much the distance has deceived your sense;",
+        "and, therefore, let this spur you on your way.”"
+      ],
+      "modern": [
+        "He said, “The darkness is fooling you.",
+        "You are trying to see too far ahead,",
+        "and that is why you mistake what you see.",
+        "When you have reached that place, you will see clearly",
+        "how much the distance has deceived your sense;",
+        "and, therefore, let this spur you on your way.”"
+      ],
+      "note": "",
+      "page": 253
+    },
+    {
+      "type": "passage",
+      "start": 28,
+      "end": 33,
+      "original": [
+        "Then lovingly he took me by the hand",
+        "and said: “Before we have moved farther on,",
+        "so that the fact may seem less strange to you,",
+        "I’d have you know they are not towers, but giants,",
+        "and from the navel downward, all of them",
+        "are in the central pit, at the embankment.”"
+      ],
+      "modern": [
+        "Then lovingly he took me by the hand",
+        "and said: “Before we have moved farther on,",
+        "so that the fact may seem less strange to you,",
+        "I’d have you know they are not towers, but giants,",
+        "and from the navel downward, all of them",
+        "are in the central pit, at the embankment.”"
+      ],
+      "note": "",
+      "page": 254
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "Just as, whenever mists begin to thin,",
+        "when, gradually, vision finds the form",
+        "that in the vapor—thickened air was hidden,",
+        "so I pierced through the dense and darkened fog;",
+        "as I drew always nearer to the shore,",
+        "my error fled from me, my terror grew;"
+      ],
+      "modern": [
+        "As the fog slowly thins,",
+        "the outlines of hidden objects grow clearer",
+        "until we can see their true shapes.",
+        "so I pierced through the dense and darkened fog;",
+        "as I drew always nearer to the shore,",
+        "my error fled from me, my terror grew;"
+      ],
+      "note": "",
+      "page": 254
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "for as, on its round wall, Montereggioni",
+        "is crowned with towers, so there towered here,",
+        "above the bank that runs around the pit,",
+        "with half their bulk, the terrifying giants,",
+        "whom Jove still menaces from Heaven when",
+        "he sends his bolts of thunder down upon them."
+      ],
+      "modern": [
+        "for as, on its round wall, Montereggioni",
+        "is crowned with towers, so there towered here,",
+        "above the bank that runs around the pit,",
+        "with half their bulk, the terrifying giants,",
+        "whom Jove still menaces from Heaven when",
+        "he sends his bolts of thunder down on them."
+      ],
+      "note": "",
+      "page": 254
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "And I could now make out the face of one,",
+        "his shoulders and his chest, much of his belly,",
+        "and both his arms that hung along his sides.",
+        "Surely when she gave up the art of making",
+        "such creatures, Nature acted well indeed,",
+        "depriving Mars of instruments like these."
+      ],
+      "modern": [
+        "I could now make out a giant’s face,",
+        "his shoulders, chest, and much of his stomach,",
+        "and both arms hanging by his sides.",
+        "Surely when she gave up the art of making",
+        "such creatures, Nature acted well indeed,",
+        "depriving Mars of instruments like these."
+      ],
+      "note": "(Nimrod’s unintelligible words recall the Tower of Babel, a biblical story of the confusion of languages.)",
+      "page": 254
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "And if she still produces elephants",
+        "and whales, whoever sees with subtlety",
+        "holds her—for this— to be more just and prudent;",
+        "for where the mind’s acutest reasoning",
+        "is joined to evil will and evil power,",
+        "there human beings can’t defend themselves."
+      ],
+      "modern": [
+        "And if she still produces elephants",
+        "and whales, whoever sees with subtlety",
+        "holds her—for this— to be more just and prudent;",
+        "for where the mind’s acutest reasoning",
+        "is joined to evil will and evil power,",
+        "there human beings can’t defend themselves."
+      ],
+      "note": "",
+      "page": 255
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 66,
+      "original": [
+        "His face appeared to me as broad and long",
+        "as Rome can claim for its St. Peter’s pine cone;",
+        "his other bones shared in that same proportion;",
+        "so that the bank, which served him as an apron",
+        "down from his middle, showed so much of him",
+        "above, that three Frieslanders would in vain",
+        "have boasted of their reaching to his hair;",
+        "for downward from the place where one would buckle",
+        "a mantle, I saw thirty spans of him."
+      ],
+      "modern": [
+        "His face appeared to me as broad and long",
+        "as Rome can claim for its St. Peter’s pine cone;",
+        "his other bones shared in that same proportion;",
+        "so that the bank, which served him as an apron",
+        "down from his middle, showed so much of him",
+        "above, that three Frieslanders would in vain",
+        "have boasted of their reaching to his hair;",
+        "for downward from the place where one would buckle",
+        "a mantle, I saw thirty spans of him."
+      ],
+      "note": "",
+      "page": 255
+    },
+    {
+      "type": "passage",
+      "start": 67,
+      "end": 72,
+      "original": [
+        "“Raphel mai amecche zabi almi,”",
+        "began to bellow that brute mouth, for which",
+        "no sweeter psalms would be appropriate.",
+        "And my guide turned to him: “O stupid soul,",
+        "keep to your horn and use that as an outlet",
+        "when rage or other passion touches you!"
+      ],
+      "modern": [
+        "“Raphel mai amecche zabi almi,”",
+        "began to bellow that brute mouth, for which",
+        "no sweeter psalms would be appropriate.",
+        "And my guide turned to him: “O stupid soul,",
+        "keep to your horn and use that as an outlet",
+        "when rage or other passion touches you!"
+      ],
+      "note": "",
+      "page": 255
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/6ad9e0a0855274f782bc9107.webp",
+          "width": 472,
+          "height": 602
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 256
+    },
+    {
+      "type": "passage",
+      "start": 73,
+      "end": 78,
+      "original": [
+        "Look at your neck, and you will find the strap",
+        "that holds it fast; and see, bewildered spirit,",
+        "how it lies straight across your massive chest.”",
+        "And then to me: “He is his own accuser;",
+        "for this is Nimrod, through whose wicked thought",
+        "one single language cannot serve the world."
+      ],
+      "modern": [
+        "Look at your neck, and you will find the strap",
+        "that holds it fast; and see, bewildered spirit,",
+        "how it lies straight across your massive chest.”",
+        "My guide said, “His own words give him away.",
+        "That is Nimrod, whose foolish pride",
+        "broke the world’s common language.”"
+      ],
+      "note": "",
+      "page": 256
+    },
+    {
+      "type": "passage",
+      "start": 79,
+      "end": 84,
+      "original": [
+        "Leave him alone—let’s not waste time in talk;",
+        "for every language is to him the same",
+        "as his to others—no one knows his tongue.”",
+        "So, turning to the left, we journeyed on",
+        "and, at the distance of a bow—shot, found",
+        "another giant, far more huge and fierce."
+      ],
+      "modern": [
+        "Leave him alone—let’s not waste time in talk;",
+        "for every language is to him the same",
+        "as his to others—no one knows his tongue.”",
+        "So, turning to the left, we traveled on",
+        "and, at the distance of a bow—shot, found",
+        "another giant, far more huge and fierce."
+      ],
+      "note": "",
+      "page": 256
+    },
+    {
+      "type": "passage",
+      "start": 85,
+      "end": 90,
+      "original": [
+        "Who was the master who had tied him so,",
+        "I cannot say, but his left arm was bent",
+        "behind him and his right was bent in front,",
+        "both pinioned by a chain that held him tight",
+        "down from the neck; and round the part of him",
+        "that was exposed, it had been wound five times."
+      ],
+      "modern": [
+        "Who was the master who had tied him so,",
+        "I cannot say, but his left arm was bent",
+        "behind him and his right was bent in front,",
+        "both pinioned by a chain that held him tight",
+        "down from the neck; and round the part of him",
+        "that was exposed, it had been wound five times."
+      ],
+      "note": "",
+      "page": 257
+    },
+    {
+      "type": "passage",
+      "start": 91,
+      "end": 96,
+      "original": [
+        "“This giant in his arrogance had tested",
+        "his force against the force of highest Jove,”",
+        "my guide said, “so he merits this reward.",
+        "His name is Ephialtes; and he showed",
+        "tremendous power when the giants frightened",
+        "the gods; the arms he moved now move no more.”"
+      ],
+      "modern": [
+        "“This giant tried to match the strength of Jupiter,”",
+        "my guide explained. “That is why",
+        "he is chained here as punishment.”",
+        "His name is Ephialtes; and he showed",
+        "tremendous power when the giants frightened",
+        "the gods; the arms he moved now move no more.”"
+      ],
+      "note": "",
+      "page": 257
+    },
+    {
+      "type": "passage",
+      "start": 97,
+      "end": 102,
+      "original": [
+        "And I to him: “If it is possible,",
+        "I’d like my eyes to have experience",
+        "of the enormous one, Briareus.”",
+        "At which he answered: “You shall see Antaeus",
+        "nearby. He is unfettered and can speak;",
+        "he’ll take us to the bottom of all evil."
+      ],
+      "modern": [
+        "I answered: “If it is possible,",
+        "I’d like my eyes to have experience",
+        "of the enormous one, Briareus.”",
+        "At which he answered: “You will see Antaeus",
+        "nearby. He is unchained and can speak;",
+        "he’ll take us to the bottom of all evil."
+      ],
+      "note": "(Antaeus lowers the poets into the frozen ninth circle. The descent grows physically more dangerous as they approach betrayal.)",
+      "page": 257
+    },
+    {
+      "type": "passage",
+      "start": 103,
+      "end": 108,
+      "original": [
+        "The one you wish to see lies far beyond",
+        "and is bound up and just as huge as this one,",
+        "and even more ferocious in his gaze.”",
+        "No earthquake ever was so violent",
+        "when called to shake a tower so robust,",
+        "as Ephialtes quick to shake himself."
+      ],
+      "modern": [
+        "The one you wish to see lies far beyond",
+        "and is bound up and just as huge as this one,",
+        "and even more fierce in his gaze.”",
+        "The giant shook himself so violently",
+        "that no earthquake ever shook",
+        "a tower of stone more fiercely."
+      ],
+      "note": "",
+      "page": 258
+    },
+    {
+      "type": "passage",
+      "start": 109,
+      "end": 114,
+      "original": [
+        "Then I was more afraid of death than ever;",
+        "that fear would have been quite enough to kill me,",
+        "had I not seen how he was held by chains.",
+        "And we continued on until we reached",
+        "Antaeus, who, not reckoning his head,",
+        "stood out out above the rock wall full five ells."
+      ],
+      "modern": [
+        "Then I was more afraid of death than ever;",
+        "that fear would have been quite enough to kill me,",
+        "had I not seen how he was held by chains.",
+        "And we continued on until we reached",
+        "Antaeus, who, not reckoning his head,",
+        "stood out out above the rock wall full five ells."
+      ],
+      "note": "",
+      "page": 258
+    },
+    {
+      "type": "passage",
+      "start": 115,
+      "end": 123,
+      "original": [
+        "“O you, who lived within the famous valley",
+        "(where Scipio became the heir of glory",
+        "when Hannibal retreated with his men),",
+        "who took a thousand lions as your prey—",
+        "and had you been together with your brothers",
+        "in their high war, it seems some still believe",
+        "the sons of earth would have become the victors—",
+        "do set us down below, where cold shuts in",
+        "Cocytus, and do not disdain that task."
+      ],
+      "modern": [
+        "“O you, who lived inside the famous valley",
+        "(where Scipio became the heir of glory",
+        "when Hannibal retreated with his men),",
+        "who took a thousand lions as your prey—",
+        "and had you been together with your brothers",
+        "in their high war, it seems some still believe",
+        "“Please set us down at the frozen lake,",
+        "where Cocytus traps the deepest sinners.",
+        "Do not turn away from our request.”"
+      ],
+      "note": "",
+      "page": 258
+    },
+    {
+      "type": "passage",
+      "start": 124,
+      "end": 129,
+      "original": [
+        "Don’t send us on to Tityus or Typhon;",
+        "this man can give you what is longed for here;",
+        "therefore bend down and do not curl your lip.",
+        "He still can bring you fame within the world,",
+        "for he’s alive and still expects long life,",
+        "unless grace summon him before his time.”"
+      ],
+      "modern": [
+        "Don’t send us on to Tityus or Typhon;",
+        "this man can give you what is longed for here;",
+        "therefore bend down and do not curl your lip.",
+        "He still can bring you fame inside the world,",
+        "for he’s alive and still expects long life,",
+        "unless grace summon him before his time.”"
+      ],
+      "note": "",
+      "page": 259
+    },
+    {
+      "type": "passage",
+      "start": 130,
+      "end": 135,
+      "original": [
+        "So said my master; and in haste Antaeus",
+        "stretched out his hands, whose massive grip had once",
+        "been felt by Hercules, and grasped my guide.",
+        "And Virgil, when he felt himself caught up,",
+        "called out to me: “Come here, so l can hold you,”",
+        "then made one bundle of himself and me."
+      ],
+      "modern": [
+        "So said my master; and in hurry Antaeus",
+        "stretched out his hands, whose massive grip had once",
+        "been felt by Hercules, and caught hold of my guide.",
+        "And Virgil, when he felt himself caught up,",
+        "called out to me: “Come here, so l can hold you,”",
+        "then made one bundle of himself and me."
+      ],
+      "note": "",
+      "page": 259
+    },
+    {
+      "type": "passage",
+      "start": 136,
+      "end": 141,
+      "original": [
+        "Just as the Garisenda seems when seen",
+        "beneath the leaning side, when clouds run past",
+        "and it hangs down as if about to crash,",
+        "so did Antaeus seem to me as I",
+        "watched him bend over me—a moment when",
+        "I’d have preferred to take some other road."
+      ],
+      "modern": [
+        "Just as the Garisenda seems when seen",
+        "under the leaning side, when clouds run past",
+        "and it hangs down as if about to crash,",
+        "so did Antaeus seem to me as I",
+        "watched him bend over me—a moment when",
+        "I’d have preferred to take some other road."
+      ],
+      "note": "",
+      "page": 259
+    },
+    {
+      "type": "passage",
+      "start": 142,
+      "end": 145,
+      "original": [
+        "But gently—on the deep that swallows up",
+        "both Lucifer and Judas—he placed us;",
+        "nor did he, so bent over, stay there long,",
+        "but, like a mast above a ship, he rose."
+      ],
+      "modern": [
+        "But gently—on the deep that swallows up",
+        "both Lucifer and Judas—he placed us;",
+        "nor did he, so bent over, stay there long,",
+        "but, like a mast above a ship, he rose."
+      ],
+      "note": "",
+      "page": 259
+    }
+  ],
+  "lineCount": 145
+}

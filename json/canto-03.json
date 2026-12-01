@@ -1,0 +1,563 @@
+{
+  "number": 3,
+  "title": "The Gate and the Uncommitted",
+  "subtitle": "The vestibule / the Acheron",
+  "firstPage": 22,
+  "items": [
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/ba48ae2a4f40292de783ea1f.webp",
+          "width": 973,
+          "height": 1350
+        },
+        {
+          "src": "/assets/art/7ae5a034aa8154475549fcf8.webp",
+          "width": 602,
+          "height": 482
+        }
+      ],
+      "caption": "",
+      "page": 22
+    },
+    {
+      "type": "passage",
+      "start": 1,
+      "end": 6,
+      "original": [
+        "THROUGH ME THE WAY INTO THE SUFFERING CITY,",
+        "THROUGH ME THE WAY TO THE ETERNAL PAIN,",
+        "THROUGH ME THE WAY THAT RUNS AMONG THE LOST.",
+        "JUSTICE URGED ON MY HIGH ARTIFICER;",
+        "MY MAKER WAS DIVINE AUTHORITY,",
+        "THE HIGHEST WISDOM, AND THE PRIMAL LOVE."
+      ],
+      "modern": [
+        "THROUGH ME YOU ENTER THE CITY OF SORROW.",
+        "THROUGH ME YOU ENTER THE PLACE OF ENDLESS PAIN.",
+        "THROUGH ME YOU WALK AMONG THE SOULS WHO ARE LOST.",
+        "JUSTICE MOVED MY POWERFUL CREATOR.",
+        "GOD MADE ME WITH HIS SOVEREIGN STRENGTH,",
+        "HIS HIGHEST WISDOM, AND HIS FIRST GREAT LOVE."
+      ],
+      "note": "(The threefold declaration at the gate and its final command establish the finality of damnation. The notice is directed at the dead, not at Dante, who travels with special permission.) (In a traditional theological reading, divine Authority, highest Wisdom, and primal Love are linked to the Trinity; Hell is presented as part of the poem’s moral order.)",
+      "page": 23
+    },
+    {
+      "type": "passage",
+      "start": 7,
+      "end": 12,
+      "original": [
+        "BEFORE ME NOTHING BUT ETERNAL THINGS",
+        "WERE MADE, AND I ENDURE ETERNALLY.",
+        "ABANDON EVERY HOPE, WHO ENTER HERE.",
+        "These words—their aspect was obscure—I read",
+        "inscribed above a gateway, and I said:",
+        "“Master, their meaning is difficult for me.”"
+      ],
+      "modern": [
+        "BEFORE ME ONLY ETERNAL THINGS WERE MADE,",
+        "AND I SHALL LAST FOREVER WITHOUT END.",
+        "LEAVE EVERY HOPE BEHIND, ALL WHO ENTER HERE.",
+        "I saw those words, dark and dreadful in meaning,",
+        "carved over a great gate, and said at once:",
+        "“Master, I cannot bear what they seem to say.”"
+      ],
+      "note": "",
+      "page": 23
+    },
+    {
+      "type": "passage",
+      "start": 13,
+      "end": 18,
+      "original": [
+        "And he to me, as one who comprehends:",
+        "“Here one must leave behind all hesitation;",
+        "here every cowardice must meet its death.",
+        "For we have reached the place of which I spoke,",
+        "where you will see the miserable people,",
+        "those who have lost the good of the intellect.”"
+      ],
+      "modern": [
+        "And he replied, as one who understood:",
+        "“Here you must leave uncertainty behind;",
+        "here you must put away all cowardice.",
+        "We have reached the very place I told you of,",
+        "where you shall see those miserable people",
+        "who have surrendered the highest good of mind.”"
+      ],
+      "note": "",
+      "page": 24
+    },
+    {
+      "type": "passage",
+      "start": 19,
+      "end": 24,
+      "original": [
+        "And when, with gladness in his face, he placed",
+        "his hand upon my own, to comfort me,",
+        "he drew me in among the hidden things.",
+        "Here sighs and lamentations and loud cries",
+        "were echoing across the starless air,",
+        "so that, as soon as I set out, I wept."
+      ],
+      "modern": [
+        "Then, smiling gently, he took hold of my hand,",
+        "giving me courage with his living kindness,",
+        "and led me into things I had not known.",
+        "All around us sighs, cries, and wailing voices",
+        "echoed beneath a sky that held no stars;",
+        "hearing them for the first time, I began to weep."
+      ],
+      "note": "",
+      "page": 24
+    },
+    {
+      "type": "passage",
+      "start": 25,
+      "end": 30,
+      "original": [
+        "Strange utterances, horrible pronouncements,",
+        "accents of anger, words of suffering,",
+        "and voices shrill and faint, and beating hands—",
+        "all went to make a tumult that will whirl",
+        "forever through that turbid, timeless air,",
+        "like sand that eddies when a whirlwind swirls."
+      ],
+      "modern": [
+        "Strange languages and awful shouts rang out,",
+        "words full of anger, grief, and wild despair,",
+        "shrill cries, low groans, and the striking of hands.",
+        "Together they became a swirling uproar",
+        "that never stops within that timeless darkness,",
+        "like sand whipped upward by a violent storm."
+      ],
+      "note": "",
+      "page": 24
+    },
+    {
+      "type": "passage",
+      "start": 31,
+      "end": 33,
+      "original": [
+        "And I—my head oppressed by horror—said:",
+        "“Master, what is it that I hear? Who are",
+        "those people so defeated by their pain?”"
+      ],
+      "modern": [
+        "I felt my mind weighed down by what I heard:",
+        "“Master, what are these terrible voices?",
+        "Who are these people overwhelmed with pain?”"
+      ],
+      "note": "",
+      "page": 24
+    },
+    {
+      "type": "passage",
+      "start": 34,
+      "end": 39,
+      "original": [
+        "And he to me: “This miserable way",
+        "is taken by the sorry souls of those",
+        "who lived without disgrace and without praise.",
+        "They now commingle with the coward angels,",
+        "the company of those who were not rebels",
+        "nor faithful to their God, but stood apart."
+      ],
+      "modern": [
+        "And he replied: “This is the miserable fate",
+        "of souls who lived their lives without true honor,",
+        "neither worthy of praise nor marked by great shame.",
+        "They share this place with angels who stood aside,",
+        "who neither joined the rebellion against God",
+        "nor gave their loyalty to Him, but chose themselves."
+      ],
+      "note": "(The vestibule holds the uncommitted or Opportunists: those who refused meaningful moral choice. They are not yet inside the numbered circles.)",
+      "page": 25
+    },
+    {
+      "type": "passage",
+      "start": 40,
+      "end": 45,
+      "original": [
+        "The heavens, that their beauty not be lessened,",
+        "have cast them out, nor will deep Hell receive them—",
+        "even the wicked cannot glory in them.”",
+        "And I: “What is it, master, that oppresses",
+        "these souls, compelling them to wail so loud?”",
+        "He answered: “I shall tell you in few words."
+      ],
+      "modern": [
+        "Heaven cast them out so that its beauty stayed pure,",
+        "but deep Hell will not accept them either;",
+        "even the wicked want no honor from them.”",
+        "I asked: “Master, what suffering do they feel",
+        "that makes them cry out with such misery?”",
+        "He answered: “Listen, and I shall explain."
+      ],
+      "note": "",
+      "page": 25
+    },
+    {
+      "type": "passage",
+      "start": 46,
+      "end": 51,
+      "original": [
+        "Those who are here can place no hope in death,",
+        "and their blind life is so abject that they",
+        "are envious of every other fate.",
+        "The world will let no fame of theirs endure;",
+        "both justice and compassion must disdain them;",
+        "let us not talk of them, but look and pass.”"
+      ],
+      "modern": [
+        "They have no hope that death will ever come;",
+        "their empty, sightless life is so contemptible",
+        "that they envy every other soul’s fate.",
+        "The world will not remember who they were;",
+        "justice and mercy both refuse to claim them.",
+        "Let us say no more of them. Look, and move on.”"
+      ],
+      "note": "",
+      "page": 25
+    },
+    {
+      "type": "passage",
+      "start": 52,
+      "end": 57,
+      "original": [
+        "And I, looking more closely, saw a banner",
+        "that, as it wheeled about, raced on—so quick",
+        "that any respite seemed unsuited to it.",
+        "Behind that banner trailed so long a file",
+        "of people—I should never have believed",
+        "that death could have unmade so many souls."
+      ],
+      "modern": [
+        "As I looked farther, I could see a banner,",
+        "spinning and racing without a moment’s rest,",
+        "as if it hated the thought of standing still.",
+        "Behind it ran a line of countless spirits,",
+        "a multitude so long I would not have thought",
+        "that death had taken so many from the world."
+      ],
+      "note": "(The aimlessly pursued banner mirrors their refusal to commit to any purpose in life. Stinging insects and worms give their inactivity a bodily form.)",
+      "page": 26
+    },
+    {
+      "type": "passage",
+      "start": 58,
+      "end": 63,
+      "original": [
+        "After I had identified a few,",
+        "I saw and recognized the shade of him",
+        "who made, through cowardice, the great refusal.",
+        "At once I understood with certainty:",
+        "this company contained the cowardly,",
+        "hateful to God and to His enemies."
+      ],
+      "modern": [
+        "I recognized a few among the crowd,",
+        "and saw the shadow of the man who made",
+        "the great refusal because he was afraid.",
+        "Then all at once I understood their kind:",
+        "these were the wretched souls who would not choose,",
+        "hateful alike to God and to His enemies."
+      ],
+      "note": "",
+      "page": 26
+    },
+    {
+      "type": "passage",
+      "start": 64,
+      "end": 69,
+      "original": [
+        "These wretched ones, who never were alive,",
+        "went naked and were stung again, again",
+        "by horseflies and by wasps that circled them.",
+        "The insects streaked their faces with their blood,",
+        "which, mingled with their tears, fell at their feet,",
+        "where it was gathered up by sickening worms."
+      ],
+      "modern": [
+        "Those souls, who never truly lived, were naked;",
+        "wasps and fierce horseflies stung them again and again,",
+        "circling their bodies without any mercy.",
+        "Blood streamed down their faces with their tears",
+        "and fell upon the earth around their feet,",
+        "where foul worms gathered to consume it all."
+      ],
+      "note": "",
+      "page": 26
+    },
+    {
+      "type": "art",
+      "images": [
+        {
+          "src": "/assets/art/8d4f81f671c261e7808b341f.webp",
+          "width": 602,
+          "height": 475
+        }
+      ],
+      "caption": "Gustave Doré · From the illustrated edition supplied with this project",
+      "page": 27
+    },
+    {
+      "type": "passage",
+      "start": 70,
+      "end": 75,
+      "original": [
+        "And then, looking beyond them, I could see",
+        "a crowd along the bank of a great river;",
+        "at which I said: “Allow me now to know",
+        "who are these people—master—and what law",
+        "has made them seem so eager for the crossing,",
+        "as I can see despite the feeble light.”"
+      ],
+      "modern": [
+        "Looking beyond them, I saw a great crowd",
+        "waiting beside the bank of a broad river,",
+        "and asked my guide: “Please, Master, tell me now:",
+        "who are these people, and what force of law",
+        "makes them so eager to cross these dark waters,",
+        "even though this light is so faint and weak?”"
+      ],
+      "note": "",
+      "page": 27
+    },
+    {
+      "type": "passage",
+      "start": 76,
+      "end": 81,
+      "original": [
+        "And he to me: “When we have stopped along",
+        "the melancholy shore of Acheron,",
+        "then all these matters will be plain to you.”",
+        "At that, with eyes ashamed, downcast, and fearing",
+        "that what I said had given him offense,",
+        "I did not speak until we reached the river."
+      ],
+      "modern": [
+        "He answered: “You shall know the reason clearly",
+        "once we have reached the sorrowful riverbank,",
+        "the shore of Acheron, where they must gather.”",
+        "I lowered my eyes, ashamed of all my questions,",
+        "afraid my words had troubled or offended him,",
+        "and walked on silently until we reached the river."
+      ],
+      "note": "",
+      "page": 27
+    },
+    {
+      "type": "passage",
+      "start": 82,
+      "end": 87,
+      "original": [
+        "And here, advancing toward us, in a boat,",
+        "an aged man—his hair was white with years —",
+        "was shouting: “Woe to you, corrupted souls!",
+        "Forget your hope of ever seeing Heaven:",
+        "I come to lead you to the other shore,",
+        "to the eternal dark, to fire and frost."
+      ],
+      "modern": [
+        "Then an old man came toward us in a boat,",
+        "his hair grown white with the passing of the years,",
+        "and shouted: “Misery upon you, wicked souls!",
+        "Give up all hope of ever seeing Heaven!",
+        "I come to carry you to the farther shore,",
+        "to everlasting darkness, fire, and frost."
+      ],
+      "note": "(Charon is the ferryman of Acheron, inherited from classical mythology. Dante places pagan figures inside a Christian moral universe.)",
+      "page": 28
+    },
+    {
+      "type": "passage",
+      "start": 88,
+      "end": 93,
+      "original": [
+        "And you approaching there, you living soul,",
+        "keep well away from these—they are the dead.”",
+        "But when he saw I made no move to go,",
+        "he said: “Another way and other harbors—",
+        "not here—will bring you passage to your shore:",
+        "a lighter craft will have to carry you.”"
+      ],
+      "modern": [
+        "And you—there, standing among them, still alive—",
+        "leave this company of dead souls at once!”",
+        "Yet when I did not move away from them,",
+        "he cried: “Other routes and other harbors",
+        "must carry you across, not this one here;",
+        "you will need a lighter boat to bear your weight.”"
+      ],
+      "note": "",
+      "page": 28
+    },
+    {
+      "type": "passage",
+      "start": 94,
+      "end": 99,
+      "original": [
+        "My guide then: “Charon, don’t torment yourself:",
+        "our passage has been willed above, where One",
+        "can do what He has willed; and ask no more.”",
+        "Now silence fell upon the wooly cheeks",
+        "of Charon, pilot of the livid marsh,",
+        "whose eyes were ringed about with wheels of flame."
+      ],
+      "modern": [
+        "My guide replied: “Charon, do not protest.",
+        "This journey has been ordered in the place",
+        "where power can accomplish all it wills. Ask no more.”",
+        "At this the ferryman with woolly cheeks",
+        "fell silent, though the circles round his eyes",
+        "still glowed as fiercely as a ring of flames."
+      ],
+      "note": "",
+      "page": 28
+    },
+    {
+      "type": "passage",
+      "start": 100,
+      "end": 105,
+      "original": [
+        "But all those spirits, naked and exhausted,",
+        "had lost their color, and they gnashed their teeth",
+        "as soon as they heard Charon’s cruel words;",
+        "they execrated God and their own parents",
+        "and humankind, and then the place and time",
+        "of their conception’s seed and of their birth."
+      ],
+      "modern": [
+        "But all the souls, already worn and naked,",
+        "grew pale and shuddered, grinding their teeth together,",
+        "when they heard the awful warning from the boat.",
+        "They cursed the Lord, their fathers and their mothers,",
+        "all humankind, and the place and time",
+        "of their conception and the day they were born."
+      ],
+      "note": "",
+      "page": 29
+    },
+    {
+      "type": "passage",
+      "start": 106,
+      "end": 111,
+      "original": [
+        "Then they forgathered, huddled in one throng,",
+        "weeping aloud along that wretched shore",
+        "which waits for all who have no fear of God.",
+        "The demon Charon, with his eyes like embers,",
+        "by signaling to them, has all embark;",
+        "his oar strikes anyone who stretches out."
+      ],
+      "modern": [
+        "Then all of them huddled close in one crowd,",
+        "crying on that accursed and hopeless shore",
+        "where those who defied God must gather at last.",
+        "Charon, the demon with eyes like burning coals,",
+        "called each one over with a motion of his hand,",
+        "striking with his oar whoever moved too slowly."
+      ],
+      "note": "",
+      "page": 29
+    },
+    {
+      "type": "passage",
+      "start": 112,
+      "end": 117,
+      "original": [
+        "As, in the autumn, leaves detach themselves,",
+        "first one and then the other, till the bough",
+        "sees all its fallen garments on the ground,",
+        "similarly, the evil seed of Adam",
+        "descended from the shoreline one by one,",
+        "when signaled, as a falcon—called—will come."
+      ],
+      "modern": [
+        "Just as the leaves fall from the autumn trees,",
+        "one after another, until at last",
+        "the branch stands bare above its scattered leaves,",
+        "so one by one the fallen children of Adam",
+        "stepped from the riverbank at Charon’s signal,",
+        "like hunting birds that answer a familiar call."
+      ],
+      "note": "(Compare the falling leaves to the crowd of souls: this is a developed simile whose motion makes the crowd feel helpless and endless.)",
+      "page": 29
+    },
+    {
+      "type": "passage",
+      "start": 118,
+      "end": 123,
+      "original": [
+        "So do they move across the darkened waters;",
+        "even before they reach the farther shore,",
+        "new ranks already gather on this bank.",
+        "“My son,” the gracious master said to me,",
+        "“those who have died beneath the wrath of God,",
+        "all these assemble here from every country;"
+      ],
+      "modern": [
+        "They crossed the waves into the dark beyond;",
+        "yet before the last had reached the farther side,",
+        "another crowd already stood where they had been.",
+        "“My son,” my kind guide said, “the souls who die",
+        "beneath God’s anger gather at this river",
+        "from every country and all parts of the world."
+      ],
+      "note": "",
+      "page": 30
+    },
+    {
+      "type": "passage",
+      "start": 124,
+      "end": 129,
+      "original": [
+        "and they are eager for the river crossing",
+        "because celestial justice spurs them on,",
+        "so that their fear is turned into desire.",
+        "No good soul ever takes its passage here;",
+        "therefore, if Charon has complained of you,",
+        "by now you can be sure what his words mean.”"
+      ],
+      "modern": [
+        "They long to cross because the law of Heaven",
+        "drives them onward, changing what they fear",
+        "into the very thing they now desire.",
+        "No good soul passes over by this crossing;",
+        "so when Charon complained that you were here,",
+        "you should understand what his warning meant.”"
+      ],
+      "note": "",
+      "page": 30
+    },
+    {
+      "type": "passage",
+      "start": 130,
+      "end": 136,
+      "original": [
+        "And after this was said, the darkened plain",
+        "quaked so tremendously—the memory",
+        "of terror then, bathes me in sweat again.",
+        "A whirlwind burst out of the tear-drenched earth,",
+        "a wind that crackled with a bloodred light,",
+        "a light that overcame all of my senses;",
+        "and like a man whom sleep has seized, I fell."
+      ],
+      "modern": [
+        "When he had spoken, all the darkened plain",
+        "shook with a force so terrible that still",
+        "I sweat to call that awful moment back.",
+        "A fierce wind burst from that land of bitter tears;",
+        "a blood-red flash of light filled all the darkness",
+        "and struck my senses with such sudden power",
+        "that I collapsed, like someone sinking into sleep."
+      ],
+      "note": "",
+      "page": 30
+    }
+  ],
+  "lineCount": 136
+}
