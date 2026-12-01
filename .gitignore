@@ -1,5 +1,4 @@
-# Private reading edition, PDFs, and build artifacts. Never commit these.
-edition.json
+# Local files and build artifacts
 *.pdf
 *.zip
 __pycache__/
