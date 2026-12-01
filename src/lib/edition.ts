@@ -5,6 +5,8 @@ import type { Chapter, EditionManifest, GlossaryEntry, SearchEntry } from "./typ
 const read = <T>(path: string): T => JSON.parse(readFileSync(join(process.cwd(), path), "utf8")) as T;
 export const manifest = read<EditionManifest>("json/manifest.json");
 const cache = new Map<number, Chapter>();
+const plainEnglish = read<Partial<Record<number, Record<number, string>>>>("json/plain-english.json");
+export const hasPlainEnglish = (n: number) => Object.hasOwn(plainEnglish, n);
 export const roman = (n: number) => {
   let text = "";
   for (const [value, letter] of [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]] as const) {
@@ -19,6 +21,14 @@ export function getChapter(n: number): Chapter {
   const saved = cache.get(n);
   if (saved) return saved;
   const c = read<Chapter>("json/" + meta.file);
+  const prose = plainEnglish[n];
+  if (prose) {
+    const passages = c.items.filter(i => i.type === "passage");
+    if (Object.keys(prose).length !== passages.length || passages.some(i => !prose[i.start]?.trim())) {
+      throw new Error("Plain-English passage coverage differs from the edition for canto " + n);
+    }
+    for (const passage of passages) passage.modern = [prose[passage.start]];
+  }
   cache.set(n, c);
   return c;
 }

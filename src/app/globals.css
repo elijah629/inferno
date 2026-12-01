@@ -98,3 +98,6 @@ html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader .mobile-l
 html[data-reader-notes=off] .annotation{display:none}
 html[data-reader-art=off] .reader :is(.plate,.editorial-motto){display:none}
 figcaption,.editorial-motto p,.study-canto li,.image-dialog p{font-family:var(--font-garamond-italic),var(--font-garamond),Georgia,serif}
+
+.plain-english{margin:0;text-wrap:pretty}
+.plain-edition-note{margin:.7rem 0 1rem}

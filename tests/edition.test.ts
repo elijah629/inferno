@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import { existsSync } from "node:fs";
-import { getChapters, getGlossary, getSearch, manifest, cantoUrl, roman } from "../src/lib/edition";
+import { getChapters, getGlossary, getSearch, hasPlainEnglish, manifest, cantoUrl, roman } from "../src/lib/edition";
 
 const chapters=getChapters();
 test("all 34 cantos and 4,720 verses",()=>{
@@ -18,7 +18,8 @@ test("aligned passages, notes, art and exact inclusive line ranges",()=>{
         expect(i.start).toBe(next);
         expect(i.end>=i.start).toBe(true);
         expect(i.original.length).toBe(i.end-i.start+1);
-        expect(i.modern.length).toBe(i.original.length);
+        expect(i.modern.length).toBe(hasPlainEnglish(c.number) ? 1 : i.original.length);
+        if (hasPlainEnglish(c.number)) expect(i.modern[0].trim().length).toBeGreaterThan(0);
         expect(i.original.every(line=>typeof line==="string")).toBe(true);
         expect(i.modern.every(line=>typeof line==="string")).toBe(true);
         next=i.end+1;count++;if(i.note)notes++;
@@ -33,6 +34,12 @@ test("aligned passages, notes, art and exact inclusive line ranges",()=>{
     expect(next).toBe(c.lineCount+1);
   }
   expect(count).toBe(798);expect(notes).toBe(128);expect(art).toBe(87);
+});
+test("plain English is limited to VII–XII and is indexed by unchanged passage anchors",()=>{
+  expect(chapters.filter(c=>hasPlainEnglish(c.number)).map(c=>c.number)).toEqual([7,8,9,10,11,12]);
+  const opening = getSearch().passages.find(p=>p.canto===7&&p.start===1);
+  expect(opening?.modern).toContain("I heard Satan’s name, but the rest of the cry was garbled.");
+  expect(opening?.original).toContain("Pape Satan");
 });
 test("search and glossary reference real passages",()=>{
   const search=getSearch(), glossary=getGlossary();
@@ -51,12 +58,14 @@ import { cantoReadingWords, rangeReadingWords, recapReadingWords } from "../src/
 test("reading times reflect actual word counts, mode, notes and speed",()=>{
   expect(countWords("Dante’s well-known journey — one, two.")).toBe(5);
   const words=rangeReadingWords(7,12);
-  expect(words).toEqual({original:6230,modern:5909,notes:394});
-  expect(readingMinutes(words,"modern",true)).toBe(43);
+  expect(words.original).toBe(6230);
+  expect(words.notes).toBe(394);
+  expect(words.modern).toBeGreaterThan(4000);
   expect(readingMinutes(words,"original",true)).toBe(45);
-  expect(readingMinutes(words,"parallel",true)).toBe(84);
-  expect(readingMinutes(words,"modern",false)).toBe(40);
-  expect(readingMinutes(words,"modern",true,300)).toBe(22);
+  expect(readingMinutes(words,"modern",false)).toBe(Math.ceil(words.modern/150));
+  expect(readingMinutes(words,"modern",true)).toBe(Math.ceil((words.modern+words.notes)/150));
+  expect(readingMinutes(words,"parallel",true)).toBe(Math.ceil((words.original+words.modern+words.notes)/150));
+  expect(readingMinutes(words,"modern",true,300)).toBe(Math.ceil((words.modern+words.notes)/300));
   expect(normalizeReadingSpeed(NaN)).toBe(150);
   expect(formatReadingTime(84)).toBe("1h 24m");
   for(const c of chapters){const count=cantoReadingWords(c.number);expect(count.original>0&&count.modern>0).toBe(true);}

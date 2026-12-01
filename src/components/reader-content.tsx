@@ -2,7 +2,7 @@ import { ArtworkImage } from "@/components/artwork-image";
 import type { ReactNode } from "react";
 import { ArrowUpRight, Pencil, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { cantoUrl, roman } from "@/lib/edition";
+import { cantoUrl, hasPlainEnglish, roman } from "@/lib/edition";
 import type { Art, Passage } from "@/lib/types";
 
 export function PageHeading({eyebrow,title,deck,children}:{eyebrow:string;title:string;deck?:string;children?:ReactNode}) {
@@ -21,7 +21,7 @@ export function PassageBlock({item,n}:{item:Passage;n:number}) {
     <Button variant="mini" data-copy={cantoUrl(n,a)} title="Copy passage link" aria-label={"Copy link to lines "+range}><ArrowUpRight aria-hidden="true"/></Button>
     <Button variant="mini" data-note={key} title="Annotate passage" aria-label={"Annotate lines "+range}><Pencil aria-hidden="true"/></Button>
     <Button variant="mini" data-speak={key} title="Read passage aloud" aria-label={"Read lines "+range+" aloud"}><Play aria-hidden="true"/></Button>
-  </div></div><div className="parallel"><Verse lines={item.original} kind="original" label="ALLEN MANDELBAUM" start={a}/><Verse lines={item.modern} kind="modern" label="MODERN ENGLISH" start={a}/></div>
+  </div></div><div className="parallel"><Verse lines={item.original} kind="original" label="ALLEN MANDELBAUM" start={a}/>{hasPlainEnglish(n) ? <div className="translation modern"><div className="mobile-label">PLAIN ENGLISH</div><p className="verse plain-english">{item.modern[0]}</p></div> : <Verse lines={item.modern} kind="modern" label="MODERN ENGLISH" start={a}/>}</div>
     {item.note&&<aside className="annotation">{item.note}</aside>}<div className="personal-note" data-personal={key} hidden />
   </section>;
 }

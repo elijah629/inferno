@@ -36,6 +36,8 @@ The public reading recap data is in `src/lib/recaps.ts`. Each recap summarizes o
 
 ## Editing the edition
 
+Cantos VII–XII use an original plain-English prose reading aid in Modern mode, keyed to the same numbered passages in `json/plain-english.json`. It draws on Dante’s public-domain poem via [Longfellow’s public-domain translation](https://www.ccel.org/d/dante/inferno/infer09.htm). The Mandelbaum text, base edition JSON, artwork, and notes are unchanged. All other cantos retain the existing modern-English verse.
+
 Edit `json/canto-XX.json`. Each passage has inclusive start/end line numbers, paired original/modern arrays of equal length, and optional annotations. Artwork references are immutable paths in public/assets/art. The manifest contains the canto index and front/back matter. The reading guide preserves the source and editorial credits.
 
 The ordinary build does not need Python, a PDF, external font requests, or any secrets. The optional source-import scripts use Python only when recovering the book from the original material.
