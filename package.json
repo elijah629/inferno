@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "bun run scripts/prepare.ts && next dev",
-    "build": "bun run scripts/prepare.ts && next build && bun run scripts/offline.ts",
+    "build": "bun test && bun run scripts/prepare.ts && next build && bun run scripts/offline.ts && bun run check:export",
     "start": "bun scripts/serve.ts",
     "lint": "biome check",
     "format": "biome format --write",
