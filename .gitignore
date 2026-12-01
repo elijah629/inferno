@@ -4,8 +4,16 @@ __pycache__/
 .vercel/
 .env*
 node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 *.pdf
 *.zip
 edition.json
 playwright-report/
 test-results/
+/public/data/
+/public/assets/reader.js
+/public/sw.js
+/public/offline-files.json

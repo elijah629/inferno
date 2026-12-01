@@ -1,0 +1,44 @@
+import { expect, test } from "bun:test";
+import { existsSync } from "node:fs";
+import { getChapters, getGlossary, getSearch, manifest, cantoUrl, roman } from "../src/lib/edition";
+
+const chapters=getChapters();
+test("all 34 cantos and 4,720 verses",()=>{
+  expect(chapters.map(c=>c.number)).toEqual(Array.from({length:34},(_,i)=>i+1));
+  expect(chapters.reduce((sum,c)=>sum+c.lineCount,0)).toBe(4720);
+  expect(manifest.stats.cantos).toBe(34);
+});
+test("aligned passages, notes, art and exact inclusive line ranges",()=>{
+  let count=0,notes=0,art=1;
+  expect(existsSync("public"+manifest.cover)).toBe(true);
+  for(const c of chapters){
+    let next=1;
+    for(const i of c.items){
+      if(i.type==="passage"){
+        expect(i.start).toBe(next);
+        expect(i.end>=i.start).toBe(true);
+        expect(i.original.length).toBe(i.end-i.start+1);
+        expect(i.modern.length).toBe(i.original.length);
+        expect(i.original.every(line=>typeof line==="string")).toBe(true);
+        expect(i.modern.every(line=>typeof line==="string")).toBe(true);
+        next=i.end+1;count++;if(i.note)notes++;
+      }else if(i.type==="art"){
+        for(const im of i.images){
+          expect(im.src.startsWith("/assets/art/")).toBe(true);
+          expect(existsSync("public"+im.src)).toBe(true);
+          expect(im.width>0&&im.height>0).toBe(true);art++;
+        }
+      }
+    }
+    expect(next).toBe(c.lineCount+1);
+  }
+  expect(count).toBe(798);expect(notes).toBe(128);expect(art).toBe(87);
+});
+test("search and glossary reference real passages",()=>{
+  const search=getSearch(), glossary=getGlossary();
+  expect(search.passages.length).toBe(798);expect(glossary.length).toBe(37);
+  for(const g of glossary){
+    expect(search.passages.some(p=>p.canto===g.canto&&p.start===g.line)).toBe(true);
+  }
+  expect(cantoUrl(5,103)).toBe("/canto/05/#line-103");expect(roman(34)).toBe("XXXIV");
+});
