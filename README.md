@@ -1,6 +1,6 @@
 # Inferno — Illustrated parallel reader
 
-A complete illustrated digital edition of Dante Alighieri's *Inferno*, with Allen Mandelbaum's verse, the supplied modern-English reading adaptation, historical artwork, and explanatory annotations.
+A complete illustrated digital edition of Dante Alighieri's *Inferno*, with Allen Mandelbaum's verse, a passage-aligned plain-English prose retelling, historical artwork, and explanatory annotations.
 
 ## Development
 
@@ -36,7 +36,7 @@ The public reading recap data is in `src/lib/recaps.ts`. Each recap summarizes o
 
 ## Editing the edition
 
-Cantos VII–XII use an original plain-English prose reading aid in Modern mode, keyed to the same numbered passages in `json/plain-english.json`. It draws on Dante’s public-domain poem via [Longfellow’s public-domain translation](https://www.ccel.org/d/dante/inferno/infer09.htm). The Mandelbaum text, base edition JSON, artwork, and notes are unchanged. All other cantos retain the existing modern-English verse.
+All 34 cantos use an original plain-English prose reading aid in Plain English mode, keyed to the same numbered passages in `json/plain-english.json`. It draws on Dante’s public-domain poem via [Longfellow’s public-domain translation](https://www.ccel.org/d/dante/inferno/infer09.htm). Mandelbaum, numbered passage anchors, and artwork are preserved. An optional `cue` on a passage displays “Keep reading” without spoiling the reveal; explanations follow the relevant passage.
 
 Edit `json/canto-XX.json`. Each passage has inclusive start/end line numbers, paired original/modern arrays of equal length, and optional annotations. Artwork references are immutable paths in public/assets/art. The manifest contains the canto index and front/back matter. The reading guide preserves the source and editorial credits.
 
@@ -50,7 +50,7 @@ For a full local browser test, build first, install Python Playwright and Chromi
 
 ## Sources and rights
 
-See /guide/ for source credits and the editorial approach. The modern-English rendering adapts the supplied translation rather than claiming to be a new scholarly translation directly from Italian. Decorative editorial mottos are labeled separately from Dante's verses. The owner authorized redistribution of the supplied edition. Do not add personal or classroom identifiers, source PDFs, or private keys. Reader notes and progress stay on the device.
+See /guide/ for source credits and the editorial approach. The plain-English prose is a study retelling based on Longfellow’s public-domain translation, not a critical translation from Italian. Decorative editorial mottos are labeled separately from Dante's verses. The owner authorized redistribution of the supplied edition. Do not add personal or classroom identifiers, source PDFs, or private keys. Reader notes and progress stay on the device.
 
 ### Reading time
 

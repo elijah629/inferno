@@ -35,8 +35,9 @@
         "when we entered a dark and tangled wood",
         "where not a single path could be seen."
       ],
-      "note": "(No path leads through this wood. The bodies of suicides have become twisted trees, a stark example of contrapasso.)",
-      "page": 104
+      "note": "",
+      "page": 104,
+      "cue": "Dante hasn’t found out why this forest is different yet."
     },
     {
       "type": "passage",
@@ -432,7 +433,7 @@
         "and then the Harpies, feeding on its leaves,",
         "cause pain and for that pain provide a vent."
       ],
-      "note": "",
+      "note": "(No path leads through this wood. The souls of people who took their own lives grow into twisted trees, a stark example of contrapasso.)",
       "page": 110
     },
     {
@@ -455,7 +456,7 @@
         "our bodies here; they’ll hang in this sad wood,",
         "each on the stump of its vindictive shade.”"
       ],
-      "note": "(The violent wasters race naked through the thorns. They are distinct from the suicides and suffer another version of violence against self.)",
+      "note": "",
       "page": 110
     },
     {
@@ -501,7 +502,7 @@
         "The other shade, who thought himself too slow,",
         "was shouting after him: “Lano, your legs"
       ],
-      "note": "",
+      "note": "(These naked runners are violent squanderers, not the people trapped inside the trees. Both punishments belong to the ring for violence against oneself or one’s own property.)",
       "page": 111
     },
     {

@@ -35,7 +35,7 @@
         "he had been biting so fiercely,",
         "and wiped it on the dead man’s hair."
       ],
-      "note": "(Count Ugolino gnaws at Archbishop Ruggieri’s skull. The shocking opening makes the audience confront cruelty before hearing the story.)",
+      "note": "",
       "page": 268
     },
     {
@@ -81,7 +81,7 @@
         "The man whose skull I bite is Archbishop Ruggieri.",
         "Now I will tell you why I stay beside him."
       ],
-      "note": "",
+      "note": "(Count Ugolino gnaws at Archbishop Ruggieri’s skull. The shocking opening makes the audience confront cruelty before hearing the story.)",
       "page": 269
     },
     {
@@ -196,7 +196,7 @@
         "at which our food was usually brought,",
         "and each, because of what he’d dreamed, was anxious;"
       ],
-      "note": "(Ugolino tells of imprisonment and the starvation of his children. Dante leaves room for ambiguity in the final words; avoid forcing one single interpretation.)",
+      "note": "",
       "page": 270
     },
     {
@@ -311,7 +311,7 @@
         "and after they were dead, I called them for",
         "two days; then fasting had more force than grief.”"
       ],
-      "note": "",
+      "note": "(Ugolino tells of imprisonment and the starvation of his children. Dante leaves room for ambiguity in the final words; avoid forcing one single interpretation.)",
       "page": 272
     },
     {
@@ -438,8 +438,9 @@
         "“My master, who has set this gust in motion?",
         "For isn’t every vapor put out down here?”"
       ],
-      "note": "(Some souls can enter Hell before their bodies die, while demons control their earthly bodies. The moral logic is extreme by design.)",
-      "page": 274
+      "note": "",
+      "page": 274,
+      "cue": "Virgil tells Dante he’ll soon see what’s causing the wind."
     },
     {
       "type": "passage",
@@ -547,7 +548,7 @@
         "away— and keeps that body in his power",
         "until its years have run their course completely."
       ],
-      "note": "",
+      "note": "(Some souls can enter Hell before their bodies die, while demons control their earthly bodies. The moral logic is extreme by design.)",
       "page": 275
     },
     {

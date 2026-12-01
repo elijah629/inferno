@@ -179,7 +179,7 @@
         "“Dig your claws into that sinner!",
         "Tear the skin right off him!”"
       ],
-      "note": "(The submerged sinner bargains for his life and then tricks the demons; fraud is contagious among its punishers.)",
+      "note": "",
       "page": 178
     },
     {
@@ -428,7 +428,8 @@
         "as we always do when the coast is clear.”"
       ],
       "note": "",
-      "page": 182
+      "page": 182,
+      "cue": "The demons haven’t decided whether to trust the prisoner’s offer."
     },
     {
       "type": "passage",
@@ -473,7 +474,7 @@
         "Then we will see if you can escape",
         "before I catch you from above.”"
       ],
-      "note": "(The falling devils expose their own incompetence. This episode deliberately interrupts the poem’s solemn tone.)",
+      "note": "",
       "page": 183
     },
     {
@@ -536,7 +537,7 @@
         "the sinner disappeared beneath the surface.",
         "The hunter rose again, defeated."
       ],
-      "note": "",
+      "note": "(The submerged sinner bargains for his life and then tricks the demons; fraud is contagious among its punishers.)",
       "page": 183
     },
     {
@@ -582,7 +583,7 @@
         "but their wings stuck fast in the thick pitch.",
         "Neither could rise out again."
       ],
-      "note": "",
+      "note": "(The falling devils expose their own incompetence. This episode deliberately interrupts the poem’s solemn tone.)",
       "page": 184
     },
     {

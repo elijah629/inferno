@@ -101,3 +101,6 @@ figcaption,.editorial-motto p,.study-canto li,.image-dialog p{font-family:var(--
 
 .plain-english{margin:0;text-wrap:pretty}
 .plain-edition-note{margin:.7rem 0 1rem}
+
+.reading-cue strong{font-style:normal}
+.annotation{white-space:pre-line}

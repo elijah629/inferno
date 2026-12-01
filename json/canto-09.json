@@ -41,7 +41,7 @@
         "The air was too dark and thick with fog",
         "for him to see what lay ahead."
       ],
-      "note": "(The Furies try to terrify Dante; Medusa threatens to turn him to stone. Virgil shields his eyes.)",
+      "note": "",
       "page": 73
     },
     {
@@ -248,7 +248,7 @@
         "around and, not content with just my hands,",
         "used his as well to cover up my eyes."
       ],
-      "note": "",
+      "note": "(The Furies try to terrify Dante; Medusa threatens to turn him to stone. Virgil shields his eyes.)",
       "page": 76
     },
     {
@@ -271,8 +271,9 @@
         "a reboantic fracas—terrible sound,",
         "enough to make both of the shorelines quake:"
       ],
-      "note": "(The heavenly messenger opens Dis without effort. Compare divine help here with Virgil’s limits at the gate.)",
-      "page": 76
+      "note": "",
+      "page": 76,
+      "cue": "The sound has not been explained yet. Watch what comes across the marsh."
     },
     {
       "type": "passage",
@@ -392,7 +393,7 @@
         "he said at that dreadful gate,",
         "“why do you still resist the will of God?"
       ],
-      "note": "",
+      "note": "(Dante only says this figure was sent from Heaven. He is usually read as an unnamed angel. This is a different event from Christ’s descent to Limbo in Canto IV.)",
       "page": 78
     },
     {
@@ -461,7 +462,7 @@
         "I saw, on every side, a spreading plain",
         "of lamentation and atrocious pain."
       ],
-      "note": "(The fiery tombs are the punishment of heretics, especially those who denied the soul’s immortality.)",
+      "note": "",
       "page": 79
     },
     {
@@ -530,7 +531,7 @@
         "and those who followed them, from every sect;",
         "those tombs are much more crowded than you think."
       ],
-      "note": "",
+      "note": "(Virgil says these fiery tombs hold founders of heresies and their followers.)",
       "page": 80
     },
     {

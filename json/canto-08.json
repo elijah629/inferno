@@ -104,7 +104,7 @@
         "this time,” my master said; “we’re yours no longer",
         "than it will take to cross the muddy sluice.”"
       ],
-      "note": "(Phlegyas crosses the marsh. His anger and surprise show again that Dante is alive among the dead.)",
+      "note": "",
       "page": 66
     },
     {
@@ -127,7 +127,7 @@
         "Once he was in, he had me follow him;",
         "there seemed to be no weight until I boarded."
       ],
-      "note": "",
+      "note": "(Phlegyas is the ferryman. Virgil says they only need him to cross the swamp; the boat sinks lower under Dante because he is alive.)",
       "page": 67
     },
     {
@@ -150,8 +150,9 @@
         "before me stood a sinner thick with mud,",
         "saying: “Who are you, come before your time?”"
       ],
-      "note": "(Filippo Argenti is an enemy Dante knew in Florence. Watch the difference between Dante’s anger and Virgil’s approval.)",
-      "page": 67
+      "note": "",
+      "page": 67,
+      "cue": "The man in the mud isn’t named yet."
     },
     {
       "type": "passage",
@@ -265,7 +266,7 @@
         "And the furious Florentine",
         "began to bite his own body."
       ],
-      "note": "",
+      "note": "(Filippo Argenti is a Florentine Dante recognizes. Notice the unusual moment when Virgil approves of Dante’s response to him.)",
       "page": 69
     },
     {
@@ -300,7 +301,7 @@
         "that bears the name of Dis is drawing near,",
         "with its grave citizens, its great battalions.”"
       ],
-      "note": "(The walls of Dis mark a major change: infernal authorities resist the travelers openly.)",
+      "note": "",
       "page": 69
     },
     {
@@ -346,7 +347,7 @@
         "did we approach a place where that shrill pilot",
         "shouted: “Get out; the entrance way is here.”"
       ],
-      "note": "",
+      "note": "(Dis is the walled city that marks the entrance to lower Hell.)",
       "page": 70
     },
     {
@@ -484,7 +485,7 @@
         "in my lord’s face; and he remained outside,",
         "then, with slow steps, turned back again to me."
       ],
-      "note": "(Virgil’s words reassure Dante that aid can come from above. Human reason does not always overcome an obstacle alone.)",
+      "note": "",
       "page": 72
     },
     {
@@ -532,7 +533,7 @@
         "across the circles—and alone—descends",
         "the one who will unlock this realm for us.”"
       ],
-      "note": "",
+      "note": "(Virgil’s words reassure Dante that aid can come from above. Human reason does not always overcome an obstacle alone.)",
       "page": 72
     }
   ],

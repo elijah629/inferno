@@ -33,10 +33,10 @@ test("aligned passages, notes, art and exact inclusive line ranges",()=>{
     }
     expect(next).toBe(c.lineCount+1);
   }
-  expect(count).toBe(798);expect(notes).toBe(128);expect(art).toBe(87);
+  expect(count).toBe(798);expect(notes).toBe(manifest.stats.annotations);expect(art).toBe(87);
 });
-test("plain English is limited to VII–XII and is indexed by unchanged passage anchors",()=>{
-  expect(chapters.filter(c=>hasPlainEnglish(c.number)).map(c=>c.number)).toEqual([7,8,9,10,11,12]);
+test("every canto has Plain English indexed by its unchanged passage anchors",()=>{
+  expect(chapters.filter(c=>hasPlainEnglish(c.number)).map(c=>c.number)).toEqual(Array.from({length:34},(_,i)=>i+1));
   const opening = getSearch().passages.find(p=>p.canto===7&&p.start===1);
   expect(opening?.modern).toContain("I heard Satan’s name, but the rest of the cry was garbled.");
   expect(opening?.original).toContain("Pape Satan");
@@ -69,7 +69,7 @@ test("reading times reflect actual word counts, mode, notes and speed",()=>{
   expect(words.original).toBe(6230);
   expect(words.notes).toBeGreaterThan(0);
   expect(words.modern).toBeGreaterThan(4000);
-  expect(readingMinutes(words,"original",true)).toBe(45);
+  expect(readingMinutes(words,"original",true)).toBe(Math.ceil((words.original+words.notes)/150));
   expect(readingMinutes(words,"modern",false)).toBe(Math.ceil(words.modern/150));
   expect(readingMinutes(words,"modern",true)).toBe(Math.ceil((words.modern+words.notes)/150));
   expect(readingMinutes(words,"parallel",true)).toBe(Math.ceil((words.original+words.modern+words.notes)/150));

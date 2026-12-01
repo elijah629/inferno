@@ -242,7 +242,7 @@
         "with gnashing teeth he tore to bits a sinner,",
         "so that he brought much pain to three at once."
       ],
-      "note": "(Three mouths chew Judas, Brutus, and Cassius. Dante joins biblical betrayal with Roman political treason.)",
+      "note": "",
       "page": 281
     },
     {
@@ -288,7 +288,7 @@
         "my guide continued. “Night is returning.",
         "We have seen enough, and it is time to leave.”"
       ],
-      "note": "",
+      "note": "(Three mouths chew Judas, Brutus, and Cassius. Dante joins biblical betrayal with Roman political treason.)",
       "page": 282
     },
     {
@@ -334,8 +334,9 @@
         "and grabbed the shaggy hair as though climbing up;",
         "I thought that we were going back into Hell."
       ],
-      "note": "(Climbing down Lucifer and then upward past the center of the Earth changes the direction of gravity. The physical turn is also a narrative turn toward hope.)",
-      "page": 282
+      "note": "",
+      "page": 282,
+      "cue": "Dante doesn’t understand why Virgil has turned around. Virgil explains it soon."
     },
     {
       "type": "passage",
@@ -449,7 +450,7 @@
         "but when I turned, that’s when you passed the point",
         "to which, from every part, all weights are drawn."
       ],
-      "note": "",
+      "note": "(Climbing down Lucifer and then upward past the center of the Earth changes the direction of gravity. The physical turn is also a narrative turn toward hope.)",
       "page": 284
     },
     {
@@ -535,7 +536,7 @@
         "through a tunnel worn into the stone.",
         "The path slopes gently upward.”"
       ],
-      "note": "(The last word is “stars.” The ending answers the starless air of Canto III and begins the ascent toward Purgatory.)",
+      "note": "",
       "page": 285
     },
     {
@@ -560,7 +561,7 @@
         "the beautiful lights of the sky.",
         "Then we climbed outside and saw the stars again."
       ],
-      "note": "",
+      "note": "(The last word is “stars.” The ending answers the starless air of Canto III and begins the ascent toward Purgatory.)",
       "page": 285
     }
   ],

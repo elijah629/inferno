@@ -57,7 +57,7 @@ export const regions = [
 export function paragraphs(lines: string[]) {
   const groups: string[][] = [];
   for(const line of lines.slice(1)) {
-    if(!groups.length || /^(The left column|The modern-English|Explanations are|The colored archival|Line numbers|Primary text\.|Clear-language verse\.|Illustrations\.|Study annotations\.|Edition structure\.)/.test(line)) groups.push([]);
+    if(!groups.length || /^(The left column|The modern-English|The Plain English|Explanations are|The colored archival|Line numbers|Primary text\.|Clear-language verse\.|Plain-English prose\.|Illustrations\.|Study annotations\.|Edition structure\.)/.test(line)) groups.push([]);
     groups.at(-1)?.push(line);
   }
   return groups.map(g=>g.join(" "));

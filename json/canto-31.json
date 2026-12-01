@@ -41,7 +41,7 @@
         "which wounded a person with one stroke",
         "and healed the wound with the next."
       ],
-      "note": "(What appear to be towers are in fact immense giants. Their bodies stretch from the well toward the surface.)",
+      "note": "",
       "page": 252
     },
     {
@@ -105,7 +105,8 @@
         "I asked him: “Master, tell me, what’s this city?”"
       ],
       "note": "",
-      "page": 253
+      "page": 253,
+      "cue": "Dante can see shapes in the distance, but he can’t tell what they are yet."
     },
     {
       "type": "passage",
@@ -150,7 +151,7 @@
         "and from the navel downward, all of them",
         "are in the central pit, at the embankment.”"
       ],
-      "note": "",
+      "note": "(What appear to be towers are in fact immense giants. Their bodies stretch from the well toward the surface.)",
       "page": 254
     },
     {
@@ -219,7 +220,7 @@
         "such creatures, Nature acted well indeed,",
         "depriving Mars of instruments like these."
       ],
-      "note": "(Nimrod’s unintelligible words recall the Tower of Babel, a biblical story of the confusion of languages.)",
+      "note": "",
       "page": 254
     },
     {
@@ -329,7 +330,7 @@
         "That is Nimrod, whose foolish pride",
         "broke the world’s common language.”"
       ],
-      "note": "",
+      "note": "(Nimrod’s unintelligible words recall the Tower of Babel, a biblical story of the confusion of languages.)",
       "page": 256
     },
     {
@@ -421,7 +422,7 @@
         "nearby. He is unchained and can speak;",
         "he’ll take us to the bottom of all evil."
       ],
-      "note": "(Antaeus lowers the poets into the frozen ninth circle. The descent grows physically more dangerous as they approach betrayal.)",
+      "note": "",
       "page": 257
     },
     {
@@ -584,7 +585,7 @@
         "nor did he, so bent over, stay there long,",
         "but, like a mast above a ship, he rose."
       ],
-      "note": "",
+      "note": "(Antaeus lowers the poets into the frozen ninth circle. The descent grows physically more dangerous as they approach betrayal.)",
       "page": 259
     }
   ],

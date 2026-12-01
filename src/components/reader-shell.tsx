@@ -18,7 +18,7 @@ export function ReaderDialogs() {
       <DialogHeading label="Close search">Search the Inferno</DialogHeading>
       <label htmlFor="global-query" className="sr">Search both translations and notes</label>
       <Input type="search" id="global-query" placeholder="Search verses, notes, or names…" autoComplete="off" />
-      <div className="search-filters"><label htmlFor="search-scope">Search in</label><select id="search-scope" defaultValue="all"><option value="all">All text</option><option value="original">Mandelbaum</option><option value="modern">Modern English</option><option value="note">Annotations</option></select></div>
+      <div className="search-filters"><label htmlFor="search-scope">Search in</label><select id="search-scope" defaultValue="all"><option value="all">All text</option><option value="original">Mandelbaum</option><option value="modern">Plain English</option><option value="note">Annotations</option></select></div>
       <p className="small muted" id="search-status" role="status">Search across all 34 cantos.</p><div id="search-results" />
     </dialog>
     <dialog id="settings-dialog" className="panel" aria-label="Reading settings">
@@ -28,7 +28,7 @@ export function ReaderDialogs() {
       <label>Line spacing <output id="leading-value" /><Input id="leading" type="range" min="1.25" max="1.85" step="0.05" defaultValue="1.5" /></label>
       <label>Reading width<select id="width" defaultValue="normal"><option value="normal">Book width</option><option value="wide">Wide</option><option value="narrow">Focused</option></select></label>
       <label>Reading speed <output id="reading-wpm-value">150 words/min</output><Input type="range" id="reading-wpm" min="80" max="300" step="10" defaultValue="150" /></label><p className="small muted">Estimates include the selected translation(s) and visible annotations, but not illustrations or study pauses.</p>
-      <label>Translation<select id="mode-settings" defaultValue="parallel"><option value="parallel">Parallel</option><option value="modern">Modern English</option><option value="original">Mandelbaum</option></select></label>
+      <label>Translation<select id="mode-settings" defaultValue="parallel"><option value="parallel">Parallel</option><option value="modern">Plain English</option><option value="original">Mandelbaum</option></select></label>
       <label className="check"><Input type="checkbox" id="notes-setting" defaultChecked /> Show editorial annotations</label>
       <label className="check"><Input type="checkbox" id="art-setting" defaultChecked /> Show illustrations</label>
       <Button variant="plain" id="reset-settings">Reset reading settings</Button>
