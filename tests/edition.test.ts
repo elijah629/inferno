@@ -62,3 +62,5 @@ test("reading times reflect actual word counts, mode, notes and speed",()=>{
   for(const c of chapters){const count=cantoReadingWords(c.number);expect(count.original>0&&count.modern>0).toBe(true);}
   for(const recap of readingRecaps){const count=recapReadingWords(recap);expect(readingMinutes(count,"modern")).toBeGreaterThan(0);}
 });
+
+// Search uses the same normalized matching implementation on the worker and fallback paths.

@@ -1,3 +1,4 @@
+import { ArtworkImage } from "@/components/artwork-image";
 import type { ReactNode } from "react";
 import { ArrowUpRight, Pencil, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -9,7 +10,7 @@ export function PageHeading({eyebrow,title,deck,children}:{eyebrow:string;title:
 }
 export function Plate({item,n}:{item:Art;n:number}) {
   const caption=item.caption||"Historical illustration · Canto "+roman(n);
-  return <figure className="plate"><div className="plate-grid">{item.images.map((im,i)=><Button key={im.src+"-"+i} variant="plain" className="art-button" data-image={im.src} data-caption={caption} aria-label="Enlarge illustration"><img src={im.src} width={im.width} height={im.height} loading="lazy" decoding="async" alt={caption} /></Button>)}</div><figcaption>{caption}</figcaption></figure>;
+  return <figure className="plate"><div className="plate-grid">{item.images.map((im,i)=><Button key={im.src+"-"+i} variant="plain" className="art-button" data-image={im.src} data-caption={caption} aria-label="Enlarge illustration"><ArtworkImage src={im.src} sizes={item.images.length>1?"(max-width: 560px) 44vw, (max-width: 900px) 40vw, 460px":"(max-width: 560px) 92vw, (max-width: 900px) 80vw, 900px"} loading="lazy" decoding="async" alt={caption} /></Button>)}</div><figcaption>{caption}</figcaption></figure>;
 }
 function Verse({lines,kind,label,start}:{lines:string[];kind:string;label:string;start:number}) {
   return <div className={"translation "+kind}><div className="mobile-label">{label}</div><div className="verse">{lines.map((line,i)=><span className="verse-line" key={start+i} data-verse={start+i}>{line}</span>)}</div></div>;

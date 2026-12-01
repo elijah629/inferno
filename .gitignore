@@ -17,3 +17,8 @@ test-results/
 /public/assets/reader.js
 /public/sw.js
 /public/offline-files.json
+
+/src/generated/
+/public/assets/responsive/
+/public/assets/search-core.js
+/public/assets/search-worker.js
