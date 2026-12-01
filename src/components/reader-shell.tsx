@@ -1,3 +1,5 @@
+import { ReadingTime } from "@/components/reading-time";
+import { cantoReadingWords } from "@/lib/edition-reading-time";
 import { ReaderLink } from "@/components/reader-link";
 import type { ReactNode } from "react";
 import { Menu, Search, X } from "lucide-react";
@@ -25,6 +27,7 @@ export function ReaderDialogs() {
       <label>Text size <output id="size-value" /><Input id="size" type="range" min="17" max="28" step="1" defaultValue="21" /></label>
       <label>Line spacing <output id="leading-value" /><Input id="leading" type="range" min="1.25" max="1.85" step="0.05" defaultValue="1.5" /></label>
       <label>Reading width<select id="width" defaultValue="normal"><option value="normal">Book width</option><option value="wide">Wide</option><option value="narrow">Focused</option></select></label>
+      <label>Reading speed <output id="reading-wpm-value">150 words/min</output><Input type="range" id="reading-wpm" min="80" max="300" step="10" defaultValue="150" /></label><p className="small muted">Estimates include the selected translation(s) and visible annotations, but not illustrations or study pauses.</p>
       <label>Translation<select id="mode-settings" defaultValue="parallel"><option value="parallel">Parallel</option><option value="modern">Modern English</option><option value="original">Mandelbaum</option></select></label>
       <label className="check"><Input type="checkbox" id="notes-setting" defaultChecked /> Show editorial annotations</label>
       <label className="check"><Input type="checkbox" id="art-setting" defaultChecked /> Show illustrations</label>
@@ -55,7 +58,7 @@ export function ReaderShell({ children }: {children:ReactNode}) {
     </div><div className="progress-track"><div id="progress-bar" /></div></header>
     <div className="shell">
       <aside id="sidebar" aria-label="Contents"><div className="side-head"><span className="eyebrow">VOLUME I / 34 CANTOS</span><h2>Contents</h2><label className="sr" htmlFor="toc-filter">Filter cantos</label><Input type="search" id="toc-filter" placeholder="Find a canto…" /><div id="completion-summary" className="small muted" /></div>
-        <nav id="toc" aria-label="Cantos">{manifest.chapters.map(c=><ReaderLink key={c.number} className="toc-entry" href={cantoUrl(c.number)} data-canto={c.number} prefetch={false}><span className="toc-num">{roman(c.number)}</span><span>{c.title}<small className="toc-done" data-completed={c.number} /></span></ReaderLink>)}</nav>
+        <nav id="toc" aria-label="Cantos">{manifest.chapters.map(c=><ReaderLink key={c.number} className="toc-entry" href={cantoUrl(c.number)} data-canto={c.number} prefetch={false}><span className="toc-num">{roman(c.number)}</span><span>{c.title}<small className="toc-done" data-completed={c.number} /><span className="toc-reading-time"><ReadingTime words={cantoReadingWords(c.number)} compact/></span></span></ReaderLink>)}</nav>
         <div className="side-links"><ReaderLink href="/map/">Map of Hell</ReaderLink><ReaderLink href="/glossary/">Glossary</ReaderLink><ReaderLink href="/gallery/">Illustrations</ReaderLink><ReaderLink href="/study/">Study &amp; notes</ReaderLink><ReaderLink href="/guide/">Reading guide &amp; credits</ReaderLink></div>
       </aside>
       <Button variant="plain" className="scrim" id="scrim" aria-label="Close contents" hidden />

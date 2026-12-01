@@ -49,3 +49,7 @@ For a full local browser test, build first, install Python Playwright and Chromi
 ## Sources and rights
 
 See /guide/ for source credits and the editorial approach. The modern-English rendering adapts the supplied translation rather than claiming to be a new scholarly translation directly from Italian. Decorative editorial mottos are labeled separately from Dante's verses. The owner authorized redistribution of the supplied edition. Do not add personal or classroom identifiers, source PDFs, or private keys. Reader notes and progress stay on the device.
+
+### Reading time
+
+Canto, reading block, whole-book and recap estimates use actual word counts. The default is 150 words per minute, adjustable from 80 to 300 in reading settings. Parallel mode counts both translations; single-translation modes count only that translation. Editorial notes are counted when shown. Recap estimates include question and answer text; illustration viewing, reflection, and answering questions are not timed. Counts are computed at build time and only small numeric metadata is sent for display.

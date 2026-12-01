@@ -45,3 +45,20 @@ test("search and glossary reference real passages",()=>{
 
 import { readingRecaps } from "../src/lib/recaps";
 test("reading checkpoints are complete, contiguous, and link to valid previous passages",()=>{expect(readingRecaps.map(r=>r.next)).toEqual([7,13,19]);for(const recap of readingRecaps){expect(recap.end+1).toBe(recap.next);expect(recap.cantos.map(c=>c.n)).toEqual(Array.from({length:recap.end-recap.start+1},(_,i)=>recap.start+i));for(const c of recap.cantos){expect(chapters[c.n-1].items.some(i=>i.type==="passage"&&i.start===c.line)).toBe(true);}}});
+
+import { countWords, readingMinutes, formatReadingTime, normalizeReadingSpeed } from "../src/lib/reading-time";
+import { cantoReadingWords, rangeReadingWords, recapReadingWords } from "../src/lib/edition-reading-time";
+test("reading times reflect actual word counts, mode, notes and speed",()=>{
+  expect(countWords("Dante’s well-known journey — one, two.")).toBe(5);
+  const words=rangeReadingWords(7,12);
+  expect(words).toEqual({original:6230,modern:5909,notes:394});
+  expect(readingMinutes(words,"modern",true)).toBe(43);
+  expect(readingMinutes(words,"original",true)).toBe(45);
+  expect(readingMinutes(words,"parallel",true)).toBe(84);
+  expect(readingMinutes(words,"modern",false)).toBe(40);
+  expect(readingMinutes(words,"modern",true,300)).toBe(22);
+  expect(normalizeReadingSpeed(NaN)).toBe(150);
+  expect(formatReadingTime(84)).toBe("1h 24m");
+  for(const c of chapters){const count=cantoReadingWords(c.number);expect(count.original>0&&count.modern>0).toBe(true);}
+  for(const recap of readingRecaps){const count=recapReadingWords(recap);expect(readingMinutes(count,"modern")).toBeGreaterThan(0);}
+});
