@@ -7,7 +7,7 @@ async function walk(dir:string):Promise<string[]> {
   const entries=await readdir(dir,{withFileTypes:true});
   return (await Promise.all(entries.map(e=>e.isDirectory()?walk(join(dir,e.name)):join(dir,e.name)))).flat();
 }
-const files=(await walk(root)).filter(p=>!p.endsWith("/sw.js")&&!p.endsWith("/offline-files.json")&&!p.endsWith(".map")&&!p.endsWith(".txt")&&!p.endsWith(".rsc")).sort();
+const files=(await walk(root)).filter(p=>!p.endsWith("/sw.js")&&!p.endsWith("/offline-files.json")&&!p.endsWith(".map")).sort();
 const hash=createHash("sha256");
 for(const file of files)hash.update(relative(root,file)).update(await readFile(file));
 const version=hash.digest("hex").slice(0,16);

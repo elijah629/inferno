@@ -26,9 +26,13 @@ The first install generates the Bun lockfile if it is not present; commit it aft
 - `src/lib/edition.ts`: typed, server-side edition loader, canonical routes, glossary, search index and region definitions.
 - `json/`: the authoritative edition manifest and 34 aligned canto files. JSON retains the strict verse/annotation structure; Markdown/MDX is not needed to render React pages.
 - `public/assets/art/`: original immutable WebP artwork, unchanged.
-- `src/reader/`: lightweight progressive enhancement and service worker. The existing reader's local-storage settings, notes, search, speech, bookmarks and offline behavior remain compatible. Standard document navigation is intentional so the whole book works offline without depending on RSC requests. Only the enhancements are client-side; all verse content is rendered in the exported HTML.
+- `src/reader/`: lightweight progressive enhancement and service worker. The existing reader's local-storage settings, notes, search, speech, bookmarks and offline behavior remain compatible. Internal navigation uses Next.js Link and selective next-canto prefetch. The reader runtime reinitializes on pathname changes and disposes listeners, speech and timers. Offline links fall back to normal document navigation. Verse content remains server-rendered in the exported HTML.
 - `scripts/`: Bun-based preparation, offline manifest generation and static preview; optional original PDF import/restoration scripts are retained.
 - `tests/`: Bun edition tests and optional Playwright browser checks.
+
+## Reading checkpoints
+
+The public reading recap data is in `src/lib/recaps.ts`. Each recap summarizes only its preceding canto block. Canto VII, XIII and XIX show the preceding six-canto recap, and Study contains all three for cumulative review. No private assignment information is included.
 
 ## Editing the edition
 
@@ -38,7 +42,7 @@ The ordinary build does not need Python, a PDF, external font requests, or any s
 
 ## Deployment
 
-Vercel uses `bun install`, `bun run build`, and `out/` as static output (the Next.js export). All routes remain unchanged: e.g. /canto/05/#line-103. The fully static output needs no server runtime or database. After updating the dependency lockfile, prefer `bun install --frozen-lockfile` in CI. A push to main is the production source.
+Vercel uses `bun install`, `bun run build`, and `out/` as static output (the Next.js export). All routes remain unchanged: e.g. /canto/05/#line-103. The fully static output needs no server runtime or database. After updating the dependency lockfile, prefer `bun install --frozen-lockfile` in CI. A push to main is the production source. Vercel's linked Git integration builds pushes automatically; do not manually deploy routine updates.
 
 For a full local browser test, build first, install Python Playwright and Chromium, then run `python3 tests/browser_test.py`. Offline installation is available in a production export served over HTTPS or localhost, not in the development server.
 

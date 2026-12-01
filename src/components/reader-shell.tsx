@@ -1,3 +1,4 @@
+import { ReaderLink } from "@/components/reader-link";
 import type { ReactNode } from "react";
 import { Menu, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -48,17 +49,17 @@ export function ReaderShell({ children }: {children:ReactNode}) {
     <a className="skip" href="#main">Skip to reading</a>
     <header className="masthead"><div className="mast-inner">
       <Button variant="icon" id="menu" aria-expanded={false} aria-controls="sidebar" title="Table of contents"><Menu aria-hidden="true"/><span className="sr">Contents</span></Button>
-      <a className="brand" href="/"><small>THE DIVINE COMEDY</small><strong>Inferno<span>.</span></strong></a>
-      <nav className="topnav" aria-label="Sections">{sections.map(([label,href])=><a key={href} href={href}>{label}</a>)}</nav>
+      <ReaderLink className="brand" href="/"><small>THE DIVINE COMEDY</small><strong>Inferno<span>.</span></strong></ReaderLink>
+      <nav className="topnav" aria-label="Sections">{sections.map(([label,href])=><ReaderLink key={href} href={href}>{label}</ReaderLink>)}</nav>
       <div className="header-actions"><Button variant="ghost" id="search-open" title="Search the book (/)" aria-label="Search the book"><Search aria-hidden="true"/><span className="desktop-label"> Search</span></Button><Button variant="ghost" id="settings-open" title="Reading settings" aria-label="Reading settings">Aa</Button></div>
     </div><div className="progress-track"><div id="progress-bar" /></div></header>
     <div className="shell">
       <aside id="sidebar" aria-label="Contents"><div className="side-head"><span className="eyebrow">VOLUME I / 34 CANTOS</span><h2>Contents</h2><label className="sr" htmlFor="toc-filter">Filter cantos</label><Input type="search" id="toc-filter" placeholder="Find a canto…" /><div id="completion-summary" className="small muted" /></div>
-        <nav id="toc" aria-label="Cantos">{manifest.chapters.map(c=><a key={c.number} className="toc-entry" href={cantoUrl(c.number)} data-canto={c.number}><span className="toc-num">{roman(c.number)}</span><span>{c.title}<small className="toc-done" data-completed={c.number} /></span></a>)}</nav>
-        <div className="side-links"><a href="/map/">Map of Hell</a><a href="/glossary/">Glossary</a><a href="/gallery/">Illustrations</a><a href="/study/">Study &amp; notes</a><a href="/guide/">Reading guide &amp; credits</a></div>
+        <nav id="toc" aria-label="Cantos">{manifest.chapters.map(c=><ReaderLink key={c.number} className="toc-entry" href={cantoUrl(c.number)} data-canto={c.number} prefetch={false}><span className="toc-num">{roman(c.number)}</span><span>{c.title}<small className="toc-done" data-completed={c.number} /></span></ReaderLink>)}</nav>
+        <div className="side-links"><ReaderLink href="/map/">Map of Hell</ReaderLink><ReaderLink href="/glossary/">Glossary</ReaderLink><ReaderLink href="/gallery/">Illustrations</ReaderLink><ReaderLink href="/study/">Study &amp; notes</ReaderLink><ReaderLink href="/guide/">Reading guide &amp; credits</ReaderLink></div>
       </aside>
       <Button variant="plain" className="scrim" id="scrim" aria-label="Close contents" hidden />
-      <main id="main" tabIndex={-1}>{children}<footer><span>DANTE ALIGHIERI · INFERNO</span><a href="/guide/">Edition notes &amp; sources</a></footer></main>
+      <main id="main" tabIndex={-1}>{children}<footer><span>DANTE ALIGHIERI · INFERNO</span><ReaderLink href="/guide/">Edition notes &amp; sources</ReaderLink></footer></main>
     </div>
     <ReaderDialogs />
   </>;

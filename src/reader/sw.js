@@ -1,6 +1,6 @@
 'use strict';
 const VERSION='__VERSION__',CACHE='inferno-'+VERSION,STATUS='inferno-offline-status';
-const CORE=['/','/assets/reader.js','/assets/icon.svg','/manifest.webmanifest','/offline/','/guide/'];
+const CORE=['/','/assets/icon.svg','/manifest.webmanifest','/offline/','/guide/'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 // Retain the preceding complete offline edition until the new one has been explicitly saved.
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

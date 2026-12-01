@@ -42,3 +42,6 @@ test("search and glossary reference real passages",()=>{
   }
   expect(cantoUrl(5,103)).toBe("/canto/05/#line-103");expect(roman(34)).toBe("XXXIV");
 });
+
+import { readingRecaps } from "../src/lib/recaps";
+test("reading checkpoints are complete, contiguous, and link to valid previous passages",()=>{expect(readingRecaps.map(r=>r.next)).toEqual([7,13,19]);for(const recap of readingRecaps){expect(recap.end+1).toBe(recap.next);expect(recap.cantos.map(c=>c.n)).toEqual(Array.from({length:recap.end-recap.start+1},(_,i)=>recap.start+i));for(const c of recap.cantos){expect(chapters[c.n-1].items.some(i=>i.type==="passage"&&i.start===c.line)).toBe(true);}}});

@@ -42,3 +42,25 @@ button[data-slot=button]:focus-visible { outline:2px solid var(--accent);outline
 
 /* Follow the OS even before script execution; explicit reader themes take precedence. */
 @media (prefers-color-scheme: dark) { html:not([data-theme]) { color-scheme:dark;--paper:#191a19;--panel:#222420;--ink:#e6e0d4;--muted:#aaa99e;--accent:#e4a28e;--rule:#3d4039;--soft:#322c26;--highlight:#4e462b } }
+
+/* Reading checkpoints: the same restrained typography and palette as the verse. */
+.reading-recap{margin:1.5rem 0 2rem;border:1px solid var(--rule);border-radius:6px;background:var(--panel);overflow:hidden}
+.reading-recap>summary{display:flex;align-items:flex-start;gap:14px;padding:20px;cursor:pointer;list-style:none}
+.reading-recap>summary::-webkit-details-marker,.recap-questions summary::-webkit-details-marker{display:none}
+.reading-recap>summary>svg{width:21px;height:21px;color:var(--accent);margin-top:4px;flex:none}
+.reading-recap>summary>div{flex:1;min-width:0}
+.reading-recap h2{font-size:clamp(24px,3vw,32px);margin:4px 0}
+.recap-toggle{flex:none;width:12px;height:12px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);margin:10px 4px}
+.reading-recap[open]>summary .recap-toggle{transform:rotate(225deg)}
+.recap-body{padding:0 22px 22px}
+.recap-intro{font-size:20px;font-style:italic;color:var(--muted);padding:4px 0 12px}
+.recap-cantos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 24px}
+.recap-canto{background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;min-width:0}
+.recap-canto h3{font-size:22px;margin:0 0 8px}.recap-canto p{font-size:18px;line-height:1.42}
+.recap-key{color:var(--muted);font-size:16px!important;font-style:italic;margin-bottom:0}.recap-key strong{font-style:normal}
+.recap-themes{padding-left:1.3em;font-size:18px;margin:10px 0 22px;list-style:disc}
+.recap-questions details{border-top:1px solid var(--rule);padding:10px 0;font-size:18px}
+.recap-questions summary{cursor:pointer;font-weight:600;list-style:revert}.recap-questions p{margin:8px 0 0;color:var(--muted)}
+.recap-continue{margin-top:18px}.reading-review{margin-bottom:40px}
+@media(max-width:600px){.recap-cantos{grid-template-columns:1fr}.reading-recap>summary{padding:15px;gap:10px}.recap-body{padding:0 15px 16px}.recap-canto{padding:12px}}
+@media print{.reading-recap{break-inside:avoid-page}.recap-continue{display:none}}
