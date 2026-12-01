@@ -20,7 +20,7 @@ export function ReaderDialogs() {
     </dialog>
     <dialog id="settings-dialog" className="panel" aria-label="Reading settings">
       <DialogHeading label="Close settings">Reading settings</DialogHeading>
-      <label>Appearance<select id="theme" defaultValue="paper"><option value="paper">Paper</option><option value="sepia">Sepia</option><option value="dark">Dark</option><option value="system">System</option></select></label>
+      <label>Appearance<select id="theme" defaultValue="system"><option value="system">System (default)</option><option value="paper">Paper</option><option value="sepia">Sepia</option><option value="dark">Dark</option></select></label>
       <label>Text size <output id="size-value" /><Input id="size" type="range" min="17" max="28" step="1" defaultValue="21" /></label>
       <label>Line spacing <output id="leading-value" /><Input id="leading" type="range" min="1.25" max="1.85" step="0.05" defaultValue="1.5" /></label>
       <label>Reading width<select id="width" defaultValue="normal"><option value="normal">Book width</option><option value="wide">Wide</option><option value="narrow">Focused</option></select></label>

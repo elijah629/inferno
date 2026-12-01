@@ -39,3 +39,6 @@
 .reader-button.icon-button svg { width:19px;height:19px; }
 .reader-input { border-color:var(--rule); }
 button[data-slot=button]:focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
+
+/* Follow the OS even before script execution; explicit reader themes take precedence. */
+@media (prefers-color-scheme: dark) { html:not([data-theme]) { color-scheme:dark;--paper:#191a19;--panel:#222420;--ink:#e6e0d4;--muted:#aaa99e;--accent:#e4a28e;--rule:#3d4039;--soft:#322c26;--highlight:#4e462b } }
