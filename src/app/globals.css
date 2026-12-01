@@ -86,3 +86,15 @@ button[data-slot=button]:focus-visible { outline:2px solid var(--accent);outline
 /* Skip offscreen gallery rendering without deferring the actual verse or deep links. */
 @supports(content-visibility:auto){.gallery-entry{content-visibility:auto;contain-intrinsic-size:auto 420px}}
 @media print{.gallery-entry{content-visibility:visible;contain-intrinsic-size:none}}
+
+/* Paint the saved reading mode immediately, before React hydration. */
+html[data-reader-mode=modern] .reader :is(.original,.original-head),
+html[data-reader-mode=original] .reader :is(.modern,.modern-head){display:none}
+html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader :is(.parallel,.column-head){grid-template-columns:minmax(0,1fr)}
+html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader .translation{border:0;padding-left:0}
+html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader .annotation{margin-left:0;padding-left:14px}
+html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader :is(.mobile-label,.modern-head){padding-left:0}
+html:is([data-reader-mode=modern],[data-reader-mode=original]) .reader .mobile-label{display:none}
+html[data-reader-notes=off] .annotation{display:none}
+html[data-reader-art=off] .reader :is(.plate,.editorial-motto){display:none}
+figcaption,.editorial-motto p,.study-canto li,.image-dialog p{font-family:var(--font-garamond-italic),var(--font-garamond),Georgia,serif}

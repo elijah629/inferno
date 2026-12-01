@@ -42,7 +42,16 @@
       ]
     },
     {
-      "source": "/assets/search-(.*).js",
+      "source": "/assets/search-worker.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/search-core.js",
       "headers": [
         {
           "key": "Cache-Control",
